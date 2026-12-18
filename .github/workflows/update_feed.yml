@@ -6,12 +6,10 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 jobs:
-  build-and-deploy:
+  build-and-commit:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -33,5 +31,9 @@ jobs:
           SUPPLIER3_PASS: ${{ secrets.SUPPLIER3_PASS }}
         run: python merge_feeds.py
 
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
+      - name: Commit and push updated XML
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add public/combined_prom.xml
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update combined_prom.xml" && git push)
