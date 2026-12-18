@@ -16,6 +16,7 @@ MIN_RRC_PRICE = 150.0
 OUTPUT_DIR = "public"
 OUTPUT_FILE = os.path.join(OUTPUT_DIR, "combined_prom.xml")
 
+
 def is_in_stock(offer):
     available = offer.get("available", "").strip().lower()
     if available in ("false", "0", "no"):
@@ -41,6 +42,7 @@ def is_in_stock(offer):
         return True
     return available == "true"
 
+
 def download_direct(url, name):
     if not url:
         print(f"Пропущено {name}: посилання не вказано в Secrets.")
@@ -52,6 +54,7 @@ def download_direct(url, name):
     except Exception as e:
         print(f"Помилка завантаження {name}: {e}")
         return None
+
 
 def download_blissclub():
     if not LOGIN_3 or not PASS_3:
@@ -87,6 +90,7 @@ def download_blissclub():
         print(f"Помилка BlissClub: {e}")
         return None
 
+
 def main():
     os.makedirs(OUTPUT_DIR, exist_ok=True)
 
@@ -94,7 +98,7 @@ def main():
     shop = ET.SubElement(root, "shop")
     ET.SubElement(shop, "name").text = "Мій Магазин"
     ET.SubElement(shop, "company").text = "ФОП"
-    ET.SubElement(shop, "url").text = "https://example.com"  # замініть на свій домен
+    ET.SubElement(shop, "url").text = "https://prom.ua"
 
     currencies = ET.SubElement(shop, "currencies")
     ET.SubElement(currencies, "currency", id="UAH", rate="1")
@@ -162,16 +166,25 @@ def main():
                 if offer.get("id"):
                     offer.set("id", f"{prefix}{offer.get('id')}")
 
-                # Префікс для group_id
+                # Числовий префікс для group_id (Prom.ua приймає лише цифри)
                 if offer.get("group_id"):
-                    offer.set("group_id", f"{prefix}{offer.get('group_id')}")
+                    num_prefix = prefix.replace("s", "").replace("_", "")
+                    clean_group = "".join(filter(str.isdigit, offer.get("group_id")))
+                    if clean_group:
+                        offer.set("group_id", f"{num_prefix}{clean_group}")
+                    else:
+                        del offer.attrib["group_id"]
 
-                # Префікс для артикля (vendorCode або erp)
-                for tag_name in ("vendorCode", "erp"):
-                    vc = offer.find(tag_name)
-                    if vc is not None and vc.text and vc.text.strip():
-                        vc.text = f"{prefix}{vc.text.strip()}"
-                        break
+                # Префікс для артикля + створення <vendorCode> для BlissClub
+                vc = offer.find("vendorCode")
+                erp = offer.find("erp")
+                if vc is not None and vc.text and vc.text.strip():
+                    vc.text = f"{prefix}{vc.text.strip()}"
+                elif erp is not None and erp.text and erp.text.strip():
+                    code_val = f"{prefix}{erp.text.strip()}"
+                    erp.text = code_val
+                    new_vc = ET.SubElement(offer, "vendorCode")
+                    new_vc.text = code_val
 
                 # Префікс для categoryId
                 cat_id_tag = offer.find("categoryId")
@@ -189,6 +202,7 @@ def main():
     ET.indent(tree, space="  ", level=0)
     tree.write(OUTPUT_FILE, encoding="utf-8", xml_declaration=True)
     print(f"Готово! Всього у фінальному файлі: {total_added} товарів (відсіяно: {total_skipped}).")
+
 
 if __name__ == "__main__":
     main()
