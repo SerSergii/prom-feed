@@ -1,0 +1,37 @@
+name: Update Prom YML Feed
+
+on:
+  schedule:
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Run merge script
+        env:
+          SUPPLIER1_URL: ${{ secrets.SUPPLIER1_URL }}
+          SUPPLIER2_URL: ${{ secrets.SUPPLIER2_URL }}
+          SUPPLIER3_LOGIN: ${{ secrets.SUPPLIER3_LOGIN }}
+          SUPPLIER3_PASS: ${{ secrets.SUPPLIER3_PASS }}
+        run: python merge_feeds.py
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
