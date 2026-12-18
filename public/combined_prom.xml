@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-18 16:34">
+<yml_catalog date="2026-12-18 20:37">
   <shop>
     <name>Мій Магазин</name>
     <company>ФОП</company>
@@ -5730,7 +5730,7 @@
         <price>806</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_98</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/50/44821940758241_+63c94e89cc.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/50/22440892389329_+ca35dcf975.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/50/15141834373792_+973f9eb188.jpeg</picture>
@@ -7299,6 +7299,42 @@
         <param name="Размеры (см)">12х7,5х2,5</param>
         <param name="Тип кошелька">портмоне</param>
       </offer>
+      <offer id="s1_50206" group_id="19963421" available="true">
+        <url>https://sumkioptom.com.ua/gorizontalnyj-tonkij-koshelek-iz-kozhi-zhenskij-st-leather-19325-rozovyj.html</url>
+        <oldprice>1573</oldprice>
+        <price>1415</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_33</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/7/88934075355461_+a9db6ff3a3.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/57457735511346_+db5a4ee8de.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/gorizontalnyj-tonkij-koshelek-iz-kozhi-zhenskij-st-leather-19325-rozovyj.html-20192070768376_+0ee518ccc5.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/gorizontalnyj-tonkij-koshelek-iz-kozhi-zhenskij-st-leather-19325-rozovyj.html-56311848040619_+202ee29486.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/40062962126756_+4f3c990df5.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/27912089566515_+7c33a987be.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/25683578342874_+e397e0e6fe.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/58481491814029_+10d4d7a084.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/63282001374875_+d9ddf572cd.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/92477249278860_+36da82421f.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/95773329177368_+5c76155e90.jpeg</picture>
+        <vendorCode>s1_19325</vendorCode>
+        <vendor>ST Leather</vendor>
+        <name>Горизонтальный тонкий кошелек из кожи женский ST Leather 19325 Розовый</name>
+        <description>&lt;p&gt;Материал: натуральная кожа;&lt;br /&gt;  Цвет: розовый;&lt;br /&gt;  Размеры (ШхВхГ): 19х9,5х2,5.&lt;br /&gt;  Страна производства: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;br /&gt;  основное отделение для купюр;&lt;br /&gt;  2 скрытых открытых кармана;&lt;br /&gt;  8 слотов для кредиток;&lt;br /&gt;  карман на молнии на тыльной стороне;&lt;br /&gt;  кошелек закрывается на молнию.&lt;br /&gt;  Женский кошелек нежно-розового цвета. Изделие добавит вам легкости. Аксессуар тонкий и компактного размера. Легко поместится в сумочку и удобно лежит в руке. Качественный кошелек будет по душе любой девушке. Выглядит очень модно и стильно. Дизайн кошелька продуман до мелочей. Прослужит такой кошелек вам далеко не один год. На нашем сайте модель доступна в разных цветах. Рекомендуем вам данный кошелек, если вы находитесь в поиске подарка.&amp;nbsp;&lt;/p&gt;  </description>
+        <name_ua>Горизонтальний тонкий гаманець зі шкіри жіночий ST Leather 19325 Рожевий</name_ua>
+        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&lt;br /&gt;  Колір рожевий;&lt;br /&gt;  Розміри (ШхВхГ): 19х9,5х2,5.&lt;br /&gt;  Країна виробництва: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;br /&gt;  основне відділення для купюр;&lt;br /&gt;  2 прихованих відкритих кишені;&lt;br /&gt;  8 слотів для кредиток;&lt;br /&gt;  кишеня на блискавці на тильній стороні;&lt;br /&gt;  гаманець закривається на блискавку.&lt;br /&gt;  Жіночий гаманець ніжно-рожевого кольору. Виріб додасть вам легкості. Аксесуар тонкий і компактного розміру. Легко поміститься в сумочку і зручно лежить в руці. Якісний гаманець буде до душі будь-якій дівчині. Виглядає дуже модно і стильно. Дизайн гаманця продуманий до дрібниць. Прослужить такий гаманець вам далеко не один рік. На нашому сайті модель доступна в різних кольорах. Рекомендуємо вам даний гаманець, якщо ви перебуваєте в пошуку подарунка.&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Рожевий</param>
+        <param name="Пол">Женский</param>
+        <param name="Страна происхождения ТМ">Украина</param>
+        <param name="Страна производитель">Китай</param>
+        <param name="Особенности кошелька">молодежные|для карт</param>
+        <param name="Тип застежки">Молния</param>
+        <param name="Формат">Горизонтальный</param>
+        <param name="Размер">Средние|Тонкие</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">ST Leather</param>
+        <param name="Размеры (см)">19х9,5х2,5</param>
+      </offer>
       <offer id="s1_50211" group_id="19968421" available="true">
         <url>https://sumkioptom.com.ua/klatch-iz-kozhi-zhenskij-st-leather-19316-chernyj.html</url>
         <oldprice>2264</oldprice>
@@ -8710,42 +8746,6 @@
         <param name="Бренд">SHVIGEL</param>
         <param name="Раздел">Кожаные женские сумки</param>
         <param name="Размеры (см)">36х33х8,5</param>
-      </offer>
-      <offer id="s1_51274" group_id="112374420" available="true">
-        <url>https://sumkioptom.com.ua/sumka-cherez-plecho-muzhskaya-vintage-20696-chernyj.html</url>
-        <oldprice>3496</oldprice>
-        <price>2133</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_62</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/25/27475358701921_+dac7c6c6e0.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/25/51821782458519_+ff3af2561b.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/25/87218898148898_+9bd577f528.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/25/95297890672037_+7c7a06f4c3.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/25/77607430611126_+42af967f1c.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/25/79769385201907_+5ea48d839b.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/25/sumka-cherez-plecho-muzhskaya-vintage-20696-chernyj.html-34972110454669_+8f9baf49c4.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/25/sumka-cherez-plecho-muzhskaya-vintage-20696-chernyj.html-89146994120355_+10f367c5fa.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/25/20582113076680_+4c78e17899.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/25/47585772491517_+7a7fe6ebfa.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/25/64406501918646_+ef8aca1d24.jpeg</picture>
-        <vendorCode>s1_20696</vendorCode>
-        <vendor>Vintage</vendor>
-        <name>Сумка через плечо мужская Vintage 20696 Черный</name>
-        <description>&lt;p&gt;Материал: натуральная кожа высокого качества;&lt;br /&gt;  Цвет: черный;&lt;br /&gt;  Размеры (ШхВхГ, см): 18х35х3 см;&lt;br /&gt;  Страна производитель: Китай;&lt;br /&gt;  Бренд: Vintage.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- основное отделение на молнии;&lt;br /&gt;  - на тыльной стороне карман на молнии;&lt;br /&gt;  - на лицевой стороне карман на молнии под клапаном на магните;&lt;br /&gt;  - текстильный ремешок на плечо черного цвета(несъемный);&lt;/p&gt;    &lt;p&gt;&amp;nbsp;Очень красивая и необычная сумка из фактурной кожи под крокодила. Внутри сумки текстильная подкладка черного цвета. Особенностью такой модели есть то, что на лицевой стороне на клапане силуэт рептилии. Достаточно вместительный аксессуар. Сумка дополнена фурнитурой цвета серебра. Сумка отличается своей оригинальностью от других моделей. С такой сумкой вы однозначно будете выделяться из толпы. Хороший вариант для подарка близкому человеку. Аксессуар упакован в тканевой мешок от пыли.&lt;br /&gt;  &amp;nbsp;&lt;/p&gt;  </description>
-        <name_ua>Сумка через плече чоловіча Vintage 20696 Чорний</name_ua>
-        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра високої якості;&lt;br /&gt;  Колір: чорний;&lt;br /&gt;  Розміри (ШхВхГ, см): 18х35х3 см;&lt;br /&gt;  Країна виробник: Китай;&lt;br /&gt;  Бренд: Vintage.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- основне відділення на блискавці;&lt;br /&gt;  - на тильній стороні кишеня на блискавці;&lt;br /&gt;  - на лицьовій стороні кишеня на блискавці під клапаном на магніті;&lt;br /&gt;  - Текстильний ремінець на плече чорного кольору (незнімний);&lt;/p&gt;    &lt;p&gt;&amp;nbsp;Дуже красива та незвичайна сумка з фактурної шкіри під крокодила. Всередині сумки є текстильна підкладка чорного кольору. Особливістю такої моделі є те, що на лицьовій стороні на клапані силует рептилії. Достатньо місткий аксесуар. Сумку доповнено фурнітурою кольору срібла. Сумка відрізняється своєю оригінальністю від інших моделей. З такою сумкою ви однозначно виділятиметеся з натовпу. Хороший варіант для подарунка близькій людині. Аксесуар упакований у тканинний мішок від пилу.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Особенности сумки">Городской стиль</param>
-        <param name="Можно носить">Через плечо</param>
-        <param name="Формат">Вертикальный</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Размер">Средние</param>
-        <param name="Бренд">Vintage</param>
-        <param name="Размеры (см)">18х35х3</param>
-        <param name="Иконки">TopPrice</param>
       </offer>
       <offer id="s1_51306" group_id="110325421" available="true">
         <url>https://sumkioptom.com.ua/matovoe-muzhskoe-portmone-iz-naturalnoj-kozhi-shvigel-16600-chernyj.html</url>
@@ -12436,68 +12436,6 @@
         <param name="Материал">Натуральная кожа</param>
         <param name="Бренд">GRANDE PELLE</param>
         <param name="Размеры (см)">120х2</param>
-      </offer>
-      <offer id="s1_54870" group_id="113572420" available="true">
-        <url>https://sumkioptom.com.ua/delovaya-sumka-dlya-bumag-iz-gladkoj-glyantsevoj-naturalnoj-kozhi-tony-perotti-210131-8090-nero-chernyj.html</url>
-        <price>12200</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_62</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/21/43806497012666_+24dd6f9373.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/21/86788857667693_+2e83d7d4d5.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/21/21631250108304_+1a7263db6a.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/21/81859162172983_+4d0f8a9ed5.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/21/55071960003242_+d33adc2d22.jpg</picture>
-        <vendorCode>s1_21013_1</vendorCode>
-        <vendor>Tony Perotti</vendor>
-        <name>Деловая сумка для бумаг из гладкой глянцевой натуральной кожи Tony Perotti 21013_1 (8090 nero) Черный</name>
-        <description>&lt;p&gt;&lt;strong&gt;Материал:&lt;/strong&gt; натуральная кожа&lt;br /&gt;&lt;strong&gt;Фактура кожи:&lt;/strong&gt; гладкая, глянцевая&lt;br /&gt;&lt;strong&gt;Цвет:&lt;/strong&gt; черный&lt;br /&gt;&lt;strong&gt;Размер:&lt;/strong&gt; 42 29,5 6,5 см&lt;br /&gt;&lt;strong&gt;Застежка:&lt;/strong&gt; молния&lt;br /&gt;&lt;strong&gt;Фурнитура:&lt;/strong&gt; серебристого (стального) цвета&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;br /&gt;&lt;strong&gt;Коллекция:&lt;/strong&gt; Italico&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 8090&lt;br /&gt;&lt;strong&gt;Страна производства:&lt;/strong&gt; Италия&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;- Сумка для бумаг из натуральной кожи.&lt;br /&gt;- Гладкая поверхность с глянцевой отделкой.&lt;br /&gt;- Закрывается на молнию.&lt;br /&gt;- Черный цвет дополнен фурнитурой серебристого оттенка.&lt;/p&gt;&lt;p&gt;Сумка Tony Perotti из коллекции Italico подойдет тем, кто ищет кожаный аксессуар для бумаг. Застежка-молния позволяет держать сумку закрытой, а гладкая глянцевая кожа определяет ее сдержанный деловой вид.&lt;/p&gt;</description>
-        <name_ua>Ділова сумка для паперів із гладкої глянцевої натуральної шкіри Tony Perotti 21013_1 (8090 nero) Чорний</name_ua>
-        <description_ua>&lt;p&gt;&lt;strong&gt;Матеріал:&lt;/strong&gt; натуральна шкіра&lt;br /&gt;&lt;strong&gt;Фактура шкіри:&lt;/strong&gt; гладка, глянцева&lt;br /&gt;&lt;strong&gt;Колір:&lt;/strong&gt; чорний&lt;br /&gt;&lt;strong&gt;Розмір:&lt;/strong&gt; 42 29,5 6,5 см&lt;br /&gt;&lt;strong&gt;Застібка:&lt;/strong&gt; блискавка&lt;br /&gt;&lt;strong&gt;Фурнітура:&lt;/strong&gt; сріблястого (сталевого) кольору&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;br /&gt;&lt;strong&gt;Колекція:&lt;/strong&gt; Italico&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 8090&lt;br /&gt;&lt;strong&gt;Країна виробництва:&lt;/strong&gt; Італія&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;br /&gt;- Сумка для паперів із натуральної шкіри.&lt;br /&gt;- Гладка поверхня з глянцевою обробкою.&lt;br /&gt;- Закривається на блискавку.&lt;br /&gt;- Чорний колір доповнений фурнітурою сріблястого відтінку.&lt;/p&gt;&lt;p&gt;Сумка Tony Perotti з колекції Italico підійде тим, хто шукає шкіряний аксесуар для паперів. Застібка-блискавка дає змогу тримати сумку закритою, а гладка глянцева шкіра визначає її стриманий діловий вигляд.&lt;/p&gt;</description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Страна происхождения ТМ">Италия</param>
-        <param name="Страна производитель">Италия</param>
-        <param name="Можно носить">В руке</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Бренд">Tony Perotti</param>
-        <param name="Размеры (см)">42х29,5х6,5</param>
-        <param name="Иконки">Новинка</param>
-      </offer>
-      <offer id="s1_50206" group_id="19963421" available="true">
-        <url>https://sumkioptom.com.ua/gorizontalnyj-tonkij-koshelek-iz-kozhi-zhenskij-st-leather-19325-rozovyj.html</url>
-        <oldprice>1573</oldprice>
-        <price>1415</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_33</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/7/88934075355461_+a9db6ff3a3.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/57457735511346_+db5a4ee8de.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/gorizontalnyj-tonkij-koshelek-iz-kozhi-zhenskij-st-leather-19325-rozovyj.html-20192070768376_+0ee518ccc5.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/gorizontalnyj-tonkij-koshelek-iz-kozhi-zhenskij-st-leather-19325-rozovyj.html-56311848040619_+202ee29486.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/40062962126756_+4f3c990df5.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/27912089566515_+7c33a987be.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/25683578342874_+e397e0e6fe.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/58481491814029_+10d4d7a084.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/63282001374875_+d9ddf572cd.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/92477249278860_+36da82421f.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/95773329177368_+5c76155e90.jpeg</picture>
-        <vendorCode>s1_19325</vendorCode>
-        <vendor>ST Leather</vendor>
-        <name>Горизонтальный тонкий кошелек из кожи женский ST Leather 19325 Розовый</name>
-        <description>&lt;p&gt;Материал: натуральная кожа;&lt;br /&gt;  Цвет: розовый;&lt;br /&gt;  Размеры (ШхВхГ): 19х9,5х2,5.&lt;br /&gt;  Страна производства: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;br /&gt;  основное отделение для купюр;&lt;br /&gt;  2 скрытых открытых кармана;&lt;br /&gt;  8 слотов для кредиток;&lt;br /&gt;  карман на молнии на тыльной стороне;&lt;br /&gt;  кошелек закрывается на молнию.&lt;br /&gt;  Женский кошелек нежно-розового цвета. Изделие добавит вам легкости. Аксессуар тонкий и компактного размера. Легко поместится в сумочку и удобно лежит в руке. Качественный кошелек будет по душе любой девушке. Выглядит очень модно и стильно. Дизайн кошелька продуман до мелочей. Прослужит такой кошелек вам далеко не один год. На нашем сайте модель доступна в разных цветах. Рекомендуем вам данный кошелек, если вы находитесь в поиске подарка.&amp;nbsp;&lt;/p&gt;  </description>
-        <name_ua>Горизонтальний тонкий гаманець зі шкіри жіночий ST Leather 19325 Рожевий</name_ua>
-        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&lt;br /&gt;  Колір рожевий;&lt;br /&gt;  Розміри (ШхВхГ): 19х9,5х2,5.&lt;br /&gt;  Країна виробництва: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;br /&gt;  основне відділення для купюр;&lt;br /&gt;  2 прихованих відкритих кишені;&lt;br /&gt;  8 слотів для кредиток;&lt;br /&gt;  кишеня на блискавці на тильній стороні;&lt;br /&gt;  гаманець закривається на блискавку.&lt;br /&gt;  Жіночий гаманець ніжно-рожевого кольору. Виріб додасть вам легкості. Аксесуар тонкий і компактного розміру. Легко поміститься в сумочку і зручно лежить в руці. Якісний гаманець буде до душі будь-якій дівчині. Виглядає дуже модно і стильно. Дизайн гаманця продуманий до дрібниць. Прослужить такий гаманець вам далеко не один рік. На нашому сайті модель доступна в різних кольорах. Рекомендуємо вам даний гаманець, якщо ви перебуваєте в пошуку подарунка.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Рожевий</param>
-        <param name="Пол">Женский</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Особенности кошелька">молодежные|для карт</param>
-        <param name="Тип застежки">Молния</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Размер">Средние|Тонкие</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">ST Leather</param>
-        <param name="Размеры (см)">19х9,5х2,5</param>
       </offer>
       <offer id="s1_50232" group_id="19989421" available="true">
         <url>https://sumkioptom.com.ua/klyuchnitsa-koshelek-s-karmashkom-zhenskaya-st-leather-19347-krasnaya.html</url>
@@ -39106,6 +39044,32 @@
         <param name="Размеры (см)">40х30х9</param>
         <param name="Иконки">Новинка</param>
       </offer>
+      <offer id="s1_54870" group_id="113572420" available="true">
+        <url>https://sumkioptom.com.ua/delovaya-sumka-dlya-bumag-iz-gladkoj-glyantsevoj-naturalnoj-kozhi-tony-perotti-210131-8090-nero-chernyj.html</url>
+        <price>12200</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_62</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/21/43806497012666_+24dd6f9373.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/21/86788857667693_+2e83d7d4d5.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/21/21631250108304_+1a7263db6a.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/21/81859162172983_+4d0f8a9ed5.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/21/55071960003242_+d33adc2d22.jpg</picture>
+        <vendorCode>s1_21013_1</vendorCode>
+        <vendor>Tony Perotti</vendor>
+        <name>Деловая сумка для бумаг из гладкой глянцевой натуральной кожи Tony Perotti 21013_1 (8090 nero) Черный</name>
+        <description>&lt;p&gt;&lt;strong&gt;Материал:&lt;/strong&gt; натуральная кожа&lt;br /&gt;&lt;strong&gt;Фактура кожи:&lt;/strong&gt; гладкая, глянцевая&lt;br /&gt;&lt;strong&gt;Цвет:&lt;/strong&gt; черный&lt;br /&gt;&lt;strong&gt;Размер:&lt;/strong&gt; 42 29,5 6,5 см&lt;br /&gt;&lt;strong&gt;Застежка:&lt;/strong&gt; молния&lt;br /&gt;&lt;strong&gt;Фурнитура:&lt;/strong&gt; серебристого (стального) цвета&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;br /&gt;&lt;strong&gt;Коллекция:&lt;/strong&gt; Italico&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 8090&lt;br /&gt;&lt;strong&gt;Страна производства:&lt;/strong&gt; Италия&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;- Сумка для бумаг из натуральной кожи.&lt;br /&gt;- Гладкая поверхность с глянцевой отделкой.&lt;br /&gt;- Закрывается на молнию.&lt;br /&gt;- Черный цвет дополнен фурнитурой серебристого оттенка.&lt;/p&gt;&lt;p&gt;Сумка Tony Perotti из коллекции Italico подойдет тем, кто ищет кожаный аксессуар для бумаг. Застежка-молния позволяет держать сумку закрытой, а гладкая глянцевая кожа определяет ее сдержанный деловой вид.&lt;/p&gt;</description>
+        <name_ua>Ділова сумка для паперів із гладкої глянцевої натуральної шкіри Tony Perotti 21013_1 (8090 nero) Чорний</name_ua>
+        <description_ua>&lt;p&gt;&lt;strong&gt;Матеріал:&lt;/strong&gt; натуральна шкіра&lt;br /&gt;&lt;strong&gt;Фактура шкіри:&lt;/strong&gt; гладка, глянцева&lt;br /&gt;&lt;strong&gt;Колір:&lt;/strong&gt; чорний&lt;br /&gt;&lt;strong&gt;Розмір:&lt;/strong&gt; 42 29,5 6,5 см&lt;br /&gt;&lt;strong&gt;Застібка:&lt;/strong&gt; блискавка&lt;br /&gt;&lt;strong&gt;Фурнітура:&lt;/strong&gt; сріблястого (сталевого) кольору&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;br /&gt;&lt;strong&gt;Колекція:&lt;/strong&gt; Italico&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 8090&lt;br /&gt;&lt;strong&gt;Країна виробництва:&lt;/strong&gt; Італія&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;br /&gt;- Сумка для паперів із натуральної шкіри.&lt;br /&gt;- Гладка поверхня з глянцевою обробкою.&lt;br /&gt;- Закривається на блискавку.&lt;br /&gt;- Чорний колір доповнений фурнітурою сріблястого відтінку.&lt;/p&gt;&lt;p&gt;Сумка Tony Perotti з колекції Italico підійде тим, хто шукає шкіряний аксесуар для паперів. Застібка-блискавка дає змогу тримати сумку закритою, а гладка глянцева шкіра визначає її стриманий діловий вигляд.&lt;/p&gt;</description_ua>
+        <param name="Цвет">Чорний</param>
+        <param name="Страна происхождения ТМ">Италия</param>
+        <param name="Страна производитель">Италия</param>
+        <param name="Можно носить">В руке</param>
+        <param name="Формат">Горизонтальный</param>
+        <param name="Бренд">Tony Perotti</param>
+        <param name="Размеры (см)">42х29,5х6,5</param>
+        <param name="Иконки">Новинка</param>
+      </offer>
       <offer id="s1_54871" group_id="113573420" available="true">
         <url>https://sumkioptom.com.ua/muzhskoj-portfel-iz-glyantsevoj-naturalnoj-kozhi-byka-tony-perotti-210141-8091l-cognac-konyachnyj.html</url>
         <price>14754</price>
@@ -47620,7 +47584,7 @@
         <price>712</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_42</categoryId>
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/31/68820385965185_+ee3e193a49.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/31/15476996665781_+a77339cb64.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/31/remen-muzhskoj-s-pryazhkoj-avtomat-s-siluetom-orla-vintage-20297-chernyj.html-33722470702749_+270ae6167b.jpg</picture>
@@ -54798,7 +54762,7 @@
         <price>1826</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/4/33761092179940_+6956171584.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/4/50360705320342_+a1a28802ea.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/4/72139536021688_+42203dec23.jpg</picture>
@@ -77680,32 +77644,6 @@
         <keywords>сумка малюк, сумки та переноски, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>сумка малюк, сумки та переноски, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4660" available="true" group_id="2518823">
-        <price>1350</price>
-        <oldprice>1620</oldprice>
-        <quantity_in_stock>10</quantity_in_stock>
-        <currencyId>UAH</currencyId>
-        <categoryId>s2_1059</categoryId>
-        <picture>https://www.zoobaza.com.ua/content/images/23/sumka-slng-zoobaza--16x35x21-42829758159082_+a3a4fd7dd3.jpg</picture>
-        <vendorCode>s2_4823118711325-4660</vendorCode>
-        <vendor>ЗооБаза</vendor>
-        <name>Сумка-слінг Гросс - 16х35х21</name>
-        <description>Сумка-слінг для перенесення невеликих тварин: носиться через плече на широкому регульованому ремені, тому руки лишаються вільними. Доступні дві моделі, Турист і Гросс, розмір обох   16х35х21 см.у верхній частині є круглий виріз, у який тварина може висунути голову;на передній стінці   кишеня на блискавці;Гросс пошитий з тканини оксфорд із сіткою 3D, колір   коричневий, з малюнком у вигляді лапок;Турист представлений у сірому та зеленому кольорах.Розмір у всіх варіантів однаковий, тож орієнтуйтеся на довжину тварини й вагу, яку вам зручно носити на одному плечі. Шиємо самі в, відправляємо Новою Поштою по Україні; для магазинів і дропшиперів діють оптові умови.</description>
-        <param name="Розмір">16х35х21 см</param>
-        <weight>0.4</weight>
-        <param name="Вага, кг">0.4</param>
-        <param name="Габарити, см">16х35х21</param>
-        <picture>https://www.zoobaza.com.ua/content/images/11/330x177l80mc0/38392814583922.png</picture>
-        <picture>https://www.zoobaza.com.ua/content/images/11/519x227l80mc0/91973831621250.jpeg</picture>
-        <barcode>4823118711325</barcode>
-        <param name="Модель">Сумка-слінг Гросс</param>
-        <price_b2b>900</price_b2b>
-        <portal_category_url>https://prom.ua/Sumki-dlya-perenosa-domashnih-zhivotnyh</portal_category_url>
-        <name_ua>Сумка-слінг Гросс - 16х35х21</name_ua>
-        <description_ua>Сумка-слінг для перенесення невеликих тварин: носиться через плече на широкому регульованому ремені, тому руки лишаються вільними. Доступні дві моделі, Турист і Гросс, розмір обох 16х35х21 см.у верхній частині є круглий виріз, у який тварина може висунути голову;на передній стінці кишеня на блискавці;Гросс пошитий з тканини оксфорд із сіткою 3D, колір коричневий, з малюнком у вигляді лапок;Турист представлений у сірому та зеленому кольорах.Розмір у всіх варіантів однаковий, тож орієнтуйтеся на довжину тварини й вагу, яку вам зручно носити на одному плечі. Шиємо самі в, відправляємо Новою Поштою по Україні; для магазинів і дропшиперів діють оптові умови.</description_ua>
-        <keywords>сумка-слінг гросс, сумки та переноски, швейні вироби, zoobaza, zbmokriy</keywords>
-        <keywords_ua>сумка-слінг гросс, сумки та переноски, швейні вироби, zoobaza, zbmokriy</keywords_ua>
-      </offer>
       <offer id="s2_4671c1" available="true" group_id="2532814">
         <price>2115</price>
         <oldprice>2538</oldprice>
@@ -77826,31 +77764,6 @@
         <description_ua>Сумка-переноска Талісман компактна переноска із прозорою передньою стінкою: тварина бачить, що навколо, а ви бачите її. Корпус заокруглений, зверху зручна ручка, по боках отвори з люверсами.Розмір: 21х47х30 см;наповнювач синтепон;надійні блискавки, кілька застібок, щільне дно.Обираючи, зважайте на довжину тварини та вагу, яку вам зручно нести: вона має вільно сидіти або лежати. Шиємо самі в, відправляємо Новою Поштою по всій Україні; для магазинів і дропшиперів є оптові умови.</description_ua>
         <keywords>сумка талісман, сумки та переноски, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>сумка талісман, сумки та переноски, швейні вироби, zoobaza, zbmokriy</keywords_ua>
-      </offer>
-      <offer id="s2_4675" available="true" group_id="2861016">
-        <price>1620</price>
-        <oldprice>1944</oldprice>
-        <quantity_in_stock>10</quantity_in_stock>
-        <currencyId>UAH</currencyId>
-        <categoryId>s2_1059</categoryId>
-        <picture>https://www.zoobaza.com.ua/content/images/26/80276614194661_+f48bf3c450.jpg</picture>
-        <vendorCode>s2_ZB-A81F6D</vendorCode>
-        <vendor>ЗооБаза</vendor>
-        <name>Сумка Капсула - 23х40х31</name>
-        <description>Сумка-переноска  Капсула    модель з прозорою напівкруглою стінкою, крізь яку тварина бачить усе навколо, а ви бачите її. Вирізьблена форма з жорстким на вигляд низом, зверху   зручна пластикова ручка.Розмір: 23х40х31 см.Металеві люверси по боках для доступу повітря.Застібка на блискавку з двома бігунками.Світловідбивна смуга зверху й короткий повідець із карабіном усередині.М'який зелений килимок на дні.Розмір один, тож перед покупкою зіставте його з габаритами тварини: вона має вміщатися лежачи й мати змогу розвернутися, а вага має бути такою, яку вам зручно нести в руці. Шиємо самі в ЗооБазі, надійні блискавки й щільне дно   наша вимога до переносок. Відправляємо Новою Поштою по Україні, для магазинів і дропшиперів діють оптові умови.</description>
-        <param name="Розмір">23х40х31 см</param>
-        <weight>1</weight>
-        <param name="Вага, кг">1</param>
-        <param name="Габарити, см">23х40х31</param>
-        <picture>https://www.zoobaza.com.ua/content/images/26/420x420l80mc0/sumka-kapsula-zoobaza--23x40x31-98567398431238.jpg</picture>
-        <barcode>—</barcode>
-        <param name="Модель">Сумка Капсула</param>
-        <price_b2b>1080</price_b2b>
-        <portal_category_url>https://prom.ua/Sumki-dlya-perenosa-domashnih-zhivotnyh</portal_category_url>
-        <name_ua>Сумка Капсула - 23х40х31</name_ua>
-        <description_ua>Сумка-переноска Капсула модель з прозорою напівкруглою стінкою, крізь яку тварина бачить усе навколо, а ви бачите її. Вирізьблена форма з жорстким на вигляд низом, зверху зручна пластикова ручка.Розмір: 23х40х31 см.Металеві люверси по боках для доступу повітря.Застібка на блискавку з двома бігунками.Світловідбивна смуга зверху й короткий повідець із карабіном усередині.М'який зелений килимок на дні.Розмір один, тож перед покупкою зіставте його з габаритами тварини: вона має вміщатися лежачи й мати змогу розвернутися, а вага має бути такою, яку вам зручно нести в руці. Шиємо самі в ЗооБазі, надійні блискавки й щільне дно наша вимога до переносок. Відправляємо Новою Поштою по Україні, для магазинів і дропшиперів діють оптові умови.</description_ua>
-        <keywords>сумка капсула, сумки та переноски, швейні вироби, zoobaza, zbmokriy</keywords>
-        <keywords_ua>сумка капсула, сумки та переноски, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
       <offer id="s2_4676" available="true" group_id="2453293">
         <price>1584</price>
@@ -118712,42 +118625,6 @@
         <param name="Марка/Лінія">Pretty Love</param>
         <vendorCode>s3_BW-022047</vendorCode>
       </offer>
-      <offer id="s3_3071" available="true">
-        <erp>s3_42-05227320000</erp>
-        <barcode>4892503050653</barcode>
-        <quantity_in_stock>1</quantity_in_stock>
-        <url>https://bliss-club.com/product/seks-lyalka-nmc-lalka-fatima-fong</url>
-        <price>2180</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s3_70</categoryId>
-        <picture>https://images.bliss-club.com/products/42-05227320000/1.jpg</picture>
-        <name>Надувная секс-кукла NMC Fatima Fong, полненькая</name>
-        <name_ua>Надувна секс-лялька NMC Fatima Fong, пишна</name_ua>
-        <vendor>ORION</vendor>
-        <description>Надувная секс-кукла Fatima Fong от бренда NMC (линейка Orion) выполнена в формате пышнотелой женской фигуры естественных размеров, рассчитанной на мужскую аудиторию. Кукла изготовлена из ПВХ телесного цвета, надувается воздухом и имеет три рабочих отверстия — рот, вагину и анус — для реалистичной имитации полового контакта. Благодаря мягкой и эластичной структуре ПВХ изделие легко принимает форму и компактно складывается для хранения или транспортировки.
-
-Перед первым использованием куклу рекомендуется надуть и тщательно проверить на герметичность, а после контакта — очистить тёплой водой с мягким средством для интимной гигиены или специальным очистителем для секс-игрушек; полностью высушить перед хранением. Из-за материала ПВХ рекомендуем использовать лубриканты на водной основе, так как силиконовые и масляные средства могут ухудшать состояние поверхности изделия.
-
-Материал: ПВХ
-Цвет: Телесный
-Количество отверстий: 3 (рот, вагина, анус)
-Способ надувания: воздух (ручной насос/рот)
-Страна производитель: Китай</description>
-        <description_ua>Надувна секс-лялька Fatima Fong від бренду NMC (лінійка Orion) виконана у форматі пишнотілої жіночої фігури природних розмірів, орієнтованої на чоловічу аудиторію. Лялька виготовлена з ПВХ тілесного кольору, надувається повітрям і має три робочі отвори — рот, вагіну та анус — для реалістичної імітації статевого контакту. Через м'яку та еластичну структуру ПВХ вироб легко приймає форму та компактно складається для зберігання чи транспортування.
-
-Перед першим використанням ляльку рекомендується надути та ретельно перевірити на герметичність, а після контакту — очистити теплою водою з мʼяким засобом для інтимної гігієни або спеціальним очищувачем для секс-іграшок; повністю висушити перед зберіганням. Через матеріал ПВХ радимо застосовувати лубриканти на водній основі, оскільки силіконові та олійні засоби можуть погіршувати стан поверхні виробу.
-
-Матеріал: ПВХ
-Колір: Тілесний
-Кількість отворів: 3 (рот, вагіна, анус)
-Спосіб надування: повітря (ручний насос/рот)
-Країна виробник: Китай</description_ua>
-        <param name="Матеріал">ПВХ</param>
-        <param name="Колір">Тілесний</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Марка/Лінія">ORION</param>
-        <vendorCode>s3_42-05227320000</vendorCode>
-      </offer>
       <offer id="s3_18020" available="true">
         <erp>s3_BI-014396</erp>
         <barcode>6959532331608</barcode>
@@ -131087,10 +130964,10 @@
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-1.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-2.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-2.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-3.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-3.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-4.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-3.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-4.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-4.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-5.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-5.jpg</picture>
         <name>Вібратор на присосці PRETTY LOVE Stellan Wand Massager, з поштовховими рухами та ротацією, 23 см</name>
@@ -142859,7 +142736,7 @@ Plug Large Загальна довжина 9,7 см, довжина вставк
       <offer id="s3_44814" available="true">
         <erp>s3_BM-009240N</erp>
         <barcode>6959532329209</barcode>
-        <quantity_in_stock>18</quantity_in_stock>
+        <quantity_in_stock>17</quantity_in_stock>
         <url>https://bliss-club.com/product/masturbator-crazy-bull-sarah-tilesnyy</url>
         <price>540</price>
         <currencyId>UAH</currencyId>
@@ -150841,7 +150718,7 @@ Diilon допомагає відстрочити еякуляцію, подов�
       <offer id="s3_38164" available="true">
         <erp>s3_59-00005</erp>
         <barcode>5903661803759</barcode>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <url>https://bliss-club.com/product/seks-lyalka-lalka-hydraulik-plumber-male-doll</url>
         <price>1000</price>
         <currencyId>UAH</currencyId>
@@ -151590,7 +151467,7 @@ Diilon допомагає відстрочити еякуляцію, подов�
       <offer id="s3_42202" available="true">
         <erp>s3_BW-008103ZR</erp>
         <barcode>6959532327083</barcode>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <url>https://bliss-club.com/product/vibrator-na-prysostsi-baile-beautiful-bergrisi-vibration-102</url>
         <price>1045</price>
         <currencyId>UAH</currencyId>
@@ -162282,14 +162159,13 @@ Diilon допомагає відстрочити еякуляцію, подов�
         <barcode>4049369015108</barcode>
         <quantity_in_stock>10</quantity_in_stock>
         <url>https://bliss-club.com/product/symulyator-oralnoho-seksu-dlya-zhinok-satisfyer-penguin-chornyy</url>
-        <price>2305</price>
+        <price>2310</price>
         <currencyId>UAH</currencyId>
         <categoryId>s3_107</categoryId>
-        <picture>https://images.bliss-club.com/products/73-9015108/1.png</picture>
-        <picture>https://images.bliss-club.com/products/73-9015108/2.png</picture>
-        <picture>https://images.bliss-club.com/products/73-9015108/3.png</picture>
-        <picture>https://images.bliss-club.com/products/73-9015108/4.png</picture>
-        <picture>https://images.bliss-club.com/products/73-9015108/5.png</picture>
+        <picture>https://images.bliss-club.com/products/73-9015108/1797617392965-1.webp</picture>
+        <picture>https://images.bliss-club.com/products/73-9015108/1797617392965-2.webp</picture>
+        <picture>https://images.bliss-club.com/products/73-9015108/1797617392965-3.webp</picture>
+        <picture>https://images.bliss-club.com/products/73-9015108/1797617392965-4.webp</picture>
         <name>Симулятор орального сексу для жінок Satisfyer Penguin, чорний</name>
         <name_ua>Симулятор орального сексу для жінок Satisfyer Penguin, чорний</name_ua>
         <vendor>SATISFYER</vendor>
