@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-20 12:43">
+<yml_catalog date="2026-12-20 16:52">
   <shop>
     <name>Мій Магазин</name>
     <company>ФОП</company>
@@ -1040,41 +1040,6 @@
         <param name="Бренд">Vintage</param>
         <param name="Размеры (см)">43х35х12</param>
         <param name="Иконки">BESTSELLER|TopPrice</param>
-      </offer>
-      <offer id="s1_47358" group_id="111359420" available="true">
-        <url>https://sumkioptom.com.ua/cumka-muzhskaya-s-effektom-stariny-vintage-14697-korichnevaya.html</url>
-        <oldprice>5669</oldprice>
-        <price>4308</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_62</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/9/88658457201977_+a2e63d2dcc.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/9/85056202557100_+53464c1106.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/9/59928286681223_+1bfade253b.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/9/45482603931728_+0e7550f564.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/9/51049114547935_+69d8771c1a.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/9/51174975274107_+ab7c3a2a10.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/9/cumka-muzhskaya-s-effektom-stariny-vintage-14697-korichnevaya.html-40849594997804_+99598d4f86.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/9/cumka-muzhskaya-s-effektom-stariny-vintage-14697-korichnevaya.html-39008171185274_+84f5fa7a42.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/9/73489830918627_+81ec4cca33.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/9/91806752954970_+89f17ca661.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/9/47033258783114_+bf3fa8d869.jpeg</picture>
-        <vendorCode>s1_14697</vendorCode>
-        <vendor>Vintage</vendor>
-        <name>Cумка мужская с эффектом старины Vintage 14697 Коричневая</name>
-        <description>&lt;p&gt;Цвет: коричневый;&lt;br /&gt;  Материал: натуральная кожа;&lt;br /&gt;  Размеры (ШхВхГ, см): 31,5х26х7 см&lt;br /&gt;  Страна производитель: Китай.&lt;br /&gt;  Бренд: Vintage.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;  - основное отделение под клапаном на молнии;&lt;br /&gt;  - внутри: потайной карман на молнии;&lt;br /&gt;  - 2 накладных открытых кармана для телефона;&lt;br /&gt;  - 2 петли для ручек;&lt;br /&gt;  - внутри крепкая текстильная подкладка коричневого цвета;&lt;br /&gt;  - на тыльной стороне карман на молнии;&lt;br /&gt;  - текстильная ручка на плечо с кожаной вставкой (не снимается);&lt;br /&gt;  -2 кармана на внешней стороне один открытого типа и один закрывается на клапан с магнитом;&lt;/p&gt;    &lt;p&gt;Универсальная сумка с потертостями из натуральной кожи высокого качества. Отлично подойдет на каждый день на работу. Достаточно вместительная и функциональная. Особенностью такой кожи есть, то что она смотрится очень роскошно и дорого с потертостями под старину. Модель удобно носится на плече. Не прихотлива в уходе. Сумка способна точно дополнить ваш образ и придать шарма вашему стилю. Если вы выберете такую сумку на подарок- точно не ошибетесь.&amp;nbsp;&lt;/p&gt;  </description>
-        <name_ua>Сумка чоловіча з ефектом старовини Vintage 14697 Коричнева</name_ua>
-        <description_ua>&lt;p&gt;Колір: коричневий;&lt;br /&gt;  Матеріал: натуральна шкіра;&lt;br /&gt;  Розміри (ШхВхГ, см): 31,5х26х7 см&lt;br /&gt;  Країна виробник: Китай.&lt;br /&gt;  Бренд: Vintage.&lt;br /&gt;  &lt;strong&gt;Опис:&amp;nbsp;&lt;/strong&gt;&lt;br /&gt;  - основне відділення під клапаном на змійці;&lt;br /&gt;  - всередині: потайна кишеня на змійці;&lt;br /&gt;  - 2 накладні відкриті кишені для телефону;&lt;br /&gt;  - 2 петлі для ручок;&lt;br /&gt;  - всередині міцна текстильна підкладка коричневого кольору;&lt;br /&gt;  - на тильній стороні кишеня на змійці;&lt;br /&gt;  - текстильна ручка на плече зі шкіряною вставкою (не знімається);&lt;br /&gt;  -2 кишені на зовнішній стороні одна відкритого типу і одна закривається на клапан з магнітом;&lt;/p&gt;    &lt;p&gt;Універсальна сумка з потертостями з натуральної шкіри високої якості. Відмінно підійде на кожен день на роботу.&amp;nbsp; Досить містка і функціональна. Особливістю такої шкіри є, те&amp;nbsp;що вона виглядає дуже розкішно і дорого з потертостями під старовину. Модель зручно носиться на плечі. Також не вибаглива в догляді. Сумка здатна&amp;nbsp; доповнити ваш образ і надати шарму вашому стилю. Якщо ви виберете таку сумку на подарунок-точно не помилитеся.&amp;nbsp;&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;&lt;!-- p--&gt;&lt;/strong&gt;&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Коричневий</param>
-        <param name="Пол">Мужской</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Особенности сумки">Винтажный стиль|Деловой стиль</param>
-        <param name="Можно носить">Через плечо</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Размер">Средние</param>
-        <param name="Бренд">Vintage</param>
-        <param name="Размеры (см)">31,5х26х7</param>
       </offer>
       <offer id="s1_47364" group_id="111365420" available="true">
         <url>https://sumkioptom.com.ua/bananka-vintage-20011-korichnevaya.html</url>
@@ -5779,6 +5744,34 @@
         <param name="Размеры (см)">9,5х13</param>
         <param name="Иконки">TopPrice</param>
       </offer>
+      <offer id="s1_49381" group_id="116696415" available="true">
+        <url>https://sumkioptom.com.ua/oblozhka-na-pasport-shvigel-13836-zelenaya.html</url>
+        <oldprice>800</oldprice>
+        <price>448</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_94</categoryId>
+        <quantity_in_stock>1</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/32/33162624284469_+75c96c5d5c.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/32/73771504308534_+ee04c0215a.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/32/oblozhka-na-pasport-shvigel-13836-zelenaya.html-65249234387109_+6d849f668c.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/32/oblozhka-na-pasport-shvigel-13836-zelenaya.html-15894115694333_+e75a175040.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/32/51766187260972_+8e89f98fe1.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/32/29614020616194_+741efa6a86.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/32/28084483351486_+059c5b3c94.jpeg</picture>
+        <vendorCode>s1_13836</vendorCode>
+        <vendor>SHVIGEL</vendor>
+        <name>Обложка на паспорт SHVIGEL 13836 Зеленая</name>
+        <description>&lt;p&gt;Материал: натуральная кожа высокого качества;&lt;br /&gt;  Цвет: зеленый;&lt;br /&gt;  Размеры (ШхВ, см): 9,5х13.&lt;/p&gt;    &lt;p&gt;Дизайнерская обложка на паспорт из натуральной кожи. Рисунок на лицевой стороне изделия сделан в стиле индейского талисмана Ловца Снов (dreamcatcher). Внутри обложки Вы найдете тесненный логотип компании-производителя SHVIGEL. Обложка на паспорт поставляется в фирменном текстильном мешочке.&amp;nbsp;&lt;/p&gt;  </description>
+        <name_ua>Обкладинка на паспорт SHVIGEL 13836 Зелена</name_ua>
+        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра високої якості;&lt;br /&gt;  Колір: зелений;&lt;br /&gt;  Розміри (ШхВ, см): 9,5х13. &lt;!-- P--&gt;&lt;/p&gt;    &lt;p&gt;Дизайнерська обкладинка на паспорт з натуральної шкіри. Малюнок на лицевій стороні виробу зроблений в стилі індіанського талісмана Ловця Снів (dreamcatcher). Всередині обкладинки Ви знайдете тиснення з логотипом компанії-виробника SHVIGEL. Обкладинка на паспорт поставляється в фірмовому текстильному мішечку.&lt;!-- p--&gt;&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Зелений</param>
+        <param name="Пол">Унисекс</param>
+        <param name="Страна производитель">Украина</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">SHVIGEL</param>
+        <param name="Размеры (см)">9,5х13</param>
+        <param name="Иконки">Хит</param>
+      </offer>
       <offer id="s1_49382" group_id="116697415" available="true">
         <url>https://sumkioptom.com.ua/oblozhka-na-pasport-shvigel-13837-chernyj.html</url>
         <oldprice>830</oldprice>
@@ -6264,6 +6257,41 @@
         <param name="Бренд">Vintage</param>
         <param name="Размеры (см)">47,5х32х23</param>
         <param name="Количество">1</param>
+      </offer>
+      <offer id="s1_49891" group_id="111853420" available="true">
+        <url>https://sumkioptom.com.ua/sumka-muzhskaya-shvigel-11108-kozhanaya-korichnevaya.html</url>
+        <oldprice>6480</oldprice>
+        <price>5767</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_62</categoryId>
+        <quantity_in_stock>1</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/42/74097741068345_+26c9851fed.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/42/83118819212127_+9945e90ed9.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/42/99847553071928_+b3cd9c3254.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/42/44778085747707_+0f904a21d9.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/42/21024552167933_+fa5ad1bcf1.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/42/44355598574538_+4e9bdf0c3f.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/42/sumka-muzhskaya-shvigel-11108-kozhanaya-korichnevaya.html-50348667806594_+a5b09174a1.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/42/sumka-muzhskaya-shvigel-11108-kozhanaya-korichnevaya.html-61926039284315_+4436ef03e7.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/42/78240015567195_+186f20feb6.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/42/30788438581999_+d66fa28b20.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/42/68230473234897_+52d626fa42.jpeg</picture>
+        <vendorCode>s1_11108</vendorCode>
+        <vendor>SHVIGEL</vendor>
+        <name>Сумка мужская SHVIGEL 11108 кожаная Коричневая</name>
+        <description>&lt;p&gt;Материал: натуральная винтажная кожа;&lt;br /&gt;  Размеры (ШхВхГ, см): 34х25х6;&lt;br /&gt;  Цвет: коричневый;&lt;br /&gt;  Страна производитель: Украина.&lt;br /&gt;  &lt;br /&gt;  Описание:&lt;br /&gt;  - два больших отделения;&lt;br /&gt;  - карман-перегородка на молнии;&lt;br /&gt;  - один боковой карман на молнии;&lt;br /&gt;  - два небольших кармана для телефона и мелочей, два отделения для ручек;&lt;br /&gt;  - кожаное кольцо на кнопке, для ключей;&lt;br /&gt;  - снаружи &amp;ndash; большой карман на молнии, на передней части и карман на змейке, на задней части;&lt;br /&gt;  - синяя подкладка из прочной ткани;&lt;br /&gt;  - цвет фурнитуры: серебро;&lt;br /&gt;  - регулируемый плечевой ремень;&lt;br /&gt;  - сумка закрывается на молнию;&amp;nbsp;&lt;br /&gt;  - аксессуар упакован в пылезащитный чехол.&lt;br /&gt;  Современная коричневая мужская сумка, из натуральной винтажной кожи, формата-А4, с двумя удобными ручками для повседневного использования,&lt;br /&gt;  позволяющая, носить папку с документами и личные вещи. Идеально подходит деловым людям, которые идут в ногу со временем.&lt;/p&gt;  </description>
+        <name_ua>Сумка чоловіча SHVIGEL 11108 шкіряна Коричнева</name_ua>
+        <description_ua>&lt;p&gt;Матеріал: натуральна вінтажна шкіра;&lt;br /&gt;  Розміри (ШхВхГ, см): 34х25х6;&lt;br /&gt;  Колір: коричневий;&lt;br /&gt;  Країна виробник: Україна.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості&lt;/strong&gt;:&lt;br /&gt;  - два великих відділення;&lt;br /&gt;  - кишеня-перегородка на блискавці;&lt;br /&gt;  - одна&amp;nbsp;бокова кишеня на блискавці;&lt;br /&gt;  - дві&amp;nbsp;невеликі&amp;nbsp;кишені для телефону і дрібниць, два відділення для ручок;&lt;br /&gt;  - шкіряне кільце на кнопці, для ключів;&lt;br /&gt;  - зовні велика кишеня на блискавці, на передній частині і кишеня&amp;nbsp;на змійці, на задній частині;&lt;br /&gt;  - синя підкладка з міцної тканини;&lt;br /&gt;  - колір фурнітури: срібло;&lt;br /&gt;  - регульований плечовий ремінь;&lt;br /&gt;  - сумка закривається на блискавку;&amp;nbsp;&lt;br /&gt;  - аксесуар упакований в пилозахисний чохол.&lt;/p&gt;    &lt;p&gt;Сучасна коричнева чоловіча сумка, з натуральної вінтажної&amp;nbsp;шкіри, формату-А4, з двома зручними ручками для повсякденного використання,&lt;br /&gt;  що дозволяє, носити папку з документами і особисті речі. Ідеально підходить діловим людям, які йдуть в ногу з часом. &lt;!-- P--&gt;&lt;/p&gt;    &lt;p&gt;&amp;nbsp;&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Коричневий</param>
+        <param name="Пол">Мужской</param>
+        <param name="Страна производитель">Украина</param>
+        <param name="Особенности сумки">Вмещает А4|Для документов|Деловой стиль</param>
+        <param name="Можно носить">На спине</param>
+        <param name="Формат">Горизонтальный</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Размер">Большие</param>
+        <param name="Бренд">SHVIGEL</param>
+        <param name="Размеры (см)">34х25х6</param>
       </offer>
       <offer id="s1_49911" group_id="111873420" available="true">
         <url>https://sumkioptom.com.ua/sumka-muzhskaya-vintage-14219-transformer-chernaya.html</url>
@@ -7113,6 +7141,42 @@
         <param name="Бренд">ST Leather</param>
         <param name="Размеры (см)">12х7,5х2,5</param>
         <param name="Тип кошелька">портмоне</param>
+      </offer>
+      <offer id="s1_50206" group_id="19963421" available="true">
+        <url>https://sumkioptom.com.ua/gorizontalnyj-tonkij-koshelek-iz-kozhi-zhenskij-st-leather-19325-rozovyj.html</url>
+        <oldprice>1573</oldprice>
+        <price>1415</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_33</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/7/88934075355461_+a9db6ff3a3.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/57457735511346_+db5a4ee8de.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/gorizontalnyj-tonkij-koshelek-iz-kozhi-zhenskij-st-leather-19325-rozovyj.html-20192070768376_+0ee518ccc5.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/gorizontalnyj-tonkij-koshelek-iz-kozhi-zhenskij-st-leather-19325-rozovyj.html-56311848040619_+202ee29486.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/40062962126756_+4f3c990df5.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/27912089566515_+7c33a987be.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/25683578342874_+e397e0e6fe.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/58481491814029_+10d4d7a084.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/63282001374875_+d9ddf572cd.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/92477249278860_+36da82421f.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/95773329177368_+5c76155e90.jpeg</picture>
+        <vendorCode>s1_19325</vendorCode>
+        <vendor>ST Leather</vendor>
+        <name>Горизонтальный тонкий кошелек из кожи женский ST Leather 19325 Розовый</name>
+        <description>&lt;p&gt;Материал: натуральная кожа;&lt;br /&gt;  Цвет: розовый;&lt;br /&gt;  Размеры (ШхВхГ): 19х9,5х2,5.&lt;br /&gt;  Страна производства: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;br /&gt;  основное отделение для купюр;&lt;br /&gt;  2 скрытых открытых кармана;&lt;br /&gt;  8 слотов для кредиток;&lt;br /&gt;  карман на молнии на тыльной стороне;&lt;br /&gt;  кошелек закрывается на молнию.&lt;br /&gt;  Женский кошелек нежно-розового цвета. Изделие добавит вам легкости. Аксессуар тонкий и компактного размера. Легко поместится в сумочку и удобно лежит в руке. Качественный кошелек будет по душе любой девушке. Выглядит очень модно и стильно. Дизайн кошелька продуман до мелочей. Прослужит такой кошелек вам далеко не один год. На нашем сайте модель доступна в разных цветах. Рекомендуем вам данный кошелек, если вы находитесь в поиске подарка.&amp;nbsp;&lt;/p&gt;  </description>
+        <name_ua>Горизонтальний тонкий гаманець зі шкіри жіночий ST Leather 19325 Рожевий</name_ua>
+        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&lt;br /&gt;  Колір рожевий;&lt;br /&gt;  Розміри (ШхВхГ): 19х9,5х2,5.&lt;br /&gt;  Країна виробництва: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;br /&gt;  основне відділення для купюр;&lt;br /&gt;  2 прихованих відкритих кишені;&lt;br /&gt;  8 слотів для кредиток;&lt;br /&gt;  кишеня на блискавці на тильній стороні;&lt;br /&gt;  гаманець закривається на блискавку.&lt;br /&gt;  Жіночий гаманець ніжно-рожевого кольору. Виріб додасть вам легкості. Аксесуар тонкий і компактного розміру. Легко поміститься в сумочку і зручно лежить в руці. Якісний гаманець буде до душі будь-якій дівчині. Виглядає дуже модно і стильно. Дизайн гаманця продуманий до дрібниць. Прослужить такий гаманець вам далеко не один рік. На нашому сайті модель доступна в різних кольорах. Рекомендуємо вам даний гаманець, якщо ви перебуваєте в пошуку подарунка.&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Рожевий</param>
+        <param name="Пол">Женский</param>
+        <param name="Страна происхождения ТМ">Украина</param>
+        <param name="Страна производитель">Китай</param>
+        <param name="Особенности кошелька">молодежные|для карт</param>
+        <param name="Тип застежки">Молния</param>
+        <param name="Формат">Горизонтальный</param>
+        <param name="Размер">Средние|Тонкие</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">ST Leather</param>
+        <param name="Размеры (см)">19х9,5х2,5</param>
       </offer>
       <offer id="s1_50254" group_id="110011421" available="true">
         <url>https://sumkioptom.com.ua/koshelek-iz-kozhi-na-zaschelke-st-leather-19339-chernyj.html</url>
@@ -8900,46 +8964,6 @@
         <param name="Бренд">Vintage</param>
         <param name="Раздел">Кожаные женские сумки</param>
         <param name="Размеры (см)">20х14,5х8,5</param>
-        <param name="Иконки">TopPrice</param>
-      </offer>
-      <offer id="s1_52773" group_id="112709420" available="true">
-        <url>https://sumkioptom.com.ua/stilnyj-muzhskoj-messendzher-iz-naturalnoj-kozhi-vintage-21949-korichnevyj.html</url>
-        <oldprice>1844</oldprice>
-        <price>1328</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_62</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/24/65509347917454_+5c854e3f4a.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/24/82642914964010_+de3e7c133c.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/24/96454047672304_+06b9451e8e.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/24/72857748695897_+1939f0db69.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/24/46757888993910_+3a47b4142e.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/24/33401971416112_+f00dd01836.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/24/35859400349173_+aecc21c2b7.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/24/stilnyj-muzhskoj-messendzher-iz-naturalnoj-kozhi-vintage-21949-korichnevyj.html-91043327142075_+c457f3837e.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/24/stilnyj-muzhskoj-messendzher-iz-naturalnoj-kozhi-vintage-21949-korichnevyj.html-27645242696550_+f68b4f0aeb.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/24/55919872690404_+e59336ce8f.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/24/36201068378610_+c069e922d6.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/24/24360364379287_+84bd270b0a.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/24/32804818368336_+b6bf38e5a4.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/24/18019678922669_+4bb40818cb.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/24/98171550784599_+69744ed98b.jpeg</picture>
-        <vendorCode>s1_21949</vendorCode>
-        <vendor>Vintage</vendor>
-        <name>Стильный мужской мессенджер из натуральной кожи Vintage 21949 Коричневый</name>
-        <description>&lt;p&gt;Цвет: коричневый;&lt;br /&gt;  Материал: натуральная кожа;&lt;br /&gt;  Размер (ШхВхГ, см): 19х25х6,5.&lt;br /&gt;  Страна производитель: Китай.&lt;br /&gt;  Бренд: Vintage.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- основное отделение на молнии;&lt;br /&gt;  - потайной карман на молнии внутри;&lt;br /&gt;  - накладной карман на молнии, на лицевой стороне;&lt;br /&gt;  - встроенный карман под клапаном, на магнитах, на лицевой стороне;&lt;br /&gt;  - два горизонтальных кармана на молниях, на тыльной стороне;&lt;br /&gt;  - съемный текстильный ремень;&lt;/p&gt;    &lt;p&gt;Функциональная сумка из натуральной кожи. Аксессуар состоит из основного отделения на молнии, потайного кармана внутри, накладного кармана на молнии, на лицевой стороне, встроенного кармана под клапаном, на магнитах, на лицевой стороне и двух горизонтальных карманов на молниях сзади. Носить сумку можно на плече, через плечо, а также в руках за ручку. Идеальный вариант как для делового, так и городского стиля.&lt;br /&gt;  &amp;nbsp;&lt;/p&gt;  </description>
-        <name_ua>Стильний чоловічий месенджер з натуральної шкіри Vintage 21949 Коричневий</name_ua>
-        <description_ua>&lt;p&gt;Колір: коричневий;&lt;br /&gt;  Матеріал: натуральна шкіра;&lt;br /&gt;  Розмір (ШхВхГ, см): 19х25х6,5.&lt;br /&gt;  Країна виробник: Китай.&lt;br /&gt;  Бренд: Vintage.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- основне відділення на блискавці;&lt;br /&gt;  - потайна кишеня на блискавці всередині;&lt;br /&gt;  - накладна кишеня на блискавці, на лицьовій стороні;&lt;br /&gt;  - вбудована кишеня під клапаном, на магнітах, на лицьовій стороні;&lt;br /&gt;  - дві горизонтальні кишені на блискавках, на тильній стороні;&lt;br /&gt;  - знімний текстильний ремінь;&lt;/p&gt;    &lt;p&gt;Функціональна сумка із натуральної шкіри. Аксесуар складається з основного відділення на блискавці, потайної кишені всередині, накладної кишені на блискавці, на лицьовій стороні, вбудованої кишені під клапаном, на магнітах, на лицьовій стороні та двох горизонтальних кишень на блискавках ззаду. Носити сумку можна на плечі, через плече, а також у руках за ручку. Ідеальний варіант як для ділового, так і для міського стилю.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Коричневий</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Особенности сумки">Городской стиль|Деловой стиль</param>
-        <param name="Можно носить">В руке|Через плечо</param>
-        <param name="Формат">Вертикальный</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Размер">Средние</param>
-        <param name="Бренд">Vintage</param>
-        <param name="Размеры (см)">19х25х6,5</param>
         <param name="Иконки">TopPrice</param>
       </offer>
       <offer id="s1_52871" group_id="111286421" available="true">
@@ -12027,75 +12051,6 @@
         <param name="Размер">Средние</param>
         <param name="Бренд">SHVIGEL</param>
         <param name="Размеры (см)">20х22х4</param>
-      </offer>
-      <offer id="s1_54614" group_id="111834421" available="true">
-        <url>https://sumkioptom.com.ua/zhenskij-koshelek-tony-perotti-naturalnaya-kozha-cortina-5063-90268-korichnevyj.html</url>
-        <price>2487</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_33</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/15/27427612318537_+d1ac0af751.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/15/77283081631399_+4e2c0eceeb.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/15/94079464095547_+369af0ad64.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/15/32930093846622_+58e92339e9.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/15/68950891450434_+381720ca31.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/15/92983130146305_+581835682c.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/15/11494268744537_+26fcb0e0a2.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/15/28337213580107_+5b4af42fc4.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/15/23692342732416_+297c0adfd2.jpg</picture>
-        <vendorCode>s1_90268</vendorCode>
-        <vendor>Tony Perotti</vendor>
-        <name>Женский кошелек Tony Perotti натуральная кожа Cortina 5063 (90268) Коричневый</name>
-        <description>&lt;p&gt;&lt;strong&gt;Основные характеристики:&lt;/strong&gt;&lt;br /&gt; Бренд: Tony Perotti&lt;br /&gt; Материал: кожа&lt;br /&gt; Цвет: коричневый&lt;br /&gt; Размер: 11 х 9 см&lt;br /&gt; Форма кошелька: вертикальная&lt;br /&gt; Тип кошелька: под сложенную купюру&lt;br /&gt; Отделение для денег: 1 отделение&lt;br /&gt; Слоты для карт: 6-10 слотов&lt;br /&gt; Тип застежки: на кнопке&lt;br /&gt; Монетница: на кнопке&lt;br /&gt; Фурнитура: стального цвета&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Преимущества модели:&lt;/strong&gt;&lt;br /&gt; компактный размер&lt;br /&gt; стильный дизайн&lt;br /&gt; высокое качество материалов&lt;br /&gt; удобная организация отделений&lt;br /&gt; легкость в использовании&lt;br /&gt; упаковка в картонную коробку коллекции Cortina&lt;/p&gt; &lt;p&gt;Женское портмоне из натуральной гладкой мягкой кожи теленка (Nappa) от итальянского бренда Tony Perotti. Кошелек закрывается на кнопку, имеет одно отделение для купюр, 8 слотов для карточек и сетчатое отделение. На тыльной стороне расположен монетник на кнопке, что добавляет удобства в использовании.&lt;/p&gt; &lt;p&gt;Этот кошелек сочетает в себе элегантность и функциональность, что делает его идеальным аксессуаром для современной женщины.&lt;/p&gt;</description>
-        <name_ua>Жіночий гаманець Tony Perotti натуральна шкіра Cortina 5063 (90268) Коричневий</name_ua>
-        <description_ua>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt;&lt;br /&gt; Бренд: Tony Perotti&lt;br /&gt; Матеріал: шкіра&lt;br /&gt; Колір: коричневий&lt;br /&gt; Розмір: 11 х 9 см&lt;br /&gt; Форма гаманця: вертикальна&lt;br /&gt; Тип гаманця: під складену купюру&lt;br /&gt; Відділення для грошей: 1 відділення&lt;br /&gt; Слоти для карт: 6-10 слотів&lt;br /&gt; Тип застібки: на кнопці&lt;br /&gt; Монетниця: на кнопці&lt;br /&gt; Фурнітура: сталевого кольору&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Переваги моделі:&lt;/strong&gt;&lt;br /&gt; компактний розмір&lt;br /&gt; стильний дизайн&lt;br /&gt; висока якість матеріалів&lt;br /&gt; зручна організація відділень&lt;br /&gt; легкість у використанні&lt;br /&gt; упаковка в картонну коробку колекції Cortina&lt;/p&gt; &lt;p&gt;Жіноче портмоне з натуральної гладкої м&amp;#39;якої шкіри теляти (Nappa) від італійського бренду Tony Perotti. Гаманець закривається на кнопку, має одне відділення для купюр, 8 слотів для карток та сітчасте відділення. На тильній стороні розташований монетник на кнопці, що додає зручності у використанні.&lt;/p&gt; &lt;p&gt;Цей гаманець поєднує в собі елегантність та функціональність, що робить його ідеальним аксесуаром для сучасної жінки.&lt;/p&gt;</description_ua>
-        <param name="Цвет">Коричневий</param>
-        <param name="Пол">Женский</param>
-        <param name="Страна происхождения ТМ">Италия</param>
-        <param name="Страна производитель">Италия</param>
-        <param name="Особенности кошелька">с монетницей</param>
-        <param name="Тип застежки">Кнопка</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Размер">Средние</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">Tony Perotti</param>
-        <param name="Размеры (см)">11x9</param>
-      </offer>
-      <offer id="s1_50206" group_id="19963421" available="true">
-        <url>https://sumkioptom.com.ua/gorizontalnyj-tonkij-koshelek-iz-kozhi-zhenskij-st-leather-19325-rozovyj.html</url>
-        <oldprice>1573</oldprice>
-        <price>1415</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_33</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/7/88934075355461_+a9db6ff3a3.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/57457735511346_+db5a4ee8de.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/gorizontalnyj-tonkij-koshelek-iz-kozhi-zhenskij-st-leather-19325-rozovyj.html-20192070768376_+0ee518ccc5.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/gorizontalnyj-tonkij-koshelek-iz-kozhi-zhenskij-st-leather-19325-rozovyj.html-56311848040619_+202ee29486.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/40062962126756_+4f3c990df5.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/27912089566515_+7c33a987be.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/25683578342874_+e397e0e6fe.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/58481491814029_+10d4d7a084.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/63282001374875_+d9ddf572cd.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/92477249278860_+36da82421f.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/95773329177368_+5c76155e90.jpeg</picture>
-        <vendorCode>s1_19325</vendorCode>
-        <vendor>ST Leather</vendor>
-        <name>Горизонтальный тонкий кошелек из кожи женский ST Leather 19325 Розовый</name>
-        <description>&lt;p&gt;Материал: натуральная кожа;&lt;br /&gt;  Цвет: розовый;&lt;br /&gt;  Размеры (ШхВхГ): 19х9,5х2,5.&lt;br /&gt;  Страна производства: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;br /&gt;  основное отделение для купюр;&lt;br /&gt;  2 скрытых открытых кармана;&lt;br /&gt;  8 слотов для кредиток;&lt;br /&gt;  карман на молнии на тыльной стороне;&lt;br /&gt;  кошелек закрывается на молнию.&lt;br /&gt;  Женский кошелек нежно-розового цвета. Изделие добавит вам легкости. Аксессуар тонкий и компактного размера. Легко поместится в сумочку и удобно лежит в руке. Качественный кошелек будет по душе любой девушке. Выглядит очень модно и стильно. Дизайн кошелька продуман до мелочей. Прослужит такой кошелек вам далеко не один год. На нашем сайте модель доступна в разных цветах. Рекомендуем вам данный кошелек, если вы находитесь в поиске подарка.&amp;nbsp;&lt;/p&gt;  </description>
-        <name_ua>Горизонтальний тонкий гаманець зі шкіри жіночий ST Leather 19325 Рожевий</name_ua>
-        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&lt;br /&gt;  Колір рожевий;&lt;br /&gt;  Розміри (ШхВхГ): 19х9,5х2,5.&lt;br /&gt;  Країна виробництва: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;br /&gt;  основне відділення для купюр;&lt;br /&gt;  2 прихованих відкритих кишені;&lt;br /&gt;  8 слотів для кредиток;&lt;br /&gt;  кишеня на блискавці на тильній стороні;&lt;br /&gt;  гаманець закривається на блискавку.&lt;br /&gt;  Жіночий гаманець ніжно-рожевого кольору. Виріб додасть вам легкості. Аксесуар тонкий і компактного розміру. Легко поміститься в сумочку і зручно лежить в руці. Якісний гаманець буде до душі будь-якій дівчині. Виглядає дуже модно і стильно. Дизайн гаманця продуманий до дрібниць. Прослужить такий гаманець вам далеко не один рік. На нашому сайті модель доступна в різних кольорах. Рекомендуємо вам даний гаманець, якщо ви перебуваєте в пошуку подарунка.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Рожевий</param>
-        <param name="Пол">Женский</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Особенности кошелька">молодежные|для карт</param>
-        <param name="Тип застежки">Молния</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Размер">Средние|Тонкие</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">ST Leather</param>
-        <param name="Размеры (см)">19х9,5х2,5</param>
       </offer>
       <offer id="s1_50232" group_id="19989421" available="true">
         <url>https://sumkioptom.com.ua/klyuchnitsa-koshelek-s-karmashkom-zhenskaya-st-leather-19347-krasnaya.html</url>
@@ -31299,6 +31254,39 @@
         <param name="Бренд">Tony Perotti</param>
         <param name="Размеры (см)">11x9</param>
       </offer>
+      <offer id="s1_54614" group_id="111834421" available="true">
+        <url>https://sumkioptom.com.ua/zhenskij-koshelek-tony-perotti-naturalnaya-kozha-cortina-5063-90268-korichnevyj.html</url>
+        <price>2487</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_33</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/15/27427612318537_+d1ac0af751.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/15/77283081631399_+4e2c0eceeb.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/15/94079464095547_+369af0ad64.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/15/32930093846622_+58e92339e9.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/15/68950891450434_+381720ca31.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/15/92983130146305_+581835682c.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/15/11494268744537_+26fcb0e0a2.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/15/28337213580107_+5b4af42fc4.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/15/23692342732416_+297c0adfd2.jpg</picture>
+        <vendorCode>s1_90268</vendorCode>
+        <vendor>Tony Perotti</vendor>
+        <name>Женский кошелек Tony Perotti натуральная кожа Cortina 5063 (90268) Коричневый</name>
+        <description>&lt;p&gt;&lt;strong&gt;Основные характеристики:&lt;/strong&gt;&lt;br /&gt; Бренд: Tony Perotti&lt;br /&gt; Материал: кожа&lt;br /&gt; Цвет: коричневый&lt;br /&gt; Размер: 11 х 9 см&lt;br /&gt; Форма кошелька: вертикальная&lt;br /&gt; Тип кошелька: под сложенную купюру&lt;br /&gt; Отделение для денег: 1 отделение&lt;br /&gt; Слоты для карт: 6-10 слотов&lt;br /&gt; Тип застежки: на кнопке&lt;br /&gt; Монетница: на кнопке&lt;br /&gt; Фурнитура: стального цвета&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Преимущества модели:&lt;/strong&gt;&lt;br /&gt; компактный размер&lt;br /&gt; стильный дизайн&lt;br /&gt; высокое качество материалов&lt;br /&gt; удобная организация отделений&lt;br /&gt; легкость в использовании&lt;br /&gt; упаковка в картонную коробку коллекции Cortina&lt;/p&gt; &lt;p&gt;Женское портмоне из натуральной гладкой мягкой кожи теленка (Nappa) от итальянского бренда Tony Perotti. Кошелек закрывается на кнопку, имеет одно отделение для купюр, 8 слотов для карточек и сетчатое отделение. На тыльной стороне расположен монетник на кнопке, что добавляет удобства в использовании.&lt;/p&gt; &lt;p&gt;Этот кошелек сочетает в себе элегантность и функциональность, что делает его идеальным аксессуаром для современной женщины.&lt;/p&gt;</description>
+        <name_ua>Жіночий гаманець Tony Perotti натуральна шкіра Cortina 5063 (90268) Коричневий</name_ua>
+        <description_ua>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt;&lt;br /&gt; Бренд: Tony Perotti&lt;br /&gt; Матеріал: шкіра&lt;br /&gt; Колір: коричневий&lt;br /&gt; Розмір: 11 х 9 см&lt;br /&gt; Форма гаманця: вертикальна&lt;br /&gt; Тип гаманця: під складену купюру&lt;br /&gt; Відділення для грошей: 1 відділення&lt;br /&gt; Слоти для карт: 6-10 слотів&lt;br /&gt; Тип застібки: на кнопці&lt;br /&gt; Монетниця: на кнопці&lt;br /&gt; Фурнітура: сталевого кольору&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Переваги моделі:&lt;/strong&gt;&lt;br /&gt; компактний розмір&lt;br /&gt; стильний дизайн&lt;br /&gt; висока якість матеріалів&lt;br /&gt; зручна організація відділень&lt;br /&gt; легкість у використанні&lt;br /&gt; упаковка в картонну коробку колекції Cortina&lt;/p&gt; &lt;p&gt;Жіноче портмоне з натуральної гладкої м&amp;#39;якої шкіри теляти (Nappa) від італійського бренду Tony Perotti. Гаманець закривається на кнопку, має одне відділення для купюр, 8 слотів для карток та сітчасте відділення. На тильній стороні розташований монетник на кнопці, що додає зручності у використанні.&lt;/p&gt; &lt;p&gt;Цей гаманець поєднує в собі елегантність та функціональність, що робить його ідеальним аксесуаром для сучасної жінки.&lt;/p&gt;</description_ua>
+        <param name="Цвет">Коричневий</param>
+        <param name="Пол">Женский</param>
+        <param name="Страна происхождения ТМ">Италия</param>
+        <param name="Страна производитель">Италия</param>
+        <param name="Особенности кошелька">с монетницей</param>
+        <param name="Тип застежки">Кнопка</param>
+        <param name="Формат">Горизонтальный</param>
+        <param name="Размер">Средние</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">Tony Perotti</param>
+        <param name="Размеры (см)">11x9</param>
+      </offer>
       <offer id="s1_54615" group_id="111835421" available="true">
         <url>https://sumkioptom.com.ua/zhenskij-koshelek-tony-perotti-naturalnaya-kozha-cortina-5063-90269-sinij.html</url>
         <price>2487</price>
@@ -44073,7 +44061,7 @@
         <price>5561</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>6</quantity_in_stock>
+        <quantity_in_stock>7</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/50/27749586422825_+64eee99f75.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/50/43060035556328_+a58cf61091.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/50/sumka-muzhskaya-vintage-14369-korichnevaya.html-77245584841910_+9deeaa05ac.jpg</picture>
@@ -48354,7 +48342,7 @@
         <price>281</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_37</categoryId>
-        <quantity_in_stock>10</quantity_in_stock>
+        <quantity_in_stock>9</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/27/74887870670588_+408caf3951.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/27/74731392095497_+99df000d55.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/27/kombinirovannaya-klyuchnitsa-iz-naturalnoj-kozhi-shvigel-13952.html-90861249516539_+a40680c5ca.jpg</picture>
@@ -51490,7 +51478,7 @@
         <price>475</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_42</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/50/57820758593931_+745e343cdd.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/50/83580350846393_+cd8938be43.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/50/73878877077956_+587558259c.jpg</picture>
@@ -58432,7 +58420,7 @@
         <price>1088</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_33</categoryId>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/17/39435966636698_+7d2277fc04.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/17/69218706466984_+6bd06b3b0b.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/17/73851559682726_+db3ad95012.jpg</picture>
@@ -65737,7 +65725,7 @@
         <price>1050</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_29</categoryId>
-        <quantity_in_stock>19</quantity_in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/9/38705235314367_+c0f4d01e2e.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/9/41832883678270_+6f41280622.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/9/17817798114347_+c3bd3610ab.jpg</picture>
@@ -110332,7 +110320,7 @@
       <offer id="s3_41314" available="true">
         <erp>s3_63-00045</erp>
         <barcode>6972775511620</barcode>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <url>https://bliss-club.com/product/podviynyy-masturbator-foxshow</url>
         <price>1790</price>
         <currencyId>UAH</currencyId>
@@ -112634,6 +112622,43 @@
         <param name="Марка/Лінія">COBECO</param>
         <vendorCode>s3_2-00105</vendorCode>
       </offer>
+      <offer id="s3_48203" available="true">
+        <erp>s3_30-10459-X-TRANSPA</erp>
+        <barcode>8713221399298</barcode>
+        <quantity_in_stock>5</quantity_in_stock>
+        <url>https://bliss-club.com/product/erektsiyne-kiltse-power-stretchy-rings-clear-2pcs</url>
+        <price>170</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s3_37</categoryId>
+        <picture>https://images.bliss-club.com/products/30-10459-X-TRANSPA/3.jpg</picture>
+        <picture>https://images.bliss-club.com/products/30-10459-X-TRANSPA/1.png</picture>
+        <picture>https://images.bliss-club.com/products/30-10459-X-TRANSPA/2.png</picture>
+        <name>Эрекционное кольцо SCALA Power Stretchy Rings, прозрачное, 2 шт.</name>
+        <name_ua>Ерекційне кільце SCALA Power Stretchy Rings, прозоре, 2 шт.</name_ua>
+        <vendor>SCALA</vendor>
+        <description>Эрекционное кольцо SCALA Power Stretchy Rings — набор из двух прозрачных колец из эластичного силикона, предназначенных для фиксации у основания полового члена. Материал мягко растягивается и плотно облегает, благодаря чему кольцо подходит для разных обхватов без необходимости точного подбора размера. Такие кольца замедляют отток крови из эрегированного органа, что помогает дольше поддерживать эрекцию во время полового акта.
+
+Силикон приятен на ощупь, гипоаллергенен и легко снимается после использования. Изделие можно мыть тёплой водой с мягким мылом до и после применения. Благодаря прозрачному цвету кольцо малозаметно во время использования. Рекомендуется подбирать минимально тугой размер, который комфортно держится, и снимать кольцо при появлении дискомфорта или похолодания.
+
+Материал: силикон
+Цвет: Прозрачный
+Количество в упаковке: 2 шт
+Страна производитель: Китай</description>
+        <description_ua>Ерекційне кільце SCALA Power Stretchy Rings — набір із двох прозорих кілець з еластичного силікону, призначених для фіксації на основі статевого члена. Матеріал м'яко розтягується та щільно облягає, завдяки чому кільце підходить для різних обхватів без необхідності точно підбирати розмір. Такі кільця сповільнюють відтік крові з ерегованого органу, що допомагає підтримувати ерекцію довше протягом статевого акту.
+
+Силікон приємний на дотик, гіпоалергенний і легко знімається після використання. Виріб можна мити теплою водою з м'яким милом перед та після застосування. Через прозорий колір кільце малопомітне під час використання. Рекомендується підбирати мінімально тугий розмір, що комфортно тримається, і знімати кільце за появи дискомфорту чи похолодіння.
+
+Матеріал: силікон
+Колір: Прозорий
+Кількість в упаковці: 2 шт
+Країна виробник: Китай</description_ua>
+        <param name="Кількість в упаковці">2 шт</param>
+        <param name="Колір">Прозорий</param>
+        <param name="Матеріал">Силікон</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Марка/Лінія">SCALA</param>
+        <vendorCode>s3_30-10459-X-TRANSPA</vendorCode>
+      </offer>
       <offer id="s3_29556" available="true">
         <erp>s3_BW-007006G</erp>
         <barcode>6959532301373</barcode>
@@ -113497,7 +113522,7 @@
       <offer id="s3_41363" available="true">
         <erp>s3_26-00009</erp>
         <barcode>8466216000098</barcode>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <url>https://bliss-club.com/product/seks-lyalka-b-series-lyla-lalka-krystyna</url>
         <price>885</price>
         <currencyId>UAH</currencyId>
@@ -115135,43 +115160,6 @@
         <param name="Країна виробник">Німеччина</param>
         <param name="Марка/Лінія">PJUR</param>
         <vendorCode>s3_40-10170-01</vendorCode>
-      </offer>
-      <offer id="s3_48203" available="true">
-        <erp>s3_30-10459-X-TRANSPA</erp>
-        <barcode>8713221399298</barcode>
-        <quantity_in_stock>4</quantity_in_stock>
-        <url>https://bliss-club.com/product/erektsiyne-kiltse-power-stretchy-rings-clear-2pcs</url>
-        <price>170</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s3_37</categoryId>
-        <picture>https://images.bliss-club.com/products/30-10459-X-TRANSPA/3.jpg</picture>
-        <picture>https://images.bliss-club.com/products/30-10459-X-TRANSPA/1.png</picture>
-        <picture>https://images.bliss-club.com/products/30-10459-X-TRANSPA/2.png</picture>
-        <name>Эрекционное кольцо SCALA Power Stretchy Rings, прозрачное, 2 шт.</name>
-        <name_ua>Ерекційне кільце SCALA Power Stretchy Rings, прозоре, 2 шт.</name_ua>
-        <vendor>SCALA</vendor>
-        <description>Эрекционное кольцо SCALA Power Stretchy Rings — набор из двух прозрачных колец из эластичного силикона, предназначенных для фиксации у основания полового члена. Материал мягко растягивается и плотно облегает, благодаря чему кольцо подходит для разных обхватов без необходимости точного подбора размера. Такие кольца замедляют отток крови из эрегированного органа, что помогает дольше поддерживать эрекцию во время полового акта.
-
-Силикон приятен на ощупь, гипоаллергенен и легко снимается после использования. Изделие можно мыть тёплой водой с мягким мылом до и после применения. Благодаря прозрачному цвету кольцо малозаметно во время использования. Рекомендуется подбирать минимально тугой размер, который комфортно держится, и снимать кольцо при появлении дискомфорта или похолодания.
-
-Материал: силикон
-Цвет: Прозрачный
-Количество в упаковке: 2 шт
-Страна производитель: Китай</description>
-        <description_ua>Ерекційне кільце SCALA Power Stretchy Rings — набір із двох прозорих кілець з еластичного силікону, призначених для фіксації на основі статевого члена. Матеріал м'яко розтягується та щільно облягає, завдяки чому кільце підходить для різних обхватів без необхідності точно підбирати розмір. Такі кільця сповільнюють відтік крові з ерегованого органу, що допомагає підтримувати ерекцію довше протягом статевого акту.
-
-Силікон приємний на дотик, гіпоалергенний і легко знімається після використання. Виріб можна мити теплою водою з м'яким милом перед та після застосування. Через прозорий колір кільце малопомітне під час використання. Рекомендується підбирати мінімально тугий розмір, що комфортно тримається, і знімати кільце за появи дискомфорту чи похолодіння.
-
-Матеріал: силікон
-Колір: Прозорий
-Кількість в упаковці: 2 шт
-Країна виробник: Китай</description_ua>
-        <param name="Кількість в упаковці">2 шт</param>
-        <param name="Колір">Прозорий</param>
-        <param name="Матеріал">Силікон</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Марка/Лінія">SCALA</param>
-        <vendorCode>s3_30-10459-X-TRANSPA</vendorCode>
       </offer>
       <offer id="s3_28824" available="true">
         <erp>s3_42-05511200000</erp>
@@ -116876,7 +116864,7 @@
       <offer id="s3_29092" available="true">
         <erp>s3_67-00062</erp>
         <barcode>5903661801755</barcode>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <url>https://bliss-club.com/product/nasadka-na-chlen-b-series-easylove-stymulator-perfect-sleeve-tilesnyy</url>
         <price>165</price>
         <currencyId>UAH</currencyId>
@@ -122059,31 +122047,6 @@
         <param name="Марка/Лінія">SATISFYER</param>
         <vendorCode>s3_73-4037134</vendorCode>
       </offer>
-      <offer id="s3_1031802" available="true">
-        <erp>s3_BI-300062</erp>
-        <barcode>6959532364354</barcode>
-        <quantity_in_stock>2</quantity_in_stock>
-        <url>https://bliss-club.com/product/vibrator-na-palets-pretty-love-peterson-honey-finger-iz-10-rezhymamy-vibratsiyi</url>
-        <price>725</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s3_172</categoryId>
-        <picture>https://images.bliss-club.com/products/BI-300062/1.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-300062/2.webp</picture>
-        <picture>https://images.bliss-club.com/products/BI-300062/3.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-300062/4.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-300062/5.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-300062/6.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-300062/7.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-300062/8.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-300062/9.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-300062/10.jpg</picture>
-        <name>Вібратор на палець Pretty Love Peterson Honey Finger із 10 режимами вібрації</name>
-        <name_ua>Вібратор на палець Pretty Love Peterson Honey Finger із 10 режимами вібрації</name_ua>
-        <vendor>Pretty Love</vendor>
-        <param name="Країна виробник">Китай</param>
-        <param name="Марка/Лінія">Pretty Love</param>
-        <vendorCode>s3_BI-300062</vendorCode>
-      </offer>
       <offer id="s3_2472" available="true">
         <erp>s3_31-20200</erp>
         <barcode>4026666202004</barcode>
@@ -122126,6 +122089,31 @@
         <param name="Колір">Червоний</param>
         <param name="Марка/Лінія">INVERMA</param>
         <vendorCode>s3_31-20200</vendorCode>
+      </offer>
+      <offer id="s3_1031802" available="true">
+        <erp>s3_BI-300062</erp>
+        <barcode>6959532364354</barcode>
+        <quantity_in_stock>3</quantity_in_stock>
+        <url>https://bliss-club.com/product/vibrator-na-palets-pretty-love-peterson-honey-finger-iz-10-rezhymamy-vibratsiyi</url>
+        <price>725</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s3_172</categoryId>
+        <picture>https://images.bliss-club.com/products/BI-300062/1.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-300062/2.webp</picture>
+        <picture>https://images.bliss-club.com/products/BI-300062/3.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-300062/4.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-300062/5.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-300062/6.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-300062/7.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-300062/8.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-300062/9.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-300062/10.jpg</picture>
+        <name>Вібратор на палець Pretty Love Peterson Honey Finger із 10 режимами вібрації</name>
+        <name_ua>Вібратор на палець Pretty Love Peterson Honey Finger із 10 режимами вібрації</name_ua>
+        <vendor>Pretty Love</vendor>
+        <param name="Країна виробник">Китай</param>
+        <param name="Марка/Лінія">Pretty Love</param>
+        <vendorCode>s3_BI-300062</vendorCode>
       </offer>
       <offer id="s3_19718" available="true">
         <erp>s3_42-05177470000</erp>
@@ -129144,16 +129132,16 @@
         <price>1750</price>
         <currencyId>UAH</currencyId>
         <categoryId>s3_131</categoryId>
-        <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-1.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-1.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-1.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-2.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-2.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-3.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-3.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-4.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-4.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-5.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-4.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-5.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-5.jpg</picture>
         <name>Вібратор на присосці PRETTY LOVE Stellan Wand Massager, з поштовховими рухами та ротацією, 23 см</name>
         <name_ua>Вібратор на присосці PRETTY LOVE Stellan Wand Massager, з поштовховими рухами та ротацією, 23 см</name_ua>
         <vendor>Pretty Love</vendor>
@@ -135324,7 +135312,7 @@ MyLove Men Stud Comfort Delay Med Gel — спеціалізований інт�
       <offer id="s3_1031800" available="true">
         <erp>s3_BI-040252</erp>
         <barcode>6959532365597</barcode>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <url>https://bliss-club.com/product/analna-probka-pretty-love-jotham-z-vibratsiyeyu-ta-riznokolorovym-pidsvichuvannyam</url>
         <price>920</price>
         <currencyId>UAH</currencyId>
@@ -137354,53 +137342,10 @@ MyLove Men Stud Comfort Delay Med Gel — спеціалізований інт�
         <param name="Марка/Лінія">BOSS SERIES</param>
         <vendorCode>s3_60-00057</vendorCode>
       </offer>
-      <offer id="s3_31452" available="true">
-        <erp>s3_63-00064</erp>
-        <barcode>6972775511903</barcode>
-        <quantity_in_stock>1</quantity_in_stock>
-        <url>https://bliss-club.com/product/vibromasazher-krolyk-b-series-z-funktsiyeyu-nahrivu-rozhevyy</url>
-        <price>2435</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s3_27</categoryId>
-        <picture>https://images.bliss-club.com/products/63-00064/1.jpg</picture>
-        <picture>https://images.bliss-club.com/products/63-00064/2.jpg</picture>
-        <picture>https://images.bliss-club.com/products/63-00064/3.jpg</picture>
-        <picture>https://images.bliss-club.com/products/63-00064/4.jpg</picture>
-        <picture>https://images.bliss-club.com/products/63-00064/5.jpg</picture>
-        <picture>https://images.bliss-club.com/products/63-00064/6.jpg</picture>
-        <picture>https://images.bliss-club.com/products/63-00064/7.jpg</picture>
-        <picture>https://images.bliss-club.com/products/63-00064/8.jpg</picture>
-        <name>Вибратор-кролик BOSS SERIES, с функцией нагрева, розовый</name>
-        <name_ua>Вібратор-кролик BOSS SERIES, з функцією нагріву, рожевий</name_ua>
-        <vendor>BOSS SERIES</vendor>
-        <description>Вибратор-кролик BOSS SERIES розового цвета предназначен для одновременной стимуляции клитора и вагинальной точки G. Конструкция состоит из основного стержня для внутренней стимуляции и дополнительного «ушка», которое при использовании касается клитора, обеспечивая двойной эффект. Игрушка оснащена функцией подогрева поверхности, что делает контакт с телом более естественным и приятным, а также несколькими режимами вибрации разной интенсивности — от мягких пульсаций до более мощных ритмов, переключаемых кнопками на корпусе. Корпус выполнен из гладкого силикона, приятного на ощупь, гипоаллергенного и простого в уходе.
-
-Питание осуществляется от встроенного аккумулятора с подзарядкой через USB-кабель, что позволяет использовать игрушку без частой замены батареек. Перед первым использованием и после каждого применения рекомендуется мыть изделие тёплой водой с мягким средством для интимной гигиены или специальным очистителем для секс-игрушек. Для более комфортного использования советуем применять водную лубрикацию, совместимую с силиконовыми игрушками.
-
-Материал: Силикон
-Цвет: Розовый
-Количество режимов вибрации: 7
-Тип питания: Аккумулятор, USB
-Функция подогрева: Есть
-Страна производитель: Китай</description>
-        <description_ua>Вібратор-кролик BOSS SERIES у рожевому кольорі призначений для одночасної стимуляції клітора та вагінальної точки G. Конструкція складається з основного стрижня для внутрішньої стимуляції та додаткового «вушка», яке під час використання торкається клітора, забезпечуючи подвійний ефект. Іграшка оснащена функцією підігріву поверхні, що робить контакт із тілом більш природним і приємним, а також кількома режимами вібрації різної інтенсивності — від м'яких пульсацій до потужніших ритмів, які можна перемикати кнопками на корпусі. Корпус виконаний із гладкого силікону, приємного на дотик, гіпоалергенного та простого в догляді.
-
-Живлення здійснюється від вбудованого акумулятора з підзарядкою через USB-кабель, що дозволяє використовувати іграшку без частої заміни батарейок. Перед першим використанням і після кожного застосування рекомендується мити виріб теплою водою з м'яким засобом для інтимної гігієни або спеціальним очищувачем для секс-іграшок. Для комфортнішого використання радимо застосовувати водну лубрикацію, сумісну з силіконовими іграшками.
-
-Матеріал: Силікон
-Колір: Рожевий
-Кількість режимів вібрації: 7
-Тип живлення: Акумулятор, USB
-Функція нагріву: Є
-Країна виробник: Китай</description_ua>
-        <param name="Колір">Рожевий</param>
-        <param name="Марка/Лінія">BOSS SERIES</param>
-        <vendorCode>s3_63-00064</vendorCode>
-      </offer>
       <offer id="s3_38989" available="true">
         <erp>s3_71-8255</erp>
         <barcode>8052742680059</barcode>
-        <quantity_in_stock>11</quantity_in_stock>
+        <quantity_in_stock>10</quantity_in_stock>
         <url>https://bliss-club.com/product/prezervatyvy-love-match-extra-large-6-sht</url>
         <price>200</price>
         <currencyId>UAH</currencyId>
@@ -137446,6 +137391,49 @@ MyLove Men Stud Comfort Delay Med Gel — спеціалізований інт�
         <param name="Діаметр">57 мм</param>
         <param name="Марка/Лінія">LOVE MATCH CONDOMS</param>
         <vendorCode>s3_71-8255</vendorCode>
+      </offer>
+      <offer id="s3_31452" available="true">
+        <erp>s3_63-00064</erp>
+        <barcode>6972775511903</barcode>
+        <quantity_in_stock>1</quantity_in_stock>
+        <url>https://bliss-club.com/product/vibromasazher-krolyk-b-series-z-funktsiyeyu-nahrivu-rozhevyy</url>
+        <price>2435</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s3_27</categoryId>
+        <picture>https://images.bliss-club.com/products/63-00064/1.jpg</picture>
+        <picture>https://images.bliss-club.com/products/63-00064/2.jpg</picture>
+        <picture>https://images.bliss-club.com/products/63-00064/3.jpg</picture>
+        <picture>https://images.bliss-club.com/products/63-00064/4.jpg</picture>
+        <picture>https://images.bliss-club.com/products/63-00064/5.jpg</picture>
+        <picture>https://images.bliss-club.com/products/63-00064/6.jpg</picture>
+        <picture>https://images.bliss-club.com/products/63-00064/7.jpg</picture>
+        <picture>https://images.bliss-club.com/products/63-00064/8.jpg</picture>
+        <name>Вибратор-кролик BOSS SERIES, с функцией нагрева, розовый</name>
+        <name_ua>Вібратор-кролик BOSS SERIES, з функцією нагріву, рожевий</name_ua>
+        <vendor>BOSS SERIES</vendor>
+        <description>Вибратор-кролик BOSS SERIES розового цвета предназначен для одновременной стимуляции клитора и вагинальной точки G. Конструкция состоит из основного стержня для внутренней стимуляции и дополнительного «ушка», которое при использовании касается клитора, обеспечивая двойной эффект. Игрушка оснащена функцией подогрева поверхности, что делает контакт с телом более естественным и приятным, а также несколькими режимами вибрации разной интенсивности — от мягких пульсаций до более мощных ритмов, переключаемых кнопками на корпусе. Корпус выполнен из гладкого силикона, приятного на ощупь, гипоаллергенного и простого в уходе.
+
+Питание осуществляется от встроенного аккумулятора с подзарядкой через USB-кабель, что позволяет использовать игрушку без частой замены батареек. Перед первым использованием и после каждого применения рекомендуется мыть изделие тёплой водой с мягким средством для интимной гигиены или специальным очистителем для секс-игрушек. Для более комфортного использования советуем применять водную лубрикацию, совместимую с силиконовыми игрушками.
+
+Материал: Силикон
+Цвет: Розовый
+Количество режимов вибрации: 7
+Тип питания: Аккумулятор, USB
+Функция подогрева: Есть
+Страна производитель: Китай</description>
+        <description_ua>Вібратор-кролик BOSS SERIES у рожевому кольорі призначений для одночасної стимуляції клітора та вагінальної точки G. Конструкція складається з основного стрижня для внутрішньої стимуляції та додаткового «вушка», яке під час використання торкається клітора, забезпечуючи подвійний ефект. Іграшка оснащена функцією підігріву поверхні, що робить контакт із тілом більш природним і приємним, а також кількома режимами вібрації різної інтенсивності — від м'яких пульсацій до потужніших ритмів, які можна перемикати кнопками на корпусі. Корпус виконаний із гладкого силікону, приємного на дотик, гіпоалергенного та простого в догляді.
+
+Живлення здійснюється від вбудованого акумулятора з підзарядкою через USB-кабель, що дозволяє використовувати іграшку без частої заміни батарейок. Перед першим використанням і після кожного застосування рекомендується мити виріб теплою водою з м'яким засобом для інтимної гігієни або спеціальним очищувачем для секс-іграшок. Для комфортнішого використання радимо застосовувати водну лубрикацію, сумісну з силіконовими іграшками.
+
+Матеріал: Силікон
+Колір: Рожевий
+Кількість режимів вібрації: 7
+Тип живлення: Акумулятор, USB
+Функція нагріву: Є
+Країна виробник: Китай</description_ua>
+        <param name="Колір">Рожевий</param>
+        <param name="Марка/Лінія">BOSS SERIES</param>
+        <vendorCode>s3_63-00064</vendorCode>
       </offer>
       <offer id="s3_45517" available="true">
         <erp>s3_48-11741</erp>
@@ -141286,7 +141274,7 @@ Plug Large Загальна довжина 9,7 см, довжина вставк
       <offer id="s3_41551" available="true">
         <erp>s3_66-LV761302</erp>
         <barcode>6942063402152</barcode>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <url>https://bliss-club.com/product/bondazhi-fiksatory-rebellion-reign-crimson-silky-bondage-rope-10m</url>
         <price>510</price>
         <currencyId>UAH</currencyId>
@@ -144790,6 +144778,46 @@ Plug Large Загальна довжина 9,7 см, довжина вставк
         <param name="Марка/Лінія">OLO</param>
         <vendorCode>s3_95-04486</vendorCode>
       </offer>
+      <offer id="s3_39498" available="true">
+        <erp>s3_BI-040201</erp>
+        <barcode>6959532339383</barcode>
+        <quantity_in_stock>3</quantity_in_stock>
+        <url>https://bliss-club.com/product/analna-probka-z-vibratsiyeyu-pretty-love-aeolis-vibrating-anal-plug</url>
+        <price>615</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s3_150</categoryId>
+        <picture>https://images.bliss-club.com/products/BI-040201/1.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-040201/3.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-040201/4.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-040201/5.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-040201/6.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-040201/7.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-040201/8.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-040201/9.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-040201/10.jpg</picture>
+        <name>Анальная пробка с вибрацией PRETTY LOVE Aeolis</name>
+        <name_ua>Анальна пробка з вібрацією PRETTY LOVE Aeolis</name_ua>
+        <vendor>Pretty Love</vendor>
+        <description>Анальная пробка с вибрацией Aeolis от PRETTY LOVE (BAILE) выполнена из силикона — гипоаллергенного, гладкого на ощупь материала без пор, который не требует агрессивных средств очистки и хорошо сочетается с лубрикантами на водной основе. Изделие имеет классическую коническую форму с расширением к основанию и ограничительным фланцем, обеспечивающим безопасное использование. Точные данные о количестве режимов вибрации, типе питания (батарейки или аккумулятор), размерах и уровне влагозащиты именно этой модели производитель в открытом доступе не публикует, поэтому указывать их было бы некорректно.
+
+Перед применением рекомендуется использовать лубрикант на водной основе — он не повреждает силикон и не вызывает раздражения кожи. Игрушку следует мыть тёплой водой с мягким средством до и после использования, хранить отдельно от других силиконовых изделий во избежание слипания поверхностей.
+
+Материал: Силикон
+Страна производитель: Китай
+Назначение: анальная стимуляция</description>
+        <description_ua>Анальна пробка з вібрацією Aeolis від PRETTY LOVE (BAILE) виконана з силікону — гіпоалергенного, гладкого на дотик матеріалу без пор, який не потребує додаткового очищення сильними засобами й добре поєднується з водними лубрикантами. Виріб має класичну конічну форму з розширенням до основи та обмежувальним фланцем, що забезпечує безпечне використання. Точні дані щодо кількості режимів вібрації, типу живлення (батарейки чи акумулятор), розмірів і рівня водостійкості цієї конкретної моделі виробник не публікує у відкритому доступі, тому наводити їх було б некоректно.
+
+Перед застосуванням рекомендується використовувати лубрикант на водній основі — він не пошкоджує силікон і не викликає подразнення шкіри. Іграшку варто мити теплою водою з мʼяким засобом до і після використання, зберігати окремо від інших силіконових виробів, щоб уникнути злипання поверхонь.
+
+Матеріал: Силікон
+Країна виробник: Китай
+Призначення: анальна стимуляція</description_ua>
+        <param name="Країна виробник">Китай</param>
+        <param name="Матеріал">Силікон</param>
+        <param name="Колір">Чорний</param>
+        <param name="Марка/Лінія">Pretty Love</param>
+        <vendorCode>s3_BI-040201</vendorCode>
+      </offer>
       <offer id="s3_35705" available="true">
         <erp>s3_BI-300093W</erp>
         <barcode>6959532361803</barcode>
@@ -144832,46 +144860,6 @@ Plug Large Загальна довжина 9,7 см, довжина вставк
         <param name="Матеріал">Силікон</param>
         <param name="Марка/Лінія">Pretty Love</param>
         <vendorCode>s3_BI-300093W</vendorCode>
-      </offer>
-      <offer id="s3_39498" available="true">
-        <erp>s3_BI-040201</erp>
-        <barcode>6959532339383</barcode>
-        <quantity_in_stock>2</quantity_in_stock>
-        <url>https://bliss-club.com/product/analna-probka-z-vibratsiyeyu-pretty-love-aeolis-vibrating-anal-plug</url>
-        <price>615</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s3_150</categoryId>
-        <picture>https://images.bliss-club.com/products/BI-040201/1.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-040201/3.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-040201/4.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-040201/5.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-040201/6.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-040201/7.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-040201/8.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-040201/9.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-040201/10.jpg</picture>
-        <name>Анальная пробка с вибрацией PRETTY LOVE Aeolis</name>
-        <name_ua>Анальна пробка з вібрацією PRETTY LOVE Aeolis</name_ua>
-        <vendor>Pretty Love</vendor>
-        <description>Анальная пробка с вибрацией Aeolis от PRETTY LOVE (BAILE) выполнена из силикона — гипоаллергенного, гладкого на ощупь материала без пор, который не требует агрессивных средств очистки и хорошо сочетается с лубрикантами на водной основе. Изделие имеет классическую коническую форму с расширением к основанию и ограничительным фланцем, обеспечивающим безопасное использование. Точные данные о количестве режимов вибрации, типе питания (батарейки или аккумулятор), размерах и уровне влагозащиты именно этой модели производитель в открытом доступе не публикует, поэтому указывать их было бы некорректно.
-
-Перед применением рекомендуется использовать лубрикант на водной основе — он не повреждает силикон и не вызывает раздражения кожи. Игрушку следует мыть тёплой водой с мягким средством до и после использования, хранить отдельно от других силиконовых изделий во избежание слипания поверхностей.
-
-Материал: Силикон
-Страна производитель: Китай
-Назначение: анальная стимуляция</description>
-        <description_ua>Анальна пробка з вібрацією Aeolis від PRETTY LOVE (BAILE) виконана з силікону — гіпоалергенного, гладкого на дотик матеріалу без пор, який не потребує додаткового очищення сильними засобами й добре поєднується з водними лубрикантами. Виріб має класичну конічну форму з розширенням до основи та обмежувальним фланцем, що забезпечує безпечне використання. Точні дані щодо кількості режимів вібрації, типу живлення (батарейки чи акумулятор), розмірів і рівня водостійкості цієї конкретної моделі виробник не публікує у відкритому доступі, тому наводити їх було б некоректно.
-
-Перед застосуванням рекомендується використовувати лубрикант на водній основі — він не пошкоджує силікон і не викликає подразнення шкіри. Іграшку варто мити теплою водою з мʼяким засобом до і після використання, зберігати окремо від інших силіконових виробів, щоб уникнути злипання поверхонь.
-
-Матеріал: Силікон
-Країна виробник: Китай
-Призначення: анальна стимуляція</description_ua>
-        <param name="Країна виробник">Китай</param>
-        <param name="Матеріал">Силікон</param>
-        <param name="Колір">Чорний</param>
-        <param name="Марка/Лінія">Pretty Love</param>
-        <vendorCode>s3_BI-040201</vendorCode>
       </offer>
       <offer id="s3_44660" available="true">
         <erp>s3_67-00045</erp>
@@ -145510,7 +145498,7 @@ Plug Large Загальна довжина 9,7 см, довжина вставк
       <offer id="s3_43361" available="true">
         <erp>s3_BW-008116LP-1</erp>
         <barcode>6959532360677</barcode>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <url>https://bliss-club.com/product/faloimitator-z-moshonkoyu-pretty-love-draco-92233mm-sliding-skin-series-tpr-suction-base-2</url>
         <price>810</price>
         <currencyId>UAH</currencyId>
@@ -149436,57 +149424,6 @@ Diilon допомагає відстрочити еякуляцію, подов�
         <param name="Марка/Лінія">Pretty Love</param>
         <vendorCode>s3_BI-026253</vendorCode>
       </offer>
-      <offer id="s3_38714" available="true">
-        <erp>s3_BI-026282Z</erp>
-        <barcode>6959532364613</barcode>
-        <quantity_in_stock>5</quantity_in_stock>
-        <url>https://bliss-club.com/product/pretty-love-xerxes-penis-sleeve-with-vibrating-ring-flesh-color-22-cm</url>
-        <price>565</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s3_164</categoryId>
-        <picture>https://images.bliss-club.com/products/BI-026282Z/1.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-026282Z/2.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-026282Z/3.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-026282Z/4.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-026282Z/5.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-026282Z/6.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-026282Z/7.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BI-026282Z/8.jpg</picture>
-        <name>Насадка на пеніс з вібро PRETTY LOVE- Xerxes – Penis Sleeve with Vibrating Ring, Flesh Color, 22 cm</name>
-        <name_ua>Насадка на пеніс з вібро PRETTY LOVE- Xerxes – Penis Sleeve with Vibrating Ring, Flesh Color, 22 cm</name_ua>
-        <vendor>Pretty Love</vendor>
-        <description>Вібраційний пенісний рукав Pretty Love — це вдосконалений пенісний рукав із функцією подовження, розроблений для збільшення довжини та покращення сексуальної активності.
-
-Вражаюча довжина 22 см (8,7 дюйма) та жорсткий кінчик забезпечують помітне подовження та сильніші відчуття, коли ви хочете чогось більшого.
-
-Виготовлений з гладкого, гнучкого TPR, він пропонує комфортні та реалістичні відчуття, а також приємну посадку.
-
-Петля для яєчок надійно тримає рукав на місці, допомагаючи підтримувати твердішу та тривалішу ерекцію.
-
-У комплект входить вібруюча куля, яка реагує на кожен рух, додаючи додаткової стимуляції під час статевого акту.
-
-Вібрації розроблені для точної стимуляції клітора, посилюючи задоволення вашого партнера та посилюючи ваші спільні відчуття.
-
-Ідеальний вибір для пар, які хочуть розширити свою гру, збільшити інтенсивність та відкрити для себе нові рівні задоволення.</description>
-        <description_ua>Вібраційний пенісний рукав Pretty Love — це вдосконалений пенісний рукав із функцією подовження, розроблений для збільшення довжини та покращення сексуальної активності.
-
-Вражаюча довжина 22 см (8,7 дюйма) та жорсткий кінчик забезпечують помітне подовження та сильніші відчуття, коли ви хочете чогось більшого.
-
-Виготовлений з гладкого, гнучкого TPR, він пропонує комфортні та реалістичні відчуття, а також приємну посадку.
-
-Петля для яєчок надійно тримає рукав на місці, допомагаючи підтримувати твердішу та тривалішу ерекцію.
-
-У комплект входить вібруюча куля, яка реагує на кожен рух, додаючи додаткової стимуляції під час статевого акту.
-
-Вібрації розроблені для точної стимуляції клітора, посилюючи задоволення вашого партнера та посилюючи ваші спільні відчуття.
-
-Ідеальний вибір для пар, які хочуть розширити свою гру, збільшити інтенсивність та відкрити для себе нові рівні задоволення.</description_ua>
-        <param name="Країна виробник">Китай</param>
-        <param name="Довжина">22 см</param>
-        <param name="Колір">Тілесний</param>
-        <param name="Марка/Лінія">Pretty Love</param>
-        <vendorCode>s3_BI-026282Z</vendorCode>
-      </offer>
       <offer id="s3_29635" available="true">
         <erp>s3_BW-022011</erp>
         <barcode>6959532300727</barcode>
@@ -149536,6 +149473,57 @@ Diilon допомагає відстрочити еякуляцію, подов�
         <param name="Колір">Тілесний</param>
         <param name="Марка/Лінія">Pretty Love</param>
         <vendorCode>s3_BW-022011</vendorCode>
+      </offer>
+      <offer id="s3_38714" available="true">
+        <erp>s3_BI-026282Z</erp>
+        <barcode>6959532364613</barcode>
+        <quantity_in_stock>6</quantity_in_stock>
+        <url>https://bliss-club.com/product/pretty-love-xerxes-penis-sleeve-with-vibrating-ring-flesh-color-22-cm</url>
+        <price>565</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s3_164</categoryId>
+        <picture>https://images.bliss-club.com/products/BI-026282Z/1.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-026282Z/2.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-026282Z/3.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-026282Z/4.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-026282Z/5.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-026282Z/6.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-026282Z/7.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BI-026282Z/8.jpg</picture>
+        <name>Насадка на пеніс з вібро PRETTY LOVE- Xerxes – Penis Sleeve with Vibrating Ring, Flesh Color, 22 cm</name>
+        <name_ua>Насадка на пеніс з вібро PRETTY LOVE- Xerxes – Penis Sleeve with Vibrating Ring, Flesh Color, 22 cm</name_ua>
+        <vendor>Pretty Love</vendor>
+        <description>Вібраційний пенісний рукав Pretty Love — це вдосконалений пенісний рукав із функцією подовження, розроблений для збільшення довжини та покращення сексуальної активності.
+
+Вражаюча довжина 22 см (8,7 дюйма) та жорсткий кінчик забезпечують помітне подовження та сильніші відчуття, коли ви хочете чогось більшого.
+
+Виготовлений з гладкого, гнучкого TPR, він пропонує комфортні та реалістичні відчуття, а також приємну посадку.
+
+Петля для яєчок надійно тримає рукав на місці, допомагаючи підтримувати твердішу та тривалішу ерекцію.
+
+У комплект входить вібруюча куля, яка реагує на кожен рух, додаючи додаткової стимуляції під час статевого акту.
+
+Вібрації розроблені для точної стимуляції клітора, посилюючи задоволення вашого партнера та посилюючи ваші спільні відчуття.
+
+Ідеальний вибір для пар, які хочуть розширити свою гру, збільшити інтенсивність та відкрити для себе нові рівні задоволення.</description>
+        <description_ua>Вібраційний пенісний рукав Pretty Love — це вдосконалений пенісний рукав із функцією подовження, розроблений для збільшення довжини та покращення сексуальної активності.
+
+Вражаюча довжина 22 см (8,7 дюйма) та жорсткий кінчик забезпечують помітне подовження та сильніші відчуття, коли ви хочете чогось більшого.
+
+Виготовлений з гладкого, гнучкого TPR, він пропонує комфортні та реалістичні відчуття, а також приємну посадку.
+
+Петля для яєчок надійно тримає рукав на місці, допомагаючи підтримувати твердішу та тривалішу ерекцію.
+
+У комплект входить вібруюча куля, яка реагує на кожен рух, додаючи додаткової стимуляції під час статевого акту.
+
+Вібрації розроблені для точної стимуляції клітора, посилюючи задоволення вашого партнера та посилюючи ваші спільні відчуття.
+
+Ідеальний вибір для пар, які хочуть розширити свою гру, збільшити інтенсивність та відкрити для себе нові рівні задоволення.</description_ua>
+        <param name="Країна виробник">Китай</param>
+        <param name="Довжина">22 см</param>
+        <param name="Колір">Тілесний</param>
+        <param name="Марка/Лінія">Pretty Love</param>
+        <vendorCode>s3_BI-026282Z</vendorCode>
       </offer>
       <offer id="s3_44418" available="true">
         <erp>s3_71-8478J</erp>
@@ -153925,7 +153913,7 @@ Diilon допомагає відстрочити еякуляцію, подов�
       <offer id="s3_35803" available="true">
         <erp>s3_101-5089</erp>
         <barcode>5906233085089</barcode>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <url>https://bliss-club.com/product/mylove-taste-oral-spray-passion-fruit-50-ml</url>
         <price>305</price>
         <currencyId>UAH</currencyId>
@@ -164046,29 +164034,6 @@ Diilon допомагає відстрочити еякуляцію, подов�
         <param name="Марка/Лінія">JOYDIVISION</param>
         <vendorCode>s3_48-15045</vendorCode>
       </offer>
-      <offer id="s3_40199" available="true">
-        <erp>s3_BM-00900T31Z</erp>
-        <barcode>6959532308983</barcode>
-        <quantity_in_stock>1</quantity_in_stock>
-        <url>https://bliss-club.com/product/masturbator-vahinalnyy-pink-pussy-masturbator</url>
-        <price>730</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s3_52</categoryId>
-        <picture>https://images.bliss-club.com/products/BM-00900T31Z/1.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BM-00900T31Z/2.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BM-00900T31Z/3.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BM-00900T31Z/4.jpg</picture>
-        <name>Мастурбатор вагінальний Pink Pussy Masturbator</name>
-        <name_ua>Мастурбатор вагінальний Pink Pussy Masturbator</name_ua>
-        <vendor>Pretty Love</vendor>
-        <description>Вібраційний ручний мастурбатор. У злегка гнучкому, стисливому корпусі міститься дуже мякий мастурбатор, якого можна легко дістати з корпусу, та при потребі очистити іграшку додатковим засобом. Вагіна виглядає дуже реалістично, що неодмінно додасть вашій уяві та азарту. Вона оснащений пультом дистанційного керування та багатошвидкісною вібрацією для отримання маси задоволення. Не містить фталатів і латексу, а матеріал гіпоалергенний, не викликає роздратування або алергії. Різна вібрація забезпечить вам дивовижні відчуття і численні оргазми. Ідеально підходить для сольної гри або вишуканої прелюдії з партнером. Продукт слід використовувати разом із зволожуючими гелями на водній основі Загальна довжина пристрою: 22,2 см , Довжина внутрішня 18 см. Зовнішній діаметр: 8,6 см</description>
-        <description_ua>Вібраційний ручний мастурбатор. У злегка гнучкому, стисливому корпусі міститься дуже мякий мастурбатор, якого можна легко дістати з корпусу, та при потребі очистити іграшку додатковим засобом. Вагіна виглядає дуже реалістично, що неодмінно додасть вашій уяві та азарту. Вона оснащений пультом дистанційного керування та багатошвидкісною вібрацією для отримання маси задоволення. Не містить фталатів і латексу, а матеріал гіпоалергенний, не викликає роздратування або алергії. Різна вібрація забезпечить вам дивовижні відчуття і численні оргазми. Ідеально підходить для сольної гри або вишуканої прелюдії з партнером. Продукт слід використовувати разом із зволожуючими гелями на водній основі Загальна довжина пристрою: 22,2 см , Довжина внутрішня 18 см. Зовнішній діаметр: 8,6 см</description_ua>
-        <param name="Колір">Рожевий</param>
-        <param name="Країна виробник">Китай</param>
-        <param name="Діаметр">86 мм</param>
-        <param name="Марка/Лінія">Pretty Love</param>
-        <vendorCode>s3_BM-00900T31Z</vendorCode>
-      </offer>
       <offer id="s3_28968" available="true">
         <erp>s3_64-00100</erp>
         <barcode>5903661801908</barcode>
@@ -165986,7 +165951,7 @@ Diilon допомагає відстрочити еякуляцію, подов�
       <offer id="s3_40907" available="true">
         <erp>s3_BW-001001R</erp>
         <barcode>6959532325980</barcode>
-        <quantity_in_stock>17</quantity_in_stock>
+        <quantity_in_stock>16</quantity_in_stock>
         <url>https://bliss-club.com/product/vibrator-baile-barbara-clark-realistic-multi-speed-vibrator-195-sm-tilesnyy</url>
         <price>280</price>
         <currencyId>UAH</currencyId>
@@ -166603,7 +166568,7 @@ Diilon допомагає відстрочити еякуляцію, подов�
       <offer id="s3_30103" available="true">
         <erp>s3_66-LVFT-001A-03P</erp>
         <barcode>6970260902519</barcode>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <url>https://bliss-club.com/product/motuzka-rozheva-10-meters-fetish-bondage-rope</url>
         <price>415</price>
         <currencyId>UAH</currencyId>
@@ -166780,7 +166745,7 @@ Diilon допомагає відстрочити еякуляцію, подов�
       <offer id="s3_41201" available="true">
         <erp>s3_32-00069</erp>
         <barcode>5905669259545</barcode>
-        <quantity_in_stock>6</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <url>https://bliss-club.com/product/parfumy-beast-with-pherostrong-for-men-1ml</url>
         <price>215</price>
         <currencyId>UAH</currencyId>
@@ -167096,7 +167061,7 @@ Diilon допомагає відстрочити еякуляцію, подов�
       <offer id="s3_24898" available="true">
         <erp>s3_67-00097</erp>
         <barcode>5903661803001</barcode>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <url>https://bliss-club.com/product/nasadka-na-chlen-b-series-easylove-perfect-sleeve-mulatto</url>
         <price>295</price>
         <currencyId>UAH</currencyId>
@@ -181492,7 +181457,7 @@ Pherluxe RED - Він втілює спокусу в чистому вигляд
       <offer id="s3_38533" available="true">
         <erp>s3_BI-210183</erp>
         <barcode>6959532331141</barcode>
-        <quantity_in_stock>6</quantity_in_stock>
+        <quantity_in_stock>7</quantity_in_stock>
         <url>https://bliss-club.com/product/masturbator-crazy-bull-super-soft-ring-silicone-triangle</url>
         <price>295</price>
         <currencyId>UAH</currencyId>
@@ -182301,7 +182266,7 @@ Pherluxe RED - Він втілює спокусу в чистому вигляд
       <offer id="s3_48001" available="true">
         <erp>s3_BI-026238</erp>
         <barcode>6959532325805</barcode>
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
         <url>https://bliss-club.com/product/nasadka-na-chlen-baile-sex-toys-big-man-tilesna</url>
         <price>230</price>
         <currencyId>UAH</currencyId>
