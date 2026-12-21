@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-21 04:57">
+<yml_catalog date="2026-12-21 08:56">
   <shop>
     <name>Мій Магазин</name>
     <company>ФОП</company>
@@ -3950,7 +3950,7 @@
         <price>1159</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_33</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/48/60602709623327_+b98c305b0b.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/48/77408773302201_+fcbe4be001.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/48/83354806103490_+9b446ec619.jpg</picture>
@@ -5172,7 +5172,7 @@
         <price>1986</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_66</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/14/63860346149475_+956a99f0fa.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/14/25952619999497_+334c5e0ba7.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/14/dorozhnaya-sumka-tekstilnaya-vintage-20172-pesochnaya.html-52103741041734_+6ca6b06db9.jpg</picture>
@@ -5195,7 +5195,7 @@
         <param name="Объем в литрах">27</param>
         <param name="Бренд">Vintage</param>
         <param name="Размеры (см)">46х30х20</param>
-        <param name="Количество">2</param>
+        <param name="Количество">1</param>
       </offer>
       <offer id="s1_48904" group_id="111632420" available="true">
         <url>https://sumkioptom.com.ua/kozhanaya-muzhskaya-sumka-vintage-20206-korichnevyj.html</url>
@@ -6708,45 +6708,6 @@
         <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&lt;br /&gt;  Колір: бордовий;&lt;br /&gt;  Розміри (ШхВхГ): 12х7,5х2,5.&lt;br /&gt;  Країна виробництва: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;br /&gt;  2 основних відділення для купюр;&lt;br /&gt;  1 відділення на блискавці;&lt;br /&gt;  5 слотів для кредиток;&lt;br /&gt;  1 відкрита&amp;nbsp;кишеня;&lt;br /&gt;  автономний монетник з перегородкою на блискавці;&lt;br /&gt;  закривається на магніт.&lt;/p&gt;    &lt;p&gt;Стильне універсальне портмоне бордового кольору. Дамський бордовий колір для впевнених в собі жінок. Аксесуар виготовлений з урахуванням всіх модних тенденцій і побажань клієнта. Портмоне стандартного розміру з натуральної шкіри найвищої якості. Модель зручно лежить в руці, поміщається в сумку або кишеню. Всередині: просторі кишені для карт, купюр і інших дрібниць. Автономна монетниця на блискавці&amp;nbsp;на тильній стороні на два відділення. Саме портмоне закривається на магніт. Внутрішнє оздоблення - щільний текстиль. Виріб зручно і приємно тримати в руках і користуватися. Натуральна гладка шкіра зовсім невибаглива в догляді і дуже стійка до зносу. На нашому сайті модель доступна в різних кольорах. Оформляйте замовлення на нашому сайті по самій вигідній&amp;nbsp;ціні.&lt;/p&gt;  </description_ua>
         <param name="Цвет">Бордовий</param>
         <param name="Пол">Женский</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Особенности кошелька">молодежные|для карт</param>
-        <param name="Тип застежки">Магнит</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Размер">Маленькие</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">ST Leather</param>
-        <param name="Размеры (см)">12х7,5х2,5</param>
-        <param name="Тип кошелька">портмоне</param>
-      </offer>
-      <offer id="s1_50203" group_id="19960421" available="true">
-        <url>https://sumkioptom.com.ua/gorizontalnoe-portmone-iz-kozhi-uniseks-na-magnite-st-leather-19332-zelenoe.html</url>
-        <oldprice>1660</oldprice>
-        <price>1245</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_33</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/4/81674168663812_+362c9e788b.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/14896318610457_+10573fa18e.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/63016553390005_+3c6beee044.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/48308825396138_+77e14be401.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/67480231277455_+be2efbf487.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/56530549806545_+50f681c5d5.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/44826005233506_+f054f8e598.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/35170877733257_+d254063763.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/17147983281983_+5e96a42a0d.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/33654516735923_+ab4733c775.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/46469079210176_+7455f7a79b.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/51224531303128_+a078c2d344.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/30937559537569_+9419963251.jpeg</picture>
-        <vendorCode>s1_19332</vendorCode>
-        <vendor>ST Leather</vendor>
-        <name>Горизонтальное портмоне из кожи унисекс на магните ST Leather 19332 Зеленое</name>
-        <description>&lt;p&gt;Материал: натуральная кожа;&lt;br /&gt;  Цвет: зеленый;&lt;br /&gt;  Размеры (ШхВхГ): 12х7,5х2,5.&lt;br /&gt;  Страна производства: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;br /&gt;  2 основных отделения для купюр;&lt;br /&gt;  1 отделение на молнии;&lt;br /&gt;  5 слотов для кредиток;&lt;br /&gt;  1 открытый кармашек;&lt;br /&gt;  автономный монетник с перегородкой на молнии;&lt;br /&gt;  закрывается на магнит.&lt;/p&gt;    &lt;p&gt;Стильное универсальное портмоне матового зеленого цвета. Портмоне стандартного размера из натуральной кожи высочайшего качества. Модель удобно лежит в руке, помещается в сумку или карман. Внутри: просторные карманы для карт, купюр и других мелочей. Автономная монетница на молнии на тыльной стороне на два отделения. Само портмоне закрывается на магнит. Внутренняя отделка - плотный текстиль. Портмоне приятное на ощупь и имеет запах натуральной кожи. Выполнено в гладкой коже и прослужит вам далеко не один год. Изделие совсем неприхотливое в уходе. Данный аксессуар станет лучшим подарком и главное нужным как для мужчины, так и для женщины. В комплекте идет фирменная упаковка.&amp;nbsp;&lt;/p&gt;  </description>
-        <name_ua>Горизонтальне портмоне зі шкіри унісекс на магніті ST Leather 19332 Зелене</name_ua>
-        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&lt;br /&gt; Колір зелений;&lt;br /&gt; Розміри (ШхВхГ): 12х7,5х2,5.&lt;br /&gt; Країна виробництва: Китай.&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;br /&gt; 2 основних відділення для купюр;&lt;br /&gt; 1 відділення на блискавці;&lt;br /&gt; 5 слотів для кредиток;&lt;br /&gt; 1 відкрита&amp;nbsp;кишеня;&lt;br /&gt; автономний монетник з перегородкою на блискавці;&lt;br /&gt; закривається на магніт.&lt;/p&gt; &lt;p&gt;Стильне універсальне портмоне матового зеленого кольору. Портмоне стандартного розміру з натуральної шкіри найвищої якості. Модель зручно лежить в руці, поміщається в сумку або кишеню. Всередині: просторі кишені для карт, купюр і інших дрібниць. Автономна монетниця на блискавці&amp;nbsp;на тильній стороні на два відділення. Саме портмоне закривається на магніт. Внутрішнє оздоблення - щільний текстиль. Портмоне приємне на дотик і має запах натуральної шкіри. Виконано в гладкій&amp;nbsp;шкірі&amp;nbsp;і прослужить вам далеко не один рік. Виріб зовсім невибагливий&amp;nbsp;в догляді. Даний аксесуар стане найкращим подарунком і головне необхідним, як для чоловіка, так і для жінки. У комплекті йде фірмова упаковка.&lt;/p&gt;</description_ua>
-        <param name="Цвет">Зелений</param>
-        <param name="Пол">Унисекс</param>
         <param name="Страна происхождения ТМ">Украина</param>
         <param name="Страна производитель">Китай</param>
         <param name="Особенности кошелька">молодежные|для карт</param>
@@ -16636,7 +16597,7 @@
         <param name="Цвет">Чорний</param>
         <param name="Страна происхождения ТМ">Украина</param>
         <param name="Страна производитель">Китай</param>
-        <param name="Особенности сумки">Карман для ноутбука|Городской стиль|Вмещает А4|Для документов|Деловой стиль|Для ноутбука</param>
+        <param name="Особенности сумки">Городской стиль|Карман для ноутбука|Вмещает А4|Для документов|Деловой стиль|Для ноутбука</param>
         <param name="Можно носить">В руке|Через плечо</param>
         <param name="Формат">Горизонтальный|Прямоугольный</param>
         <param name="Материал">Натуральная кожа</param>
@@ -45901,7 +45862,7 @@
         <price>524</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_18</categoryId>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/46/30807962101352_+305e5fc20d.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/46/67692719285691_+500dce44ce.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/46/37900849010302_+40cfb845c0.jpg</picture>
@@ -120571,45 +120532,6 @@
         <param name="Марка/Лінія">OLO</param>
         <vendorCode>s3_95-03732</vendorCode>
       </offer>
-      <offer id="s3_2948" available="true">
-        <erp>s3_42-05134820000</erp>
-        <barcode>4024144513482</barcode>
-        <quantity_in_stock>1</quantity_in_stock>
-        <url>https://bliss-club.com/product/analna-probka-crystal-clear-analna-probka-l</url>
-        <price>1085</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s3_31</categoryId>
-        <picture>https://images.bliss-club.com/products/42-05134820000/2.jpg</picture>
-        <picture>https://images.bliss-club.com/products/42-05134820000/3.jpg</picture>
-        <name>Анальная пробка ORION You2Toys Crystal Clear Big Plug, прозрачная, длина 12,2 см, диаметр 6 см</name>
-        <name_ua>Анальна пробка ORION You2Toys Crystal Clear Big Plug, прозора, довжина 12,2 см, діаметр 6 см</name_ua>
-        <vendor>ORION</vendor>
-        <description>Анальная пробка Crystal Clear Big Plug от бренда ORION (линейка You2Toys) — крупная прозрачная игрушка для опытных пользователей, рассчитанная на ощутимую анальную стимуляцию. Суженный закруглённый кончик облегчает введение, а широкое плоское основание выполняет функцию ограничителя, что делает игрушку безопасной для самостоятельного использования. Материал приятен на ощупь, быстро принимает температуру тела и легко очищается; для комфортного применения производитель рекомендует лубрикант на водной основе.
-
-Материал: ПВХ
-Длина: 12,2 см
-Диаметр: 6 см
-Цвет: Прозрачный
-Размер: L
-Форма основания: плоская (ограничитель)
-Рекомендуемый лубрикант: на водной основе</description>
-        <description_ua>Анальна пробка Crystal Clear Big Plug від бренду ORION (лінійка You2Toys) — велика прозора іграшка для досвідчених користувачів, розрахована на відчутну анальну стимуляцію. Звужений закруглений кінчик полегшує введення, а широка плоска основа виконує функцію запобіжного обмежувача, тож іграшку безпечно використовувати самостійно. Матеріал приємний на дотик, швидко прогрівається до температури тіла і легко очищується; для комфортного застосування виробник радить використовувати лубрикант на водній основі.
-
-Матеріал: ПВХ
-Довжина: 12,2 см
-Діаметр: 6 см
-Колір: Прозорий
-Розмір: L
-Форма основи: плоска (обмежувач)
-Рекомендований лубрикант: на водній основі</description_ua>
-        <param name="Розмір">L</param>
-        <param name="Колір">Прозорий</param>
-        <param name="Довжина">12 см</param>
-        <param name="Матеріал">ПВХ</param>
-        <param name="Діаметр">60 мм</param>
-        <param name="Марка/Лінія">ORION</param>
-        <vendorCode>s3_42-05134820000</vendorCode>
-      </offer>
       <offer id="s3_42249" available="true">
         <erp>s3_42-05036060000</erp>
         <barcode>4024144504473</barcode>
@@ -130644,8 +130566,8 @@
         <categoryId>s3_131</categoryId>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-1.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-1.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-2.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-2.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-2.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-3.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-3.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-4.jpg</picture>
@@ -142891,34 +142813,10 @@ Plug Large Загальна довжина 9,7 см, довжина вставк
         <param name="Марка/Лінія">Senze</param>
         <vendorCode>s3_102-150752</vendorCode>
       </offer>
-      <offer id="s3_40002" available="true">
-        <erp>s3_BW-008139N</erp>
-        <barcode>6959532337853</barcode>
-        <quantity_in_stock>9</quantity_in_stock>
-        <url>https://bliss-club.com/product/faloimitator-pretty-love-dwell-76-super-soft-liquid-silicone-dildo</url>
-        <price>780</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s3_22</categoryId>
-        <picture>https://images.bliss-club.com/products/BW-008139N/1.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BW-008139N/2.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BW-008139N/3.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BW-008139N/4.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BW-008139N/5.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BW-008139N/6.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BW-008139N/7.jpg</picture>
-        <name>Фалоімітатор PRETTY LOVE Dwell 7.6 Super Soft Liquid Silicone Dildo</name>
-        <name_ua>Фалоімітатор PRETTY LOVE Dwell 7.6 Super Soft Liquid Silicone Dildo</name_ua>
-        <vendor>Pretty Love</vendor>
-        <description>Фалоімітатор PRETTY LOVE Dwell 7.6" Super Soft Liquid Silicone Dildo</description>
-        <description_ua>Фалоімітатор PRETTY LOVE Dwell 7.6" Super Soft Liquid Silicone Dildo</description_ua>
-        <param name="Країна виробник">Китай</param>
-        <param name="Марка/Лінія">Pretty Love</param>
-        <vendorCode>s3_BW-008139N</vendorCode>
-      </offer>
       <offer id="s3_44814" available="true">
         <erp>s3_BM-009240N</erp>
         <barcode>6959532329209</barcode>
-        <quantity_in_stock>16</quantity_in_stock>
+        <quantity_in_stock>15</quantity_in_stock>
         <url>https://bliss-club.com/product/masturbator-crazy-bull-sarah-tilesnyy</url>
         <price>540</price>
         <currencyId>UAH</currencyId>
@@ -142958,6 +142856,30 @@ Plug Large Загальна довжина 9,7 см, довжина вставк
         <param name="Колір">Тілесний</param>
         <param name="Марка/Лінія">Pretty Love</param>
         <vendorCode>s3_BM-009240N</vendorCode>
+      </offer>
+      <offer id="s3_40002" available="true">
+        <erp>s3_BW-008139N</erp>
+        <barcode>6959532337853</barcode>
+        <quantity_in_stock>9</quantity_in_stock>
+        <url>https://bliss-club.com/product/faloimitator-pretty-love-dwell-76-super-soft-liquid-silicone-dildo</url>
+        <price>780</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s3_22</categoryId>
+        <picture>https://images.bliss-club.com/products/BW-008139N/1.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-008139N/2.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-008139N/3.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-008139N/4.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-008139N/5.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-008139N/6.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-008139N/7.jpg</picture>
+        <name>Фалоімітатор PRETTY LOVE Dwell 7.6 Super Soft Liquid Silicone Dildo</name>
+        <name_ua>Фалоімітатор PRETTY LOVE Dwell 7.6 Super Soft Liquid Silicone Dildo</name_ua>
+        <vendor>Pretty Love</vendor>
+        <description>Фалоімітатор PRETTY LOVE Dwell 7.6" Super Soft Liquid Silicone Dildo</description>
+        <description_ua>Фалоімітатор PRETTY LOVE Dwell 7.6" Super Soft Liquid Silicone Dildo</description_ua>
+        <param name="Країна виробник">Китай</param>
+        <param name="Марка/Лінія">Pretty Love</param>
+        <vendorCode>s3_BW-008139N</vendorCode>
       </offer>
       <offer id="s3_32161" available="true">
         <erp>s3_BW-055019</erp>
