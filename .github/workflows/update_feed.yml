@@ -27,8 +27,6 @@ jobs:
         env:
           SUPPLIER1_URL: ${{ secrets.SUPPLIER1_URL }}
           SUPPLIER2_URL: ${{ secrets.SUPPLIER2_URL }}
-          SUPPLIER3_LOGIN: ${{ secrets.SUPPLIER3_LOGIN }}
-          SUPPLIER3_PASS: ${{ secrets.SUPPLIER3_PASS }}
         run: python merge_feeds.py
 
       - name: Commit and push updated XML
