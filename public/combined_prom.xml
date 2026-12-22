@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-22 04:48">
+<yml_catalog date="2026-12-22 08:50">
   <shop>
     <name>Мій Магазин</name>
     <company>ФОП</company>
@@ -4467,41 +4467,6 @@
         <param name="Тип кошелька">портмоне|двойного сложения</param>
         <param name="Иконки">TopPrice</param>
       </offer>
-      <offer id="s1_48349" group_id="111504420" available="true">
-        <url>https://sumkioptom.com.ua/poyasnaya-sumka-grande-pelle-11140-chernaya.html</url>
-        <oldprice>5775</oldprice>
-        <price>4562</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_62</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/50/88534848283382_+9405f76515.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/50/74413170134162_+6ba3ca18dd.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/50/63296055125030_+cb28f9582b.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/50/65665863820623_+8bdb7e76d5.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/50/47564836927723_+32d6634d38.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/50/52531074669379_+7080117032.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/50/poyasnaya-sumka-grande-pelle-11140-chernaya.html-93408826523823_+150e0a3f24.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/50/poyasnaya-sumka-grande-pelle-11140-chernaya.html-36874226271569_+3371e245f3.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/50/31996305983980_+9aa606a6c1.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/50/59215386612810_+82a9c936f0.jpeg</picture>
-        <vendorCode>s1_11140</vendorCode>
-        <vendor>GRANDE PELLE</vendor>
-        <name>Поясная сумка GRANDE PELLE 11140 Черная</name>
-        <description>&lt;p&gt;Материал: натуральная итальянская кожа;&lt;br /&gt;  Цвет: черный;&lt;br /&gt;  Размеры (ШхВхГ, см): 22х13х7;&lt;br /&gt;  Страна производитель: Украина.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;  - Регулируемый ремешок на пояс;&lt;br /&gt;  - Основное отделение на молнии;&lt;br /&gt;  - Внутри карман открытого типа;&lt;br /&gt;  - Карман на молнии на тыльной стороне.&lt;/p&gt;    &lt;p&gt;Великолепная мужская бананка из натуральной кожи станет дополнением образа современного делового мужчины. Она выглядит очень современно, благодаря красиво подобранной фурнитуре цвета серебра, элегантным ровным строчкам и качественной коже, которая переливается на солнце. Идеальный подарок для близкого человека. Сумочка упакована в качественный фирменный войлочный чехол.&amp;nbsp;&lt;/p&gt;  </description>
-        <name_ua>Поясна сумка GRANDE PELLE 11140 Чорна</name_ua>
-        <description_ua>&lt;p&gt;Матеріал: натуральна італійська шкіра;&lt;br /&gt;  Колір: чорний;&lt;br /&gt;  Розміри (ШхВхГ, см): 22х13х7;&lt;br /&gt;  Країна виробник: Україна.&lt;br /&gt;  &lt;strong&gt;Опис:&amp;nbsp;&lt;/strong&gt;&lt;br /&gt;  - Регульований ремінець на пояс;&lt;br /&gt;  - Основне відділення на змійці;&lt;br /&gt;  - Усередині кишеня відкритого типу;&lt;br /&gt;  - Кишеня на змійці на тильній стороні.&lt;/p&gt;    &lt;p&gt;Чудова чоловіча бананка з натуральної шкіри стане доповненням образу сучасного ділового чоловіка. Вона виглядає дуже сучасно, завдяки красиво з підібраною фурнітурою кольору срібла, елегантними рівними рядками і якісної шкірі, яка переливається на сонці. Ідеальний подарунок для близької людини. Сумочка упакована в якісний фірмовий&amp;nbsp;чохол.&amp;nbsp;&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;&lt;!-- p--&gt;&lt;/strong&gt;&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Пол">Унисекс</param>
-        <param name="Страна производитель">Украина</param>
-        <param name="Особенности сумки">В дорогу|Для документов</param>
-        <param name="Можно носить">Через плечо|На поясе</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Размер">Маленькие</param>
-        <param name="Бренд">GRANDE PELLE</param>
-        <param name="Размеры (см)">22х13х7</param>
-      </offer>
       <offer id="s1_48426" group_id="15512422" available="true">
         <url>https://sumkioptom.com.ua/remen-muzhskoj-c-matovoj-chernoj-vstavkoj-na-pryazhke-vintage-20289-chernyj.html</url>
         <oldprice>952</oldprice>
@@ -7922,45 +7887,6 @@
         <param name="Раздел">Кожаные женские сумки</param>
         <param name="Размеры (см)">19х11х9</param>
       </offer>
-      <offer id="s1_53037" group_id="112841420" available="true">
-        <url>https://sumkioptom.com.ua/zhenskaya-sumka-setchel-iz-naturalnoj-kozhi-vintage-22292-bezhevaya.html</url>
-        <oldprice>1922</oldprice>
-        <price>1826</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_29</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/38/zhenskaya-sumka-setchel-iz-naturalnoj-kozhi-vintage-22292-bezhevaya.html-40499147923682_+434cb172b4.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/38/zhenskaya-sumka-setchel-iz-naturalnoj-kozhi-vintage-22292-bezhevaya.html-31969853221888_+006725655f.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/38/zhenskaya-sumka-setchel-iz-naturalnoj-kozhi-vintage-22292-bezhevaya.html-74769096216520_+994584be21.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/38/zhenskaya-sumka-setchel-iz-naturalnoj-kozhi-vintage-22292-bezhevaya.html-46645203938641_+1e0cb3f93d.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/38/zhenskaya-sumka-setchel-iz-naturalnoj-kozhi-vintage-22292-bezhevaya.html-72967800552696_+557476cf08.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/38/zhenskaya-sumka-setchel-iz-naturalnoj-kozhi-vintage-22292-bezhevaya.html-27542468975206_+1bb4bbdabb.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/38/44141582376587_+0bcc5713c2.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/38/73604966327548_+7adb4a0461.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/38/49997254777830_+d0e1f382a2.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/38/77357182864283_+b2eb2ed76d.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/38/89601981527142_+49f6c18962.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/38/20740586461649_+42e4a8a047.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/38/67786660756824_+c14ce626aa.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/38/96197126854738_+0a7bc0ca7e.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/38/86297270676843_+f7b3172e12.jpg</picture>
-        <vendorCode>s1_22292</vendorCode>
-        <vendor>Vintage</vendor>
-        <name>Женская сумка сэтчел из натуральной кожи Vintage 22292 Бежевая</name>
-        <description>&lt;p&gt;Цвет: бежевый;&lt;br /&gt;  Материал: натуральная кожа;&lt;br /&gt;  Размер (ШхВхГ, см): 24,5х17,5х10 см;&lt;br /&gt;  Страна производитель: Китай.&lt;br /&gt;  Бренд: Vintage.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- закрывается на молнию и клапан с двумя магнитами;&lt;br /&gt;  - внутри: два отделения, потайной карман на молнии и карман открытого типа;&lt;br /&gt;  - металлические ножки для защиты дна сумки;&lt;br /&gt;  - съемный текстильный ремень;&lt;br /&gt;  - кожаная ручка для переноски в руке.&lt;/p&gt;    &lt;p&gt;Прелестная сумка из натуральной кожи флотар, которая неприхотлива в уходе и долго носится. Аксессуар состоит из двух основных отделений, потайного кармана на молнии и кармана открытого типа. Носить сумку можно в руке, под рукой, на плече и через плечо, для этого имеются кожаная ручка и съемный текстильный ремень в цвет изделия. В аксессуаре использована качественная фурнитура цвета серебра. Универсальный вариант сумки на вечер, на каждий день, а также отлично будет сочетаться с деловым стилем.&lt;br /&gt;  &amp;nbsp;&lt;/p&gt;  </description>
-        <name_ua>Жіноча сумка сетчел з натуральної шкіри Vintage 22292 Бежева</name_ua>
-        <description_ua>&lt;p&gt;Колір: бежевий;&lt;br /&gt;  Матеріал: натуральна шкіра;&lt;br /&gt;  Розмір (ШхВхГ, см): 24,5 х17,5х10 см;&lt;br /&gt;  Країна виробник: Китай.&lt;br /&gt;  Бренд: Vintage.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- закривається на блискавку та клапан із двома магнітами;&lt;br /&gt;  - всередині: два відділення, потайна кишеня на блискавці та кишеня відкритого типу;&lt;br /&gt;  - металеві ніжки для захисту дна сумки;&lt;br /&gt;  - знімний текстильний ремінь;&lt;br /&gt;  - шкіряна ручка для перенесення в руці.&lt;/p&gt;    &lt;p&gt;Чарівна сумка з натуральної шкіри флотар, яка невибаглива у догляді та довго носиться. Аксесуар складається з двох основних відділень, потайної кишені на блискавці та кишені відкритого типу. Носити сумку можна в руці, під рукою, на плечі та через плече, для цього є шкіряна ручка та знімний текстильний ремінь у колір виробу. В аксесуарі використано якісну фурнітуру кольору срібла. Універсальний варіант сумки на вечір, щодня, а також відмінно поєднуватиметься з діловим стилем.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Бежевий</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Особенности сумки">Жёсткий каркас|Городской стиль|Деловой стиль</param>
-        <param name="Можно носить">В руке|Через плечо</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Размер">Маленькие</param>
-        <param name="Бренд">Vintage</param>
-        <param name="Раздел">Кожаные женские сумки</param>
-        <param name="Размеры (см)">24,5х17,5х10</param>
-      </offer>
       <offer id="s1_53065" group_id="112869420" available="true">
         <url>https://sumkioptom.com.ua/sumka-zhenskaya-s-originalnoj-zastezhkoj-pugovkoj-iz-naturalnoj-kozhi-vintage-22320-bezhevaya.html</url>
         <oldprice>1785</oldprice>
@@ -10906,6 +10832,69 @@
         <param name="Размер">Средние</param>
         <param name="Бренд">SHVIGEL</param>
         <param name="Размеры (см)">20х22х4</param>
+      </offer>
+      <offer id="s1_54195" group_id="117158415" available="true">
+        <url>https://sumkioptom.com.ua/klyuchnitsa-tony-perotti-new-rainbow-4025-90062-sirenevaya.html</url>
+        <price>2053</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_37</categoryId>
+        <quantity_in_stock>1</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/46/42883090481854_+1cbb14da01.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/46/49387447380459_+217d75ae60.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/46/48622088973250_+34b52a5d9d.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/46/78612310766338_+e575c97e58.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/46/84980986536729_+09993a6357.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/46/63970369703373_+8a42b9fdd8.jpg</picture>
+        <vendorCode>s1_90062</vendorCode>
+        <vendor>Tony Perotti</vendor>
+        <name>Ключница Tony Perotti New Rainbow 4025 (90062) Сиреневая</name>
+        <description>&lt;p&gt;&lt;strong&gt;Основные характеристики:&lt;/strong&gt;&lt;br /&gt; Бренд: Tony Perotti&lt;br /&gt; Материал: кожа&lt;br /&gt; Цвет: сиреневый&lt;br /&gt; Размер: 12,5 х 6,5 см&lt;br /&gt; Фурнитура: стального цвета&lt;br /&gt; Фактура кожи ключницы: гладкая&lt;br /&gt; По типу закрытия: на молнии&lt;br /&gt; Крепление ключей: кольцо для ключей&lt;br /&gt; Особенности: с внешним карабином, с внешними карманами&lt;br /&gt; Страна регистрации бренда: Италия&lt;br /&gt; Страна производитель товара: Италия&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Преимущества модели:&lt;/strong&gt;&lt;br /&gt; Одно основное отделение на молнии&lt;br /&gt; Внутри расположено одно кольцо на цепочке для ключей&lt;br /&gt; Снаружи расположен карабин&lt;br /&gt; Ключница имеет форму "бочки" и подойдет для большого количества ключей&lt;br /&gt; Упакована в фирменную картонную коробку Tony Perotti&lt;/p&gt; &lt;p&gt;Ключница из коллекции New Rainbow от итальянского бренда Tony Perotti изготовлена из натуральной кожи. Она имеет стильный сиреневый цвет и компактный размер, что делает её идеальным аксессуаром для хранения ключей. Благодаря гладкой фактуре и стальной фурнитуре, она выглядит элегантно и современно.&lt;/p&gt; &lt;p&gt;Эта ключница станет не только практичным, но и стильным дополнением к вашему образу.&lt;/p&gt;</description>
+        <name_ua>Ключниця Tony Perotti New Rainbow 4025 (90062) Бузкова</name_ua>
+        <description_ua>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt;&lt;br /&gt; Бренд: Tony Perotti&lt;br /&gt; Матеріал: шкіра&lt;br /&gt; Колір: бузковий&lt;br /&gt; Розмір: 12,5 х 6,5 см&lt;br /&gt; Фурнітура: сталевого кольору&lt;br /&gt; Фактура шкіри ключниці: гладка&lt;br /&gt; По типу закриття: на блискавці&lt;br /&gt; Кріплення ключів: кільце для ключів&lt;br /&gt; Особливості: з зовнішнім карабіном, із зовнішніми кишенями&lt;br /&gt; Країна реєстрації бренда: Італія&lt;br /&gt; Країна виробник товару: Італія&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Переваги моделі:&lt;/strong&gt;&lt;br /&gt; Одне основне відділення на блискавці&lt;br /&gt; Всередині розташовано одне кільце на ланцюжку для ключів&lt;br /&gt; Зовні розташован карабін&lt;br /&gt; Ключниця має форму "діжки" і підійде для великої кількості ключів&lt;br /&gt; Упакована у фірмову картонну коробку Tony Perotti&lt;/p&gt; &lt;p&gt;Ключниця з колекції New Rainbow від італійського бренду Tony Perotti виготовлена з натуральної шкіри. Вона має стильний бузковий колір та компактний розмір, що робить її ідеальним аксесуаром для зберігання ключів. Завдяки гладкій фактурі та сталевій фурнітурі, вона виглядає елегантно та сучасно.&lt;/p&gt; &lt;p&gt;Ця ключниця стане не лише практичним, але й стильним доповненням до вашого образу.&lt;/p&gt;</description_ua>
+        <param name="Цвет">Фіолетовий</param>
+        <param name="Страна происхождения ТМ">Италия</param>
+        <param name="Пол">Женский</param>
+        <param name="Страна производитель">Италия</param>
+        <param name="Тип застежки">Молния</param>
+        <param name="Особенности">Для ключей</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">Tony Perotti</param>
+        <param name="Размеры (см)">12,5x6,5</param>
+      </offer>
+      <offer id="s1_48349" group_id="111504420" available="true">
+        <url>https://sumkioptom.com.ua/poyasnaya-sumka-grande-pelle-11140-chernaya.html</url>
+        <oldprice>5775</oldprice>
+        <price>4562</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_62</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/50/88534848283382_+9405f76515.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/50/74413170134162_+6ba3ca18dd.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/50/63296055125030_+cb28f9582b.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/50/65665863820623_+8bdb7e76d5.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/50/47564836927723_+32d6634d38.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/50/52531074669379_+7080117032.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/50/poyasnaya-sumka-grande-pelle-11140-chernaya.html-93408826523823_+150e0a3f24.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/50/poyasnaya-sumka-grande-pelle-11140-chernaya.html-36874226271569_+3371e245f3.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/50/31996305983980_+9aa606a6c1.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/50/59215386612810_+82a9c936f0.jpeg</picture>
+        <vendorCode>s1_11140</vendorCode>
+        <vendor>GRANDE PELLE</vendor>
+        <name>Поясная сумка GRANDE PELLE 11140 Черная</name>
+        <description>&lt;p&gt;Материал: натуральная итальянская кожа;&lt;br /&gt;  Цвет: черный;&lt;br /&gt;  Размеры (ШхВхГ, см): 22х13х7;&lt;br /&gt;  Страна производитель: Украина.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;  - Регулируемый ремешок на пояс;&lt;br /&gt;  - Основное отделение на молнии;&lt;br /&gt;  - Внутри карман открытого типа;&lt;br /&gt;  - Карман на молнии на тыльной стороне.&lt;/p&gt;    &lt;p&gt;Великолепная мужская бананка из натуральной кожи станет дополнением образа современного делового мужчины. Она выглядит очень современно, благодаря красиво подобранной фурнитуре цвета серебра, элегантным ровным строчкам и качественной коже, которая переливается на солнце. Идеальный подарок для близкого человека. Сумочка упакована в качественный фирменный войлочный чехол.&amp;nbsp;&lt;/p&gt;  </description>
+        <name_ua>Поясна сумка GRANDE PELLE 11140 Чорна</name_ua>
+        <description_ua>&lt;p&gt;Матеріал: натуральна італійська шкіра;&lt;br /&gt;  Колір: чорний;&lt;br /&gt;  Розміри (ШхВхГ, см): 22х13х7;&lt;br /&gt;  Країна виробник: Україна.&lt;br /&gt;  &lt;strong&gt;Опис:&amp;nbsp;&lt;/strong&gt;&lt;br /&gt;  - Регульований ремінець на пояс;&lt;br /&gt;  - Основне відділення на змійці;&lt;br /&gt;  - Усередині кишеня відкритого типу;&lt;br /&gt;  - Кишеня на змійці на тильній стороні.&lt;/p&gt;    &lt;p&gt;Чудова чоловіча бананка з натуральної шкіри стане доповненням образу сучасного ділового чоловіка. Вона виглядає дуже сучасно, завдяки красиво з підібраною фурнітурою кольору срібла, елегантними рівними рядками і якісної шкірі, яка переливається на сонці. Ідеальний подарунок для близької людини. Сумочка упакована в якісний фірмовий&amp;nbsp;чохол.&amp;nbsp;&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;&lt;!-- p--&gt;&lt;/strong&gt;&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Чорний</param>
+        <param name="Страна происхождения ТМ">Украина</param>
+        <param name="Пол">Унисекс</param>
+        <param name="Страна производитель">Украина</param>
+        <param name="Особенности сумки">В дорогу|Для документов</param>
+        <param name="Можно носить">Через плечо|На поясе</param>
+        <param name="Формат">Горизонтальный</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Размер">Маленькие</param>
+        <param name="Бренд">GRANDE PELLE</param>
+        <param name="Размеры (см)">22х13х7</param>
       </offer>
       <offer id="s1_48414" group_id="15500422" available="true">
         <url>https://sumkioptom.com.ua/remen-muzhskoj-c-dvojnoj-strochkoj-tonkij-vintage-20312-chernyj.html</url>
@@ -16832,46 +16821,6 @@
         <param name="Раздел">Кожаные женские сумки</param>
         <param name="Размеры (см)">28х24х10</param>
       </offer>
-      <offer id="s1_54011" group_id="113395420" available="true">
-        <url>https://sumkioptom.com.ua/zhenskaya-sumka-na-dva-otdeleniya-iz-naturalnoj-kozhi-vintage-22919-chernyj.html</url>
-        <oldprice>2268</oldprice>
-        <price>1724</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_29</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/12/47010139236883_+71c596e208.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/12/94523252009006_+91983b5a38.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/12/31727788794281_+96f6afd1a7.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/12/14069078726571_+999b223319.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/12/89637740382834_+6140292142.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/12/62767818805588_+a5a7cbd718.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/12/78278897274464_+e986d37db7.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/12/30426572458602_+72a22ec7fa.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/12/51464842897487_+8772c17be1.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/12/24318351786240_+052f165d31.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/12/79360063596248_+03581e004e.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/12/82336472545952_+4143481589.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/12/62446402302678_+2fd2e46880.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/12/76406406129505_+d9060720f8.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/12/38084056951724_+afa2ada9cd.jpg</picture>
-        <vendorCode>s1_22919</vendorCode>
-        <vendor>Vintage</vendor>
-        <name>Женская сумка на два отделения из натуральной кожи Vintage 22919 Черный</name>
-        <description>&lt;p&gt;Цвет: черный;&lt;br /&gt;  Материал: натуральная кожа;&lt;br /&gt;  Размер (ШхВхГ, см): 22,5х14х9,5см;&lt;br /&gt;  Длина ремешка: 120 см (регулируется в меньшую сторону );&lt;br /&gt;  Страна производитель: Китай;&lt;br /&gt;  Бренд: Vintage.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;br /&gt;  - 2 основных отделения, что закрываются на молнию;&lt;br /&gt;  - внутри: потайной карман на молнии;&lt;br /&gt;  - металлические ножки, для защиты дна;&lt;br /&gt;  - фурнитура цвета серебра;&amp;nbsp;&lt;br /&gt;  - съемный текстильный ремень.&lt;/p&gt;    &lt;p&gt;Стильная женская кожаная сумка черного цвета &amp;mdash; практичность, комфорт и современный акцент. Эта элегантная модель выполнена из натуральной кожи в универсальном черном цвете, который легко сочетается с любой одеждой и подходит для любого сезона. Лаконичный дизайн дополняется функциональностью и износостойкими элементами, делая сумку отличным вариантом на каждый день.&lt;/p&gt;    &lt;p&gt;Сумка имеет два основных отделения, которые закрываются на молнии, что обеспечивает надежную организацию пространства. Внутри расположен потайной карман на молнии &amp;mdash; идеальное решение для хранения мелочей, документов или личных вещей.&lt;/p&gt;    &lt;p&gt;Особое внимание уделено деталям: на дне расположены металлические ножки, которые защищают изделие от повреждений и продлевают срок его службы. Фурнитура в цвете серебра добавляет изящности и делает образ более собранным и современным. Модель дополнена съемным текстильным ремнем с регулировкой по длине, что позволяет комфортно носить сумку как на плече, так и через плечо.&lt;/p&gt;    &lt;p&gt;Эта сумка станет надежным спутником в повседневной жизни, сочетая в себе эстетику, практичность и безупречный стиль.&lt;br /&gt;  &amp;nbsp;&lt;/p&gt;  </description>
-        <name_ua>Жіноча сумка на два відділення з натуральної шкіри Vintage 22919 Чорний</name_ua>
-        <description_ua>&lt;p&gt;Колір: чорний;&lt;br /&gt;  Матеріал: натуральна шкіра;&lt;br /&gt;  Розмір (ШхВхГ, см): 22,5 х14х9, 5см;&lt;br /&gt;  Довжина ремінця: 120 см (регулюється в меншу сторону);&lt;br /&gt;  Країна виробник: Китай;&lt;br /&gt;  Бренд: Vintage.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;br /&gt;  - 2 основні відділення, що закриваються на блискавку;&lt;br /&gt;  - усередині: потайна кишеня на блискавці;&lt;br /&gt;  - металеві ніжки для захисту дна;&lt;br /&gt;  - фурнітура кольору срібла;&lt;br /&gt;  - Знімний текстильний ремінь.&lt;/p&gt;    &lt;p&gt;Стильна жіноча шкіряна сумка чорного кольору &amp;ndash; практичність, комфорт та сучасний акцент. Ця елегантна модель виконана з натуральної шкіри в універсальному чорному кольорі, який легко поєднується з будь-яким одягом та підходить для будь-якого сезону. Лаконічний дизайн доповнюється функціональністю та зносостійкими елементами, роблячи сумку чудовим варіантом на кожен день.&lt;/p&gt;    &lt;p&gt;Сумка має два основні відділення, що закриваються на блискавці, що забезпечує надійну організацію простору. Усередині розташована потайна кишеня на блискавці - ідеальне рішення для зберігання дрібниць, документів чи особистих речей.&lt;/p&gt;    &lt;p&gt;Особлива увага приділена деталям: на дні розташовані металеві ніжки, які захищають виріб від пошкоджень та продовжують термін його служби. Фурнітура у кольорі срібла додає витонченості та робить образ більш зібраним та сучасним. Модель доповнена знімним ременем з регулюванням по довжині, що дозволяє комфортно носити сумку як на плечі, так і через плече.&lt;/p&gt;    &lt;p&gt;Ця сумка стане надійним супутником у повсякденному житті, поєднуючи в собі естетику, практичність та бездоганний стиль.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Особенности сумки">Городской стиль|Деловой стиль</param>
-        <param name="Можно носить">Через плечо</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Размер">Средние</param>
-        <param name="Бренд">Vintage</param>
-        <param name="Раздел">Кожаные женские сумки</param>
-        <param name="Размеры (см)">22,5х14х9,5</param>
-      </offer>
       <offer id="s1_54052" group_id="113435420" available="true">
         <url>https://sumkioptom.com.ua/zhenskaya-sumka-na-kazhdyj-den-iz-naturalnoj-kozhi-vintage-22901-bezhevyj.html</url>
         <oldprice>2436</oldprice>
@@ -18951,34 +18900,6 @@
         <param name="Материал">Натуральная кожа</param>
         <param name="Бренд">Tony Perotti</param>
         <param name="Размеры (см)">10x6</param>
-      </offer>
-      <offer id="s1_54195" group_id="117158415" available="true">
-        <url>https://sumkioptom.com.ua/klyuchnitsa-tony-perotti-new-rainbow-4025-90062-sirenevaya.html</url>
-        <price>2053</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_37</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/46/42883090481854_+1cbb14da01.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/46/49387447380459_+217d75ae60.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/46/48622088973250_+34b52a5d9d.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/46/78612310766338_+e575c97e58.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/46/84980986536729_+09993a6357.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/46/63970369703373_+8a42b9fdd8.jpg</picture>
-        <vendorCode>s1_90062</vendorCode>
-        <vendor>Tony Perotti</vendor>
-        <name>Ключница Tony Perotti New Rainbow 4025 (90062) Сиреневая</name>
-        <description>&lt;p&gt;&lt;strong&gt;Основные характеристики:&lt;/strong&gt;&lt;br /&gt; Бренд: Tony Perotti&lt;br /&gt; Материал: кожа&lt;br /&gt; Цвет: сиреневый&lt;br /&gt; Размер: 12,5 х 6,5 см&lt;br /&gt; Фурнитура: стального цвета&lt;br /&gt; Фактура кожи ключницы: гладкая&lt;br /&gt; По типу закрытия: на молнии&lt;br /&gt; Крепление ключей: кольцо для ключей&lt;br /&gt; Особенности: с внешним карабином, с внешними карманами&lt;br /&gt; Страна регистрации бренда: Италия&lt;br /&gt; Страна производитель товара: Италия&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Преимущества модели:&lt;/strong&gt;&lt;br /&gt; Одно основное отделение на молнии&lt;br /&gt; Внутри расположено одно кольцо на цепочке для ключей&lt;br /&gt; Снаружи расположен карабин&lt;br /&gt; Ключница имеет форму "бочки" и подойдет для большого количества ключей&lt;br /&gt; Упакована в фирменную картонную коробку Tony Perotti&lt;/p&gt; &lt;p&gt;Ключница из коллекции New Rainbow от итальянского бренда Tony Perotti изготовлена из натуральной кожи. Она имеет стильный сиреневый цвет и компактный размер, что делает её идеальным аксессуаром для хранения ключей. Благодаря гладкой фактуре и стальной фурнитуре, она выглядит элегантно и современно.&lt;/p&gt; &lt;p&gt;Эта ключница станет не только практичным, но и стильным дополнением к вашему образу.&lt;/p&gt;</description>
-        <name_ua>Ключниця Tony Perotti New Rainbow 4025 (90062) Бузкова</name_ua>
-        <description_ua>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt;&lt;br /&gt; Бренд: Tony Perotti&lt;br /&gt; Матеріал: шкіра&lt;br /&gt; Колір: бузковий&lt;br /&gt; Розмір: 12,5 х 6,5 см&lt;br /&gt; Фурнітура: сталевого кольору&lt;br /&gt; Фактура шкіри ключниці: гладка&lt;br /&gt; По типу закриття: на блискавці&lt;br /&gt; Кріплення ключів: кільце для ключів&lt;br /&gt; Особливості: з зовнішнім карабіном, із зовнішніми кишенями&lt;br /&gt; Країна реєстрації бренда: Італія&lt;br /&gt; Країна виробник товару: Італія&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Переваги моделі:&lt;/strong&gt;&lt;br /&gt; Одне основне відділення на блискавці&lt;br /&gt; Всередині розташовано одне кільце на ланцюжку для ключів&lt;br /&gt; Зовні розташован карабін&lt;br /&gt; Ключниця має форму "діжки" і підійде для великої кількості ключів&lt;br /&gt; Упакована у фірмову картонну коробку Tony Perotti&lt;/p&gt; &lt;p&gt;Ключниця з колекції New Rainbow від італійського бренду Tony Perotti виготовлена з натуральної шкіри. Вона має стильний бузковий колір та компактний розмір, що робить її ідеальним аксесуаром для зберігання ключів. Завдяки гладкій фактурі та сталевій фурнітурі, вона виглядає елегантно та сучасно.&lt;/p&gt; &lt;p&gt;Ця ключниця стане не лише практичним, але й стильним доповненням до вашого образу.&lt;/p&gt;</description_ua>
-        <param name="Цвет">Фіолетовий</param>
-        <param name="Страна происхождения ТМ">Италия</param>
-        <param name="Пол">Женский</param>
-        <param name="Страна производитель">Италия</param>
-        <param name="Тип застежки">Молния</param>
-        <param name="Особенности">Для ключей</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">Tony Perotti</param>
-        <param name="Размеры (см)">12,5x6,5</param>
       </offer>
       <offer id="s1_54196" group_id="117159415" available="true">
         <url>https://sumkioptom.com.ua/klyuchnitsa-tony-perotti-new-rainbow-4025-rosso-90063-krasnaya.html</url>
@@ -42488,6 +42409,36 @@
         <param name="Размеры (см)">10х7,5</param>
         <param name="Иконки">Новинка</param>
       </offer>
+      <offer id="s1_55027" group_id="117437415" available="true">
+        <url>https://sumkioptom.com.ua/praktichnaya-klyuchnitsa-na-molnii-iz-naturalnoj-telyachej-kozhi-tony-perotti-211431-12002-rosso-krasnyj.html</url>
+        <price>1241</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_37</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/28/39412909423138_+84ed2d2cc3.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/28/81461174918382_+06618b73f6.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/28/81485377871058_+9cb9bdc14e.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/28/64808211456553_+983d28da2a.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/28/98073330106260_+0ab4998388.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/28/54340548459345_+fa878e4938.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/28/35951330836553_+9fd4edcc7d.jpg</picture>
+        <vendorCode>s1_21143_1</vendorCode>
+        <vendor>Tony Perotti</vendor>
+        <name>Практичная ключница на молнии из натуральной телячьей кожи Tony Perotti 21143_1 (12002 rosso) Красный</name>
+        <description>&lt;p&gt;&lt;strong&gt;Материал:&lt;/strong&gt; натуральная телячья кожа&lt;br /&gt;&lt;strong&gt;Цвет:&lt;/strong&gt; красный&lt;br /&gt;&lt;strong&gt;Размер:&lt;/strong&gt; 12,5 7,5 см&lt;br /&gt;&lt;strong&gt;Застежка:&lt;/strong&gt; молния&lt;br /&gt;&lt;strong&gt;Коллекция:&lt;/strong&gt; Timone intrecciato&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 12002&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;br /&gt;&lt;strong&gt;Страна производства:&lt;/strong&gt; Италия&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;- Ключница изготовлена из натуральной телячьей кожи.&lt;br /&gt;- Застегивается на молнию для закрытого хранения ключей.&lt;br /&gt;- Относится к коллекции Timone intrecciato.&lt;/p&gt;&lt;p&gt;Ключница Tony Perotti подойдет тем, кто хочет хранить ключи отдельно от других вещей. Застежка-молния позволяет держать их в закрытой ключнице.&lt;/p&gt;</description>
+        <name_ua>Практична ключниця на блискавці з натуральної телячої шкіри Tony Perotti 21143_1 (12002 rosso) Червоний</name_ua>
+        <description_ua>&lt;p&gt;&lt;strong&gt;Матеріал:&lt;/strong&gt; натуральна теляча шкіра&lt;br /&gt;&lt;strong&gt;Колір:&lt;/strong&gt; червоний&lt;br /&gt;&lt;strong&gt;Розмір:&lt;/strong&gt; 12,5 7,5 см&lt;br /&gt;&lt;strong&gt;Застібка:&lt;/strong&gt; блискавка&lt;br /&gt;&lt;strong&gt;Колекція:&lt;/strong&gt; Timone intrecciato&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 12002&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;br /&gt;&lt;strong&gt;Країна виробництва:&lt;/strong&gt; Італія&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;br /&gt;- Ключниця виготовлена з натуральної телячої шкіри.&lt;br /&gt;- Застібається на блискавку для закритого зберігання ключів.&lt;br /&gt;- Належить до колекції Timone intrecciato.&lt;/p&gt;&lt;p&gt;Ключниця Tony Perotti підійде тим, хто хоче зберігати ключі окремо від інших речей. Застібка-блискавка дозволяє тримати їх у закритій ключниці.&lt;/p&gt;</description_ua>
+        <param name="Цвет">Червоний</param>
+        <param name="Страна происхождения ТМ">Италия</param>
+        <param name="Пол">Женский</param>
+        <param name="Страна производитель">Италия</param>
+        <param name="Тип застежки">Молния</param>
+        <param name="Особенности">Для ключей</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">Tony Perotti</param>
+        <param name="Размеры (см)">12,5х7,5</param>
+        <param name="Иконки">Новинка</param>
+      </offer>
       <offer id="s1_47007" group_id="111008420" available="true">
         <url>https://sumkioptom.com.ua/bananka-iz-kozhi-14999-vintage-chernaya.html</url>
         <oldprice>1864</oldprice>
@@ -46078,7 +46029,7 @@
         <price>605</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_42</categoryId>
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/1/31019118158961_+43b321445b.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/1/93751575914134_+2942912d4c.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/1/remen-muzhskoj-tonkij-c-pryazhkoj-avtomat-i-korichnevoj-zalivkoj-vintage-20308-korichnevyj.html-19657482297472_+c816cdb67c.jpg</picture>
@@ -48711,7 +48662,7 @@
         <price>3160</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>6</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/21/98612469916808_+84f1c7281d.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/21/44468196247742_+a58cf1f022.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/21/27520267729275_+924e0c31c3.jpg</picture>
@@ -53014,7 +52965,7 @@
         <price>1316</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>9</quantity_in_stock>
+        <quantity_in_stock>8</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/40/29667406240622_+c6fc69a07f.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/40/14194484413931_+9a29d2dbff.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/40/80425205203631_+d29a74a42d.jpg</picture>
@@ -57715,6 +57666,46 @@
         <param name="Раздел">Кожаные женские сумки</param>
         <param name="Размеры (см)">22х17,5х7,5</param>
       </offer>
+      <offer id="s1_54011" group_id="113395420" available="true">
+        <url>https://sumkioptom.com.ua/zhenskaya-sumka-na-dva-otdeleniya-iz-naturalnoj-kozhi-vintage-22919-chernyj.html</url>
+        <oldprice>2268</oldprice>
+        <price>1724</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_29</categoryId>
+        <quantity_in_stock>3</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/12/47010139236883_+71c596e208.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/12/94523252009006_+91983b5a38.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/12/31727788794281_+96f6afd1a7.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/12/14069078726571_+999b223319.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/12/89637740382834_+6140292142.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/12/62767818805588_+a5a7cbd718.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/12/78278897274464_+e986d37db7.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/12/30426572458602_+72a22ec7fa.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/12/51464842897487_+8772c17be1.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/12/24318351786240_+052f165d31.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/12/79360063596248_+03581e004e.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/12/82336472545952_+4143481589.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/12/62446402302678_+2fd2e46880.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/12/76406406129505_+d9060720f8.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/12/38084056951724_+afa2ada9cd.jpg</picture>
+        <vendorCode>s1_22919</vendorCode>
+        <vendor>Vintage</vendor>
+        <name>Женская сумка на два отделения из натуральной кожи Vintage 22919 Черный</name>
+        <description>&lt;p&gt;Цвет: черный;&lt;br /&gt;  Материал: натуральная кожа;&lt;br /&gt;  Размер (ШхВхГ, см): 22,5х14х9,5см;&lt;br /&gt;  Длина ремешка: 120 см (регулируется в меньшую сторону );&lt;br /&gt;  Страна производитель: Китай;&lt;br /&gt;  Бренд: Vintage.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;br /&gt;  - 2 основных отделения, что закрываются на молнию;&lt;br /&gt;  - внутри: потайной карман на молнии;&lt;br /&gt;  - металлические ножки, для защиты дна;&lt;br /&gt;  - фурнитура цвета серебра;&amp;nbsp;&lt;br /&gt;  - съемный текстильный ремень.&lt;/p&gt;    &lt;p&gt;Стильная женская кожаная сумка черного цвета &amp;mdash; практичность, комфорт и современный акцент. Эта элегантная модель выполнена из натуральной кожи в универсальном черном цвете, который легко сочетается с любой одеждой и подходит для любого сезона. Лаконичный дизайн дополняется функциональностью и износостойкими элементами, делая сумку отличным вариантом на каждый день.&lt;/p&gt;    &lt;p&gt;Сумка имеет два основных отделения, которые закрываются на молнии, что обеспечивает надежную организацию пространства. Внутри расположен потайной карман на молнии &amp;mdash; идеальное решение для хранения мелочей, документов или личных вещей.&lt;/p&gt;    &lt;p&gt;Особое внимание уделено деталям: на дне расположены металлические ножки, которые защищают изделие от повреждений и продлевают срок его службы. Фурнитура в цвете серебра добавляет изящности и делает образ более собранным и современным. Модель дополнена съемным текстильным ремнем с регулировкой по длине, что позволяет комфортно носить сумку как на плече, так и через плечо.&lt;/p&gt;    &lt;p&gt;Эта сумка станет надежным спутником в повседневной жизни, сочетая в себе эстетику, практичность и безупречный стиль.&lt;br /&gt;  &amp;nbsp;&lt;/p&gt;  </description>
+        <name_ua>Жіноча сумка на два відділення з натуральної шкіри Vintage 22919 Чорний</name_ua>
+        <description_ua>&lt;p&gt;Колір: чорний;&lt;br /&gt;  Матеріал: натуральна шкіра;&lt;br /&gt;  Розмір (ШхВхГ, см): 22,5 х14х9, 5см;&lt;br /&gt;  Довжина ремінця: 120 см (регулюється в меншу сторону);&lt;br /&gt;  Країна виробник: Китай;&lt;br /&gt;  Бренд: Vintage.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;br /&gt;  - 2 основні відділення, що закриваються на блискавку;&lt;br /&gt;  - усередині: потайна кишеня на блискавці;&lt;br /&gt;  - металеві ніжки для захисту дна;&lt;br /&gt;  - фурнітура кольору срібла;&lt;br /&gt;  - Знімний текстильний ремінь.&lt;/p&gt;    &lt;p&gt;Стильна жіноча шкіряна сумка чорного кольору &amp;ndash; практичність, комфорт та сучасний акцент. Ця елегантна модель виконана з натуральної шкіри в універсальному чорному кольорі, який легко поєднується з будь-яким одягом та підходить для будь-якого сезону. Лаконічний дизайн доповнюється функціональністю та зносостійкими елементами, роблячи сумку чудовим варіантом на кожен день.&lt;/p&gt;    &lt;p&gt;Сумка має два основні відділення, що закриваються на блискавці, що забезпечує надійну організацію простору. Усередині розташована потайна кишеня на блискавці - ідеальне рішення для зберігання дрібниць, документів чи особистих речей.&lt;/p&gt;    &lt;p&gt;Особлива увага приділена деталям: на дні розташовані металеві ніжки, які захищають виріб від пошкоджень та продовжують термін його служби. Фурнітура у кольорі срібла додає витонченості та робить образ більш зібраним та сучасним. Модель доповнена знімним ременем з регулюванням по довжині, що дозволяє комфортно носити сумку як на плечі, так і через плече.&lt;/p&gt;    &lt;p&gt;Ця сумка стане надійним супутником у повсякденному житті, поєднуючи в собі естетику, практичність та бездоганний стиль.&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Чорний</param>
+        <param name="Страна происхождения ТМ">Украина</param>
+        <param name="Страна производитель">Китай</param>
+        <param name="Особенности сумки">Городской стиль|Деловой стиль</param>
+        <param name="Можно носить">Через плечо</param>
+        <param name="Формат">Горизонтальный</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Размер">Средние</param>
+        <param name="Бренд">Vintage</param>
+        <param name="Раздел">Кожаные женские сумки</param>
+        <param name="Размеры (см)">22,5х14х9,5</param>
+      </offer>
       <offer id="s1_54012" group_id="113396420" available="true">
         <url>https://sumkioptom.com.ua/elegantnaya-zhenskaya-sumka-s-dvumya-sektsiyami-iz-naturalnoj-kozhi-vintage-22920-goluboj.html</url>
         <oldprice>2318</oldprice>
@@ -57790,36 +57781,6 @@
         <param name="Бренд">Vintage</param>
         <param name="Раздел">Кожаные женские сумки</param>
         <param name="Размеры (см)">22х13х6,5</param>
-      </offer>
-      <offer id="s1_55027" group_id="117437415" available="true">
-        <url>https://sumkioptom.com.ua/praktichnaya-klyuchnitsa-na-molnii-iz-naturalnoj-telyachej-kozhi-tony-perotti-211431-12002-rosso-krasnyj.html</url>
-        <price>1241</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_37</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/28/39412909423138_+84ed2d2cc3.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/28/81461174918382_+06618b73f6.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/28/81485377871058_+9cb9bdc14e.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/28/64808211456553_+983d28da2a.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/28/98073330106260_+0ab4998388.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/28/54340548459345_+fa878e4938.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/28/35951330836553_+9fd4edcc7d.jpg</picture>
-        <vendorCode>s1_21143_1</vendorCode>
-        <vendor>Tony Perotti</vendor>
-        <name>Практичная ключница на молнии из натуральной телячьей кожи Tony Perotti 21143_1 (12002 rosso) Красный</name>
-        <description>&lt;p&gt;&lt;strong&gt;Материал:&lt;/strong&gt; натуральная телячья кожа&lt;br /&gt;&lt;strong&gt;Цвет:&lt;/strong&gt; красный&lt;br /&gt;&lt;strong&gt;Размер:&lt;/strong&gt; 12,5 7,5 см&lt;br /&gt;&lt;strong&gt;Застежка:&lt;/strong&gt; молния&lt;br /&gt;&lt;strong&gt;Коллекция:&lt;/strong&gt; Timone intrecciato&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 12002&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;br /&gt;&lt;strong&gt;Страна производства:&lt;/strong&gt; Италия&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;- Ключница изготовлена из натуральной телячьей кожи.&lt;br /&gt;- Застегивается на молнию для закрытого хранения ключей.&lt;br /&gt;- Относится к коллекции Timone intrecciato.&lt;/p&gt;&lt;p&gt;Ключница Tony Perotti подойдет тем, кто хочет хранить ключи отдельно от других вещей. Застежка-молния позволяет держать их в закрытой ключнице.&lt;/p&gt;</description>
-        <name_ua>Практична ключниця на блискавці з натуральної телячої шкіри Tony Perotti 21143_1 (12002 rosso) Червоний</name_ua>
-        <description_ua>&lt;p&gt;&lt;strong&gt;Матеріал:&lt;/strong&gt; натуральна теляча шкіра&lt;br /&gt;&lt;strong&gt;Колір:&lt;/strong&gt; червоний&lt;br /&gt;&lt;strong&gt;Розмір:&lt;/strong&gt; 12,5 7,5 см&lt;br /&gt;&lt;strong&gt;Застібка:&lt;/strong&gt; блискавка&lt;br /&gt;&lt;strong&gt;Колекція:&lt;/strong&gt; Timone intrecciato&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 12002&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;br /&gt;&lt;strong&gt;Країна виробництва:&lt;/strong&gt; Італія&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;br /&gt;- Ключниця виготовлена з натуральної телячої шкіри.&lt;br /&gt;- Застібається на блискавку для закритого зберігання ключів.&lt;br /&gt;- Належить до колекції Timone intrecciato.&lt;/p&gt;&lt;p&gt;Ключниця Tony Perotti підійде тим, хто хоче зберігати ключі окремо від інших речей. Застібка-блискавка дозволяє тримати їх у закритій ключниці.&lt;/p&gt;</description_ua>
-        <param name="Цвет">Червоний</param>
-        <param name="Страна происхождения ТМ">Италия</param>
-        <param name="Пол">Женский</param>
-        <param name="Страна производитель">Италия</param>
-        <param name="Тип застежки">Молния</param>
-        <param name="Особенности">Для ключей</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">Tony Perotti</param>
-        <param name="Размеры (см)">12,5х7,5</param>
-        <param name="Иконки">Новинка</param>
       </offer>
       <offer id="s1_55028" group_id="117438415" available="true">
         <url>https://sumkioptom.com.ua/zhenskaya-kreditnitsa-iz-naturalnoj-kozhi-tony-perotti-211461-1703-acqua-akvamarin.html</url>
@@ -61569,7 +61530,7 @@
         <price>961</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_42</categoryId>
-        <quantity_in_stock>19</quantity_in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/30/15024989335459_+df370c0a4f.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/30/20663804027652_+dccea4331e.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/30/55768770516261_+47aa835357.jpg</picture>
@@ -114046,57 +114007,6 @@
         <param name="Марка/Лінія">SCALA</param>
         <vendorCode>s3_30-98505-150-509</vendorCode>
       </offer>
-      <offer id="s3_39568" available="true">
-        <erp>s3_63-00052</erp>
-        <barcode>6972775512160</barcode>
-        <quantity_in_stock>1</quantity_in_stock>
-        <url>https://bliss-club.com/product/masturbator-z-vibratsiyeyu-foxshow</url>
-        <price>2655</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s3_51</categoryId>
-        <picture>https://images.bliss-club.com/products/63-00052/1.jpg</picture>
-        <name>Мастурбатор з вібрацією FOXSHOW</name>
-        <name_ua>Мастурбатор з вібрацією FOXSHOW</name_ua>
-        <description>Відкрийте для себе новий рівень задоволення з нашим вібраційним мастурбатором, який поєднує в собі функцію всмоктування та звукові ефекти.
-
-Внутрішня камера обладнана безліччю шпильок, щоб забезпечити додаткову стимуляцію. 7 функцій вібрації та 7 унікальних режимів всмоктування забезпечують приголомшливий та незабутній сексуальний досвід.
-
-Функцію всмоктування також можна регулювати вручну відповідно до ваших потреб. Внутрішня камера також оснащена безліччю виступів, що інтенсивно масажують пеніс.
-
-Наші мастурбатори мають унікальну функцію звукових ефектів, яка доступна тільки в навушниках (у комплекті).
-
-Крім того, пристрій має вбудований акумулятор, а в комплект входить кабель USB для зарядки. Порт заряджання також є входом для навушників (у комплекті).
-
-Щоб увімкнути мастурбатор, натисніть велику кнопку живлення, і на панелі керування засвітиться індикатор режиму очікування. Ще один короткий натиск активує перший режим вібрації, а кожне наступне натискання змінює режим масажера, перемикаючись між 7 режимами роботи.
-
-Короткий натиск середньої кнопки включить перший режим функції всмоктування, а кожне наступне натискання змінить режим масажера, перемикаючись між 7 режимами всмоктування.
-
-Третьою кнопкою можна регулювати довжину та частоту всмоктування вручну.
-
-Насолоджуйтесь абсолютно новим рівнем задоволення з нашим унікальним мастурбатором. Незалежно від вибраного режиму, він забезпечує інтенсивні відчуття та повне задоволення на кожному рівні функції.
-
-В комплект входять мастурбатор, USB-кабель для заряджання, навушники та інструкція англійською мовою. Порадуйте себе цим неймовірним пристроєм та насолоджуйтесь унікальним сексуальним досвідом.</description>
-        <description_ua>Відкрийте для себе новий рівень задоволення з нашим вібраційним мастурбатором, який поєднує в собі функцію всмоктування та звукові ефекти.
-
-Внутрішня камера обладнана безліччю шпильок, щоб забезпечити додаткову стимуляцію. 7 функцій вібрації та 7 унікальних режимів всмоктування забезпечують приголомшливий та незабутній сексуальний досвід.
-
-Функцію всмоктування також можна регулювати вручну відповідно до ваших потреб. Внутрішня камера також оснащена безліччю виступів, що інтенсивно масажують пеніс.
-
-Наші мастурбатори мають унікальну функцію звукових ефектів, яка доступна тільки в навушниках (у комплекті).
-
-Крім того, пристрій має вбудований акумулятор, а в комплект входить кабель USB для зарядки. Порт заряджання також є входом для навушників (у комплекті).
-
-Щоб увімкнути мастурбатор, натисніть велику кнопку живлення, і на панелі керування засвітиться індикатор режиму очікування. Ще один короткий натиск активує перший режим вібрації, а кожне наступне натискання змінює режим масажера, перемикаючись між 7 режимами роботи.
-
-Короткий натиск середньої кнопки включить перший режим функції всмоктування, а кожне наступне натискання змінить режим масажера, перемикаючись між 7 режимами всмоктування.
-
-Третьою кнопкою можна регулювати довжину та частоту всмоктування вручну.
-
-Насолоджуйтесь абсолютно новим рівнем задоволення з нашим унікальним мастурбатором. Незалежно від вибраного режиму, він забезпечує інтенсивні відчуття та повне задоволення на кожному рівні функції.
-
-В комплект входять мастурбатор, USB-кабель для заряджання, навушники та інструкція англійською мовою. Порадуйте себе цим неймовірним пристроєм та насолоджуйтесь унікальним сексуальним досвідом.</description_ua>
-        <vendorCode>s3_63-00052</vendorCode>
-      </offer>
       <offer id="s3_29079" available="true">
         <erp>s3_67-00049</erp>
         <barcode>5903661801632</barcode>
@@ -117394,41 +117304,6 @@
         <param name="Колір">Білий</param>
         <param name="Марка/Лінія">BOSS SERIES</param>
         <vendorCode>s3_63-00079</vendorCode>
-      </offer>
-      <offer id="s3_32315" available="true">
-        <erp>s3_61-00048</erp>
-        <barcode>5906233082224</barcode>
-        <quantity_in_stock>5</quantity_in_stock>
-        <url>https://bliss-club.com/product/nabir-bdsm-ihrashok-fetish-b-series-bdsm-kit-20-rozhevyy</url>
-        <price>1420</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s3_104</categoryId>
-        <picture>https://images.bliss-club.com/products/61-00048/1.jpg</picture>
-        <picture>https://images.bliss-club.com/products/61-00048/2.jpg</picture>
-        <picture>https://images.bliss-club.com/products/61-00048/3.jpg</picture>
-        <picture>https://images.bliss-club.com/products/61-00048/4.jpg</picture>
-        <picture>https://images.bliss-club.com/products/61-00048/5.jpg</picture>
-        <picture>https://images.bliss-club.com/products/61-00048/6.jpg</picture>
-        <picture>https://images.bliss-club.com/products/61-00048/7.jpg</picture>
-        <picture>https://images.bliss-club.com/products/61-00048/8.jpg</picture>
-        <picture>https://images.bliss-club.com/products/61-00048/9.jpg</picture>
-        <picture>https://images.bliss-club.com/products/61-00048/10.jpg</picture>
-        <name>Набор БДСМ игрушек FETISH BOSS SERIES BDSM Kit 2.0, розовый</name>
-        <name_ua>Набір БДСМ іграшок FETISH BOSS SERIES BDSM Kit 2.0, рожевий</name_ua>
-        <vendor>FETISH BOSS SERIES</vendor>
-        <description>Набор BDSM Kit 2.0 от бренда FETISH BOSS SERIES — комплект аксессуаров для ролевых игр в стиле БДСМ, выполненный в розовом цвете. Линейка BOSS SERIES ориентирована на новичков и предназначена для совместных игр партнёров, желающих добавить элементы фиксации и контроля в отношения.
-
-Цвет: розовый
-Бренд: FETISH BOSS SERIES
-Назначение: для ролевых БДСМ-игр взрослых партнёров</description>
-        <description_ua>Набір BDSM Kit 2.0 від бренду FETISH BOSS SERIES — комплект аксесуарів для рольових ігор у стилі БДСМ, виконаний у рожевому кольорі. Лінійка BOSS SERIES орієнтована на початківців і призначена для спільних ігор партнерів, що бажають додати елементи фіксації та контролю у стосунки.
-
-Колір: рожевий
-Бренд: FETISH BOSS SERIES
-Призначення: для рольових БДСМ-ігор дорослих партнерів</description_ua>
-        <param name="Колір">Рожевий</param>
-        <param name="Марка/Лінія">FETISH BOSS SERIES</param>
-        <vendorCode>s3_61-00048</vendorCode>
       </offer>
       <offer id="s3_29723" available="true">
         <erp>s3_80-6072394</erp>
@@ -121271,42 +121146,6 @@
         <param name="Марка/Лінія">Pretty Love</param>
         <vendorCode>s3_BI-040068</vendorCode>
       </offer>
-      <offer id="s3_2637" available="true">
-        <erp>s3_19-2021</erp>
-        <barcode>3548960020210</barcode>
-        <quantity_in_stock>12</quantity_in_stock>
-        <url>https://bliss-club.com/product/parfumy-ruf-hypno-love-50-ml</url>
-        <price>770</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s3_81</categoryId>
-        <picture>https://images.bliss-club.com/products/19-2021/2.jpg</picture>
-        <name>Духи с феромонами RUF Hypno-Love, для мужчин, 50 мл</name>
-        <name_ua>Парфуми з феромонами RUF Hypno-Love, для чоловіків, 50 мл</name_ua>
-        <vendor>RUF</vendor>
-        <description>Hypno-Love от французского бренда RUF — мужская туалетная вода с феромонами во флаконе 50 мл с распылителем. Аромат построен на сочетании цветочных и мускусных нот с лёгкой цитрусовой свежестью на открытии. В состав входит парфюмерная композиция на спиртовой основе, обогащённая ароматическими феромонами, призванными подчеркнуть мужскую привлекательность.
-
-Применяется как обычная туалетная вода: несколько распылений на кожу запястий, шеи или на одежду. Действие феромонов каждый человек может ощущать с разной интенсивностью, поскольку результат зависит от индивидуальных особенностей кожи и обмена веществ.
-
-Объём: 50 мл
-Страна производитель: Франция
-Форма выпуска: спрей-флакон
-Состав: Alcohol, Aqua, Parfum, Alpha Isomethyl Ionone, Butylphenyl Methylpropional, Cinnamal, Citral, Citronellol, Eugenol, Geraniol, Limonene, Linalool
-Хранение: в прохладном, сухом месте, недоступном для детей</description>
-        <description_ua>Hypno-Love від французького бренду RUF — чоловіча туалетна вода з феромонами у флаконі 50 мл з розпилювачем. Аромат побудований на поєднанні квіткових та мускусних нот з легкою цитрусовою свіжістю на відкритті. До складу входить парфумерна композиція на спиртовій основі, збагачена ароматичними феромонами, призначеними підкреслити чоловічу привабливість.
-
-Застосовується як звичайна туалетна вода: кілька розпилень на шкіру зап'ясть, шиї чи на одяг. Дію феромонів кожна людина може відчувати з різною інтенсивністю, оскільки результат залежить від індивідуальних особливостей шкіри та обміну речовин.
-
-Об'єм: 50 мл
-Країна виробник: Франція
-Форма випуску: спрей-флакон
-Склад: Alcohol, Aqua, Parfum, Alpha Isomethyl Ionone, Butylphenyl Methylpropional, Cinnamal, Citral, Citronellol, Eugenol, Geraniol, Limonene, Linalool
-Зберігання: у прохолодному, сухому місці, недоступному для дітей</description_ua>
-        <param name="Об'єм">50 мл</param>
-        <param name="Країна виробник">Франція</param>
-        <param name="Колір">Прозорий</param>
-        <param name="Марка/Лінія">RUF</param>
-        <vendorCode>s3_19-2021</vendorCode>
-      </offer>
       <offer id="s3_1031699" available="true">
         <erp>s3_BI-040208</erp>
         <barcode>6959532364842</barcode>
@@ -121828,44 +121667,6 @@
 Не рекомендується особам до 18 років. Чоловікам із захворюваннями серцево-судинної системи, печінки або нирок перед застосуванням необхідно проконсультуватися з лікарем. Не перевищувати рекомендовану дозу.</description_ua>
         <vendorCode>s3_0000017320</vendorCode>
       </offer>
-      <offer id="s3_48004" available="true">
-        <erp>s3_BW-001064</erp>
-        <barcode>6959532301021</barcode>
-        <quantity_in_stock>2</quantity_in_stock>
-        <url>https://bliss-club.com/product/vibrator-baile-waves-of-pleasure-fantasy-vibes</url>
-        <price>315</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s3_143</categoryId>
-        <picture>https://images.bliss-club.com/products/BW-001064/1.png</picture>
-        <picture>https://images.bliss-club.com/products/BW-001064/2.png</picture>
-        <picture>https://images.bliss-club.com/products/BW-001064/3.png</picture>
-        <picture>https://images.bliss-club.com/products/BW-001064/4.png</picture>
-        <picture>https://images.bliss-club.com/products/BW-001064/5.png</picture>
-        <picture>https://images.bliss-club.com/products/BW-001064/6.png</picture>
-        <picture>https://images.bliss-club.com/products/BW-001064/7.png</picture>
-        <name>Вибратор PRETTY LOVE/BAILE Waves of Pleasure Fantasy Vibe, реалистичный, 23 см</name>
-        <name_ua>Вібратор PRETTY LOVE/BAILE Waves of Pleasure Fantasy Vibe, реалістичний, 23 см</name_ua>
-        <vendor>Pretty Love</vendor>
-        <description>Реалистичный вибратор Waves of Pleasure Fantasy Vibe от Pretty Love имеет удлинённую форму с рельефной текстурированной поверхностью, имитирующей естественные изгибы и вены. Управление режимами осуществляется кнопками в основании игрушки — переключение между скоростями и волнообразными вибрациями не требует усилий. Модель рассчитана на вагинальную стимуляцию и подойдёт тем, кто ищет классическую реалистичную форму с вариативностью ощущений.
-
-Длина: 23 см
-Страна производитель: Китай
-Питание: 2 батарейки AAA
-Количество режимов вибрации: 7
-Назначение: вагинальная стимуляция</description>
-        <description_ua>Реалістичний вібратор Waves of Pleasure Fantasy Vibe від Pretty Love має видовжену форму з рельєфною текстурованою поверхнею, що імітує природні вигини та вени. Керування режимами здійснюється кнопками в основі іграшки — перемикання між швидкостями та хвилеподібними вібраціями не потребує додаткових зусиль. Модель розрахована на вагінальну стимуляцію і підійде тим, хто шукає класичну реалістичну форму з варіативністю відчуттів.
-
-Довжина: 23 см
-Країна виробник: Китай
-Живлення: 2 батарейки AAA
-Кількість режимів вібрації: 7
-Призначення: вагінальна стимуляція</description_ua>
-        <param name="Країна виробник">Китай</param>
-        <param name="Довжина">23 см</param>
-        <param name="Матеріал">ПВХ</param>
-        <param name="Марка/Лінія">Pretty Love</param>
-        <vendorCode>s3_BW-001064</vendorCode>
-      </offer>
       <offer id="s3_31070" available="true">
         <erp>s3_26-00163</erp>
         <barcode>5903661807047</barcode>
@@ -121904,6 +121705,44 @@
         <param name="Колір">Рожевий</param>
         <param name="Марка/Лінія">BOSS SERIES</param>
         <vendorCode>s3_26-00163</vendorCode>
+      </offer>
+      <offer id="s3_48004" available="true">
+        <erp>s3_BW-001064</erp>
+        <barcode>6959532301021</barcode>
+        <quantity_in_stock>1</quantity_in_stock>
+        <url>https://bliss-club.com/product/vibrator-baile-waves-of-pleasure-fantasy-vibes</url>
+        <price>315</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s3_143</categoryId>
+        <picture>https://images.bliss-club.com/products/BW-001064/1.png</picture>
+        <picture>https://images.bliss-club.com/products/BW-001064/2.png</picture>
+        <picture>https://images.bliss-club.com/products/BW-001064/3.png</picture>
+        <picture>https://images.bliss-club.com/products/BW-001064/4.png</picture>
+        <picture>https://images.bliss-club.com/products/BW-001064/5.png</picture>
+        <picture>https://images.bliss-club.com/products/BW-001064/6.png</picture>
+        <picture>https://images.bliss-club.com/products/BW-001064/7.png</picture>
+        <name>Вибратор PRETTY LOVE/BAILE Waves of Pleasure Fantasy Vibe, реалистичный, 23 см</name>
+        <name_ua>Вібратор PRETTY LOVE/BAILE Waves of Pleasure Fantasy Vibe, реалістичний, 23 см</name_ua>
+        <vendor>Pretty Love</vendor>
+        <description>Реалистичный вибратор Waves of Pleasure Fantasy Vibe от Pretty Love имеет удлинённую форму с рельефной текстурированной поверхностью, имитирующей естественные изгибы и вены. Управление режимами осуществляется кнопками в основании игрушки — переключение между скоростями и волнообразными вибрациями не требует усилий. Модель рассчитана на вагинальную стимуляцию и подойдёт тем, кто ищет классическую реалистичную форму с вариативностью ощущений.
+
+Длина: 23 см
+Страна производитель: Китай
+Питание: 2 батарейки AAA
+Количество режимов вибрации: 7
+Назначение: вагинальная стимуляция</description>
+        <description_ua>Реалістичний вібратор Waves of Pleasure Fantasy Vibe від Pretty Love має видовжену форму з рельєфною текстурованою поверхнею, що імітує природні вигини та вени. Керування режимами здійснюється кнопками в основі іграшки — перемикання між швидкостями та хвилеподібними вібраціями не потребує додаткових зусиль. Модель розрахована на вагінальну стимуляцію і підійде тим, хто шукає класичну реалістичну форму з варіативністю відчуттів.
+
+Довжина: 23 см
+Країна виробник: Китай
+Живлення: 2 батарейки AAA
+Кількість режимів вібрації: 7
+Призначення: вагінальна стимуляція</description_ua>
+        <param name="Країна виробник">Китай</param>
+        <param name="Довжина">23 см</param>
+        <param name="Матеріал">ПВХ</param>
+        <param name="Марка/Лінія">Pretty Love</param>
+        <vendorCode>s3_BW-001064</vendorCode>
       </offer>
       <offer id="s3_30595" available="true">
         <erp>s3_42-05388410000</erp>
@@ -123736,6 +123575,77 @@
         <param name="Колір">Червоний</param>
         <param name="Марка/Лінія">INVERMA</param>
         <vendorCode>s3_31-20200</vendorCode>
+      </offer>
+      <offer id="s3_32315" available="true">
+        <erp>s3_61-00048</erp>
+        <barcode>5906233082224</barcode>
+        <quantity_in_stock>4</quantity_in_stock>
+        <url>https://bliss-club.com/product/nabir-bdsm-ihrashok-fetish-b-series-bdsm-kit-20-rozhevyy</url>
+        <price>1420</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s3_104</categoryId>
+        <picture>https://images.bliss-club.com/products/61-00048/1.jpg</picture>
+        <picture>https://images.bliss-club.com/products/61-00048/2.jpg</picture>
+        <picture>https://images.bliss-club.com/products/61-00048/3.jpg</picture>
+        <picture>https://images.bliss-club.com/products/61-00048/4.jpg</picture>
+        <picture>https://images.bliss-club.com/products/61-00048/5.jpg</picture>
+        <picture>https://images.bliss-club.com/products/61-00048/6.jpg</picture>
+        <picture>https://images.bliss-club.com/products/61-00048/7.jpg</picture>
+        <picture>https://images.bliss-club.com/products/61-00048/8.jpg</picture>
+        <picture>https://images.bliss-club.com/products/61-00048/9.jpg</picture>
+        <picture>https://images.bliss-club.com/products/61-00048/10.jpg</picture>
+        <name>Набор БДСМ игрушек FETISH BOSS SERIES BDSM Kit 2.0, розовый</name>
+        <name_ua>Набір БДСМ іграшок FETISH BOSS SERIES BDSM Kit 2.0, рожевий</name_ua>
+        <vendor>FETISH BOSS SERIES</vendor>
+        <description>Набор BDSM Kit 2.0 от бренда FETISH BOSS SERIES — комплект аксессуаров для ролевых игр в стиле БДСМ, выполненный в розовом цвете. Линейка BOSS SERIES ориентирована на новичков и предназначена для совместных игр партнёров, желающих добавить элементы фиксации и контроля в отношения.
+
+Цвет: розовый
+Бренд: FETISH BOSS SERIES
+Назначение: для ролевых БДСМ-игр взрослых партнёров</description>
+        <description_ua>Набір BDSM Kit 2.0 від бренду FETISH BOSS SERIES — комплект аксесуарів для рольових ігор у стилі БДСМ, виконаний у рожевому кольорі. Лінійка BOSS SERIES орієнтована на початківців і призначена для спільних ігор партнерів, що бажають додати елементи фіксації та контролю у стосунки.
+
+Колір: рожевий
+Бренд: FETISH BOSS SERIES
+Призначення: для рольових БДСМ-ігор дорослих партнерів</description_ua>
+        <param name="Колір">Рожевий</param>
+        <param name="Марка/Лінія">FETISH BOSS SERIES</param>
+        <vendorCode>s3_61-00048</vendorCode>
+      </offer>
+      <offer id="s3_2637" available="true">
+        <erp>s3_19-2021</erp>
+        <barcode>3548960020210</barcode>
+        <quantity_in_stock>11</quantity_in_stock>
+        <url>https://bliss-club.com/product/parfumy-ruf-hypno-love-50-ml</url>
+        <price>770</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s3_81</categoryId>
+        <picture>https://images.bliss-club.com/products/19-2021/2.jpg</picture>
+        <name>Духи с феромонами RUF Hypno-Love, для мужчин, 50 мл</name>
+        <name_ua>Парфуми з феромонами RUF Hypno-Love, для чоловіків, 50 мл</name_ua>
+        <vendor>RUF</vendor>
+        <description>Hypno-Love от французского бренда RUF — мужская туалетная вода с феромонами во флаконе 50 мл с распылителем. Аромат построен на сочетании цветочных и мускусных нот с лёгкой цитрусовой свежестью на открытии. В состав входит парфюмерная композиция на спиртовой основе, обогащённая ароматическими феромонами, призванными подчеркнуть мужскую привлекательность.
+
+Применяется как обычная туалетная вода: несколько распылений на кожу запястий, шеи или на одежду. Действие феромонов каждый человек может ощущать с разной интенсивностью, поскольку результат зависит от индивидуальных особенностей кожи и обмена веществ.
+
+Объём: 50 мл
+Страна производитель: Франция
+Форма выпуска: спрей-флакон
+Состав: Alcohol, Aqua, Parfum, Alpha Isomethyl Ionone, Butylphenyl Methylpropional, Cinnamal, Citral, Citronellol, Eugenol, Geraniol, Limonene, Linalool
+Хранение: в прохладном, сухом месте, недоступном для детей</description>
+        <description_ua>Hypno-Love від французького бренду RUF — чоловіча туалетна вода з феромонами у флаконі 50 мл з розпилювачем. Аромат побудований на поєднанні квіткових та мускусних нот з легкою цитрусовою свіжістю на відкритті. До складу входить парфумерна композиція на спиртовій основі, збагачена ароматичними феромонами, призначеними підкреслити чоловічу привабливість.
+
+Застосовується як звичайна туалетна вода: кілька розпилень на шкіру зап'ясть, шиї чи на одяг. Дію феромонів кожна людина може відчувати з різною інтенсивністю, оскільки результат залежить від індивідуальних особливостей шкіри та обміну речовин.
+
+Об'єм: 50 мл
+Країна виробник: Франція
+Форма випуску: спрей-флакон
+Склад: Alcohol, Aqua, Parfum, Alpha Isomethyl Ionone, Butylphenyl Methylpropional, Cinnamal, Citral, Citronellol, Eugenol, Geraniol, Limonene, Linalool
+Зберігання: у прохолодному, сухому місці, недоступному для дітей</description_ua>
+        <param name="Об'єм">50 мл</param>
+        <param name="Країна виробник">Франція</param>
+        <param name="Колір">Прозорий</param>
+        <param name="Марка/Лінія">RUF</param>
+        <vendorCode>s3_19-2021</vendorCode>
       </offer>
       <offer id="s3_20092" available="true">
         <erp>s3_42-05780700000</erp>
@@ -129635,6 +129545,54 @@
         <param name="Марка/Лінія">SHOTS</param>
         <vendorCode>s3_36-TOU038</vendorCode>
       </offer>
+      <offer id="s3_40910" available="true">
+        <erp>s3_BW-001032R</erp>
+        <barcode>6959532326024</barcode>
+        <quantity_in_stock>1</quantity_in_stock>
+        <url>https://bliss-club.com/product/vibrator-baile-jeff-195-sm-tilesnyy</url>
+        <price>270</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s3_143</categoryId>
+        <picture>https://images.bliss-club.com/products/BW-001032R/1.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-001032R/2.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-001032R/3.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-001032R/4.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-001032R/5.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-001032R/6.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-001032R/7.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-001032R/8.gif</picture>
+        <picture>https://images.bliss-club.com/products/BW-001032R/9.gif</picture>
+        <picture>https://images.bliss-club.com/products/BW-001032R/10.jpg</picture>
+        <name>Реалистичный вибратор Baile Barbara Jeff, телесный, 7,6" / 19,5 см</name>
+        <name_ua>Реалістичний вібратор Baile Barbara Jeff, тілесний, 7,6" / 19,5 см</name_ua>
+        <vendor>Pretty Love</vendor>
+        <description>Реалистичный вибратор Baile Barbara Jeff телесного цвета повторяет анатомическую форму со скульптурной головкой и рельефными прожилками по стволу. Гибкий стержень из мягкого TPR приятен на ощупь и адаптируется во время использования, а управление вибрацией выполнено в виде поворотного колёсика у основания — достаточно выбрать нужный уровень интенсивности без дополнительных кнопок. Игрушка предназначена для вагинального и анального применения как соло, так и в паре.
+
+Длина: 19,5 см
+Рабочая (вводимая) длина: 17 см
+Диаметр: 4 см
+Материал: TPR
+Цвет: телесный
+Питание: 2 батарейки типа АА (не входят в комплект)
+Режимы: многоскоростная вибрация с плавной регулировкой
+Совместимость со смазками: рекомендуется использовать только водную основу</description>
+        <description_ua>Реалістичний вібратор Baile Barbara Jeff тілесного кольору відтворює анатомічну форму зі скульптурною головкою та рельєфними прожилками по стволу. Гнучкий стрижень з м'якого TPR приємний на дотик і адаптується під час використання, а керування вібрацією виконане у вигляді поворотного коліщатка в основі — досить обрати потрібний рівень інтенсивності без додаткових кнопок. Іграшка розрахована на вагінальне та анальне застосування як соло, так і в парі.
+
+Довжина: 19,5 см
+Робоча (вводима) довжина: 17 см
+Діаметр: 4 см
+Матеріал: TPR
+Колір: тілесний
+Живлення: 2 батарейки типу АА (не входять у комплект)
+Режими: багатошвидкісна вібрація з плавним регулюванням
+Сумісність з лубрикантами: рекомендовано використовувати лише водну основу</description_ua>
+        <param name="Довжина">20 см</param>
+        <param name="Країна виробник">Китай</param>
+        <param name="Діаметр">40 мм</param>
+        <param name="Колір">Тілесний</param>
+        <param name="Марка/Лінія">Pretty Love</param>
+        <vendorCode>s3_BW-001032R</vendorCode>
+      </offer>
       <offer id="s3_28759" available="true">
         <erp>s3_42-05502210000</erp>
         <barcode>4024144552702</barcode>
@@ -134362,14 +134320,14 @@
         <categoryId>s3_131</categoryId>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-1.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-1.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-2.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-2.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-2.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-3.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-3.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-4.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-4.jpg</picture>
-        <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-5.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-4.jpg</picture>
         <picture>https://images.bliss-club.com/products/BW-008161E/1792677278443-5.jpg</picture>
+        <picture>https://images.bliss-club.com/products/BW-008161E/1792677286208-5.jpg</picture>
         <name>Вібратор на присосці PRETTY LOVE Stellan Wand Massager, з поштовховими рухами та ротацією, 23 см</name>
         <name_ua>Вібратор на присосці PRETTY LOVE Stellan Wand Massager, з поштовховими рухами та ротацією, 23 см</name_ua>
         <vendor>Pretty Love</vendor>
@@ -137573,7 +137531,7 @@
       <offer id="s3_45487" available="true">
         <erp>s3_42-06219860000</erp>
         <barcode>4024144621989</barcode>
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
         <url>https://bliss-club.com/product/masazhna-oliya-magoon-love-fantasy-lyubovna-fantaziya-100-ml</url>
         <price>485</price>
         <currencyId>UAH</currencyId>
@@ -154196,7 +154154,7 @@ Diilon допомагає відстрочити еякуляцію, подов�
       <offer id="s3_38855" available="true">
         <erp>s3_BI-040096Q</erp>
         <barcode>6959532325423</barcode>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <url>https://bliss-club.com/product/analnyy-vibrostymulyator-z-rozshyrennyam-pretty-love-inflatable-anal-plug</url>
         <price>955</price>
         <currencyId>UAH</currencyId>
@@ -158514,7 +158472,7 @@ Diilon допомагає відстрочити еякуляцію, подов�
       <offer id="s3_39253" available="true">
         <erp>s3_59-00009</erp>
         <barcode>5903661803797</barcode>
-        <quantity_in_stock>8</quantity_in_stock>
+        <quantity_in_stock>7</quantity_in_stock>
         <url>https://bliss-club.com/product/seks-lyalka-lalka-sandra</url>
         <price>870</price>
         <currencyId>UAH</currencyId>
@@ -165436,44 +165394,6 @@ Diilon допомагає відстрочити еякуляцію, подов�
         <param name="Марка/Лінія">Pretty Love</param>
         <vendorCode>s3_BI-014091-3</vendorCode>
       </offer>
-      <offer id="s3_41246" available="true">
-        <erp>s3_63-00050-1</erp>
-        <barcode>6972775510012</barcode>
-        <quantity_in_stock>1</quantity_in_stock>
-        <url>https://bliss-club.com/product/potriynyy-vibrator-stymlyator-foxshow</url>
-        <price>2395</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s3_18</categoryId>
-        <picture>https://images.bliss-club.com/products/63-00050-1/1.png</picture>
-        <picture>https://images.bliss-club.com/products/63-00050-1/2.png</picture>
-        <picture>https://images.bliss-club.com/products/63-00050-1/3.png</picture>
-        <picture>https://images.bliss-club.com/products/63-00050-1/4.png</picture>
-        <picture>https://images.bliss-club.com/products/63-00050-1/5.png</picture>
-        <picture>https://images.bliss-club.com/products/63-00050-1/6.png</picture>
-        <picture>https://images.bliss-club.com/products/63-00050-1/7.png</picture>
-        <picture>https://images.bliss-club.com/products/63-00050-1/8.png</picture>
-        <name>Hi-tech вибратор BOSS SERIES Foxshow Triple, тройная стимуляция</name>
-        <name_ua>Hi-tech вібратор BOSS SERIES Foxshow Triple, потрійна стимуляція</name_ua>
-        <vendor>BOSS SERIES</vendor>
-        <description>Тройной вибратор-стимулятор FOXSHOW от BOSS SERIES создан для одновременного воздействия на несколько эрогенных зон — модель сочетает основной стержень с дополнительными выступами для комплексной стимуляции. Изделие имеет удлинённую форму длиной 21 см, что позволяет подобрать комфортную глубину использования. Продукция линейки FOXSHOW традиционно изготавливается из медицинского силикона и оснащается USB-зарядкой и влагозащищённым корпусом, что упрощает уход — после использования игрушку достаточно очистить средством для секс-игрушек и тёплой водой.
-
-Перед применением рекомендуется использовать совместимый лубрикант на водной основе, который не повреждает силиконовую поверхность. Точные параметры диаметра, количества режимов вибрации и времени зарядки для данного конкретного артикула производитель отдельно не публикует в открытых источниках, поэтому стоит ориентироваться на маркировку самого изделия или инструкцию в коробке.
-
-Длина: 21 см
-Бренд: BOSS SERIES
-Страна производитель: Китай</description>
-        <description_ua>Потрійний вібратор-стимулятор FOXSHOW від BOSS SERIES розроблений для одночасного впливу на кілька ерогенних зон — модель поєднує основний стрижень із додатковими виступами для комплексної стимуляції. Виріб має видовжену форму завдовжки 21 см, що дозволяє підібрати комфортну глибину використання. Продукція лінійки FOXSHOW традиційно виготовляється з медичного силікону та оснащується USB-зарядкою й водозахисним корпусом, що спрощує догляд — після використання іграшку достатньо очистити засобом для секс-іграшок і теплою водою.
-
-Перед застосуванням рекомендується використовувати сумісний лубрикант на водній основі, який не пошкоджує силіконову поверхню. Точні параметри діаметра, кількості режимів вібрації та часу заряджання для цього конкретного артикула виробник окремо не публікує у відкритих джерелах, тому варто орієнтуватися на маркування самого виробу чи інструкцію в коробці.
-
-Довжина: 21 см
-Бренд: BOSS SERIES
-Країна виробник: Китай</description_ua>
-        <param name="Довжина">21 см</param>
-        <param name="Колір">Фіолетовий</param>
-        <param name="Марка/Лінія">BOSS SERIES</param>
-        <vendorCode>s3_63-00050-1</vendorCode>
-      </offer>
       <offer id="s3_2270" available="true">
         <erp>s3_17-00006</erp>
         <barcode>5907776180217</barcode>
@@ -172072,7 +171992,7 @@ pH: 4,0–5,0
       <offer id="s3_48829" available="true">
         <erp>s3_BI-026227-2</erp>
         <barcode>6959532336733</barcode>
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
         <url>https://bliss-club.com/product/nasadka-na-penis-pretty-love-realistic-penis-sleeve-tpr</url>
         <price>165</price>
         <currencyId>UAH</currencyId>
@@ -179153,7 +179073,7 @@ Pherluxe RED - Він втілює спокусу в чистому вигляд
       <offer id="s3_35735" available="true">
         <erp>s3_16-250622</erp>
         <barcode>0796494401163</barcode>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <url>https://bliss-club.com/product/oralnyy-lubrykant-jo-h2o-cherry-burst-vyshnya-120-ml</url>
         <price>1205</price>
         <currencyId>UAH</currencyId>
