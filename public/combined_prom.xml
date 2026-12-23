@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-23 04:50">
+<yml_catalog date="2026-12-23 08:51">
   <shop>
     <name>Мій Магазин</name>
     <company>ФОП</company>
@@ -5280,36 +5280,6 @@
         <param name="Размеры (см)">11х18</param>
         <param name="Иконки">TopPrice</param>
       </offer>
-      <offer id="s1_48798" group_id="16362419" available="true">
-        <url>https://sumkioptom.com.ua/dorozhnaya-sumka-canvas-vintage-20130-chernaya.html</url>
-        <oldprice>5868</oldprice>
-        <price>4401</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_66</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/49/74538212479131_+3b2c57ced6.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/25919977238215_+cee574232e.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/43434345187307_+7bfe0efdc1.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/40783707338799_+951a541986.jpeg</picture>
-        <vendorCode>s1_20130</vendorCode>
-        <vendor>Vintage</vendor>
-        <name>Дорожная сумка canvas Vintage 20130 Черная</name>
-        <description>&lt;p&gt;Цвет: темно-серая;&lt;br /&gt;  Материал: текстиль;&lt;br /&gt;  Размеры: (ДхВхШ): 53х34x36 см;&lt;br /&gt;  Страна производства: Китай.&lt;br /&gt;  &lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;  - одно большое отделение на молнии;&lt;br /&gt;  - два накладных кармана;&lt;br /&gt;  - уплотненный карман на молнии;&lt;br /&gt;  - потайной карман на молнии;&lt;br /&gt;  - встроенный вертикальный карман на лицевой стороне;&lt;br /&gt;  - карман на молнии на тыльной стороне сумки;&lt;br /&gt;  - кожаные ручки для носки в руках;&lt;br /&gt;  - съемный текстильный ремешок.&lt;br /&gt;  - подкладка с прочного текстиля, коричневого цвета;&lt;br /&gt;  - уплотненное дно с металлическими ножками.&lt;/p&gt;    &lt;p&gt;Большая сумка из прочного текстиля, великолепно подходит для путешествий или походов в спортзал. Благодаря своей вместительности в сумку помещаются много вещей, которые необходимые для вашего удобства. Аксессуар выполнен из прочного текстиля с использованием надежной фурнитуры, и прошит прочной нитью. Носиться аксессуар в руке, а также через плечо при помощи удобного плечевого ремня. Сумка станет прекрасным подарком для ваших близких.&lt;/p&gt;  </description>
-        <name_ua>Дорожня сумка canvas Vintage 20130 Чорна</name_ua>
-        <description_ua>&lt;p&gt;Колір: темно-сіра;&lt;br /&gt;  Матеріал: текстиль;&lt;br /&gt;  Розміри: (ДхВхШ): 53х34x36 см;&lt;br /&gt;  Країна виробництва: Китай.&lt;br /&gt;  &lt;strong&gt;Опис:&lt;/strong&gt;&lt;br /&gt;  - одне велике відділення на змійці;&lt;br /&gt;  - дві накладні кишені;&lt;br /&gt;  - ущільнена&amp;nbsp;кишеня на змійці;&lt;br /&gt;  - потайну кишеню на змійці;&lt;br /&gt;  - вбудована вертикальна кишеня на зовнішній&amp;nbsp;стороні;&lt;br /&gt;  - кишеня на змійці на тильній стороні сумки;&lt;br /&gt;  - шкіряні ручки для носіння в руках;&lt;br /&gt;  - знімний текстильний ремінець.&lt;br /&gt;  - підкладка з міцного текстилю, коричневого кольору;&lt;br /&gt;  - ущільнене дно з металевими ніжками.&lt;/p&gt;    &lt;p&gt;Велика сумка з міцного текстилю, чудово підходить для подорожей або походів в спортзал. Завдяки своїй місткості в сумку поміщається багато речей, які необхідні для вашої зручності. Аксесуар виконаний з міцного текстилю з використанням надійної фурнітури, і прошитий міцною ниткою. Носиться аксесуар в руці, а також через плече за допомогою зручного плечового ременя. Сумка стане прекрасним подарунком для ваших близьких.&lt;br /&gt;  &amp;nbsp;&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Страна происхождения ТМ">Китай</param>
-        <param name="Пол">Унисекс</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Наличие колес">Нет колес</param>
-        <param name="Размер">Большие</param>
-        <param name="Материал">Натуральная кожа|Ткань|Канвас|Комбинированный</param>
-        <param name="Объем в литрах">64</param>
-        <param name="Бренд">Vintage</param>
-        <param name="Размеры (см)">53х34x36</param>
-        <param name="Иконки">Хит</param>
-        <param name="Количество">1</param>
-      </offer>
       <offer id="s1_48806" group_id="16370419" available="true">
         <url>https://sumkioptom.com.ua/dorozhnaya-sumka-tekstilnaya-vintage-20080-chernaya.html</url>
         <oldprice>3225</oldprice>
@@ -9011,6 +8981,46 @@
         <param name="Размеры (см)">11,5х9,5х1,5</param>
         <param name="Тип кошелька">бумажники|портмоне|вместительные|двойного сложения</param>
       </offer>
+      <offer id="s1_53289" group_id="111392421" available="true">
+        <url>https://sumkioptom.com.ua/bumazhnik-dlya-muzhchin-udobnogo-razmera-iz-naturalnoj-kozhi-st-leather-22463-chernyj.html</url>
+        <oldprice>1594</oldprice>
+        <price>956</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_18</categoryId>
+        <quantity_in_stock>1</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/40/64362619911662_+19ae8f8d9b.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/40/65512410147715_+66bd3aa803.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/40/87446681666600_+2257600079.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/40/28184544778897_+607f20c027.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/40/78792062533598_+37813fdb4b.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/40/bumazhnik-dlya-muzhchin-udobnogo-razmera-iz-naturalnoj-kozhi-st-leather-22463-chernyj.html-92136961878180_+25562b5ed4.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/40/bumazhnik-dlya-muzhchin-udobnogo-razmera-iz-naturalnoj-kozhi-st-leather-22463-chernyj.html-92685020167566_+76172f07bf.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/40/46565420539098_+46bbe441cd.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/40/11265903989367_+48cf9a550d.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/40/73832176511423_+ab41482a8d.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/40/34191357335286_+847af58050.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/40/36952580110348_+d2816a2c20.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/40/90575183494314_+c84a3b5e00.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/40/83099077330611_+42fca5cb9e.jpg</picture>
+        <vendorCode>s1_22463</vendorCode>
+        <vendor>ST Leather</vendor>
+        <name>Бумажник для мужчин удобного размера из натуральной кожи ST Leather 22463 Черный</name>
+        <description>&lt;p&gt;Материал: натуральная кожа;&lt;br /&gt;  Цвет: черный;&lt;br /&gt;  Размеры (ШхВхГ)см: 11,5х9,5х2 см;&lt;br /&gt;  Страна производства: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- 2 отделения для купюр;&lt;br /&gt;  - 1 карман на молнии;&lt;br /&gt;  - 3 ячейки для кредиток;&lt;br /&gt;  - 2 скрытых кармана;&lt;br /&gt;  - 1 карман для монет, что закрывается клапаном на кнопку;&lt;br /&gt;  - закрывается пополам хлястиком на кнопку.&lt;/p&gt;    &lt;p&gt;Мужское портмоне горизонтального типа, которое украшено тисненым логотипом производителя на лицевой стороне. Аксессуар из натуральной кожи, он состоит из двух отделений для купюр, кармана на молнии, трех ячеек для карт, двух скрытых карманов и кармана для монет. Портмоне дополнено надежной фурнитурой и крепкой подкладкой, закрывается пополам, хлястиком на кнопку. Кожаный и качественный аксессуар на подарок, это всегда очень хорошая идея.&lt;/p&gt;  </description>
+        <name_ua>Гаманець для чоловіків зручного розміру з натуральної шкіри ST Leather 22463 Чорний</name_ua>
+        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&lt;br /&gt;  Колір: чорний;&lt;br /&gt;  Розміри (ШхВхГ)см: 11,5х9,5х2 см;&lt;br /&gt;  Країна виробництва: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- 2 відділення для купюр;&lt;br /&gt;  - 1 кишеня на блискавці;&lt;br /&gt;  - 3 осередки для кредиток;&lt;br /&gt;  - 2 приховані кишені;&lt;br /&gt;  - 1 кишеня для монет, що закривається клапаном на кнопку;&lt;br /&gt;  - закривається навпіл хлястиком на кнопку.&lt;/p&gt;    &lt;p&gt;Чоловіче портмоне горизонтального типу, прикрашене тисненим логотипом виробника на лицьовій стороні. Аксесуар з натуральної шкіри, він складається з двох відділень для купюр, кишені на блискавці, трьох осередків для карт, двох прихованих кишень та кишені для монет. Портмоне доповнено надійною фурнітурою та міцною підкладкою, закривається навпіл, хлястиком на кнопку. Шкіряний та якісний аксесуар на подарунок, це завжди дуже хороша ідея.&lt;br /&gt;  &amp;nbsp;&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Чорний</param>
+        <param name="Пол">Мужской</param>
+        <param name="Страна происхождения ТМ">Украина</param>
+        <param name="Страна производитель">Китай</param>
+        <param name="Особенности кошелька">для карт|с монетницей</param>
+        <param name="Тип застежки">Кожаный хлястик с кнопкой</param>
+        <param name="Формат">Горизонтальный</param>
+        <param name="Размер">Маленькие</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">ST Leather</param>
+        <param name="Размеры (см)">11,5х9,5х2</param>
+        <param name="Тип кошелька">бумажники|портмоне|вместительные|двойного сложения</param>
+      </offer>
       <offer id="s1_53290" group_id="111393421" available="true">
         <url>https://sumkioptom.com.ua/vertikalnyj-koshelek-dlya-stilnyh-muzhchin-iz-naturalnoj-kozhi-st-leather-22464-chernyj.html</url>
         <oldprice>1775</oldprice>
@@ -9277,39 +9287,6 @@
         <param name="Бренд">ST Leather</param>
         <param name="Размеры (см)">10,5х14х2</param>
         <param name="Тип кошелька">бумажники|портмоне|вместительные|двойного сложения</param>
-      </offer>
-      <offer id="s1_53314" group_id="117089415" available="true">
-        <url>https://sumkioptom.com.ua/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html</url>
-        <oldprice>945</oldprice>
-        <price>709</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_37</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-20412558533124_+3d0176ad36.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-79681736592619_+f536be2d62.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-19007181920127_+58e69f1b76.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-95498254562726_+82e32e9bd5.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-17014069386744_+d961964582.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-78404188435339_+80bd35e3e2.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-49203681069355_+b8505ba7a4.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-39534313569661_+27b70b4544.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-37152272088000_+01d5d4aaef.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-75639048437632_+2c61c4984c.jpg</picture>
-        <vendorCode>s1_22508</vendorCode>
-        <vendor>ST Leather</vendor>
-        <name>Вместительная ключница из натуральной кожи ST Leather 22508 Бордовый</name>
-        <description>&lt;p&gt;Материал: натуральная кожа;&lt;br /&gt;  Цвет: бордовый;&lt;br /&gt;  Размеры (ШхВхГ)см: 16х7х0,5 см;&lt;br /&gt;  Страна производства: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- 2 отделения для ключей;&lt;br /&gt;  - 4 металлических карабина для ключей;&lt;br /&gt;  - 2 металлических кольца на цепочках для ключей;&lt;br /&gt;  - закрывается на молнию.&lt;/p&gt;    &lt;p&gt;Надежная ключница это такой же необходимый аксессуар в нашей сумке как и портмоне, картхолдер, косметичка. А ключница из натуральной кожи это еще и удачное вложение денег, так как прослужит не один год. В данной ключнице можно хранить не только ключи, но и монеты или мелкие предметы.&amp;nbsp;&lt;/p&gt;  </description>
-        <name_ua>Містка ключниця з натуральної шкіри ST Leather 22508 Бордовий</name_ua>
-        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&lt;br /&gt;  Колір: бордовий;&lt;br /&gt;  Розміри (ШхВхГ)см: 16х7х0,5 см;&lt;br /&gt;  Країна виробництва: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- 2 відділення для ключів;&lt;br /&gt;  - 4 металеві карабіни для ключів;&lt;br /&gt;  - 2 металеві кільця на ланцюжках для ключів;&lt;br /&gt;  - закривається на блискавку.&lt;/p&gt;    &lt;p&gt;Надійна ключниця це такий же необхідний аксесуар у нашій сумці як і портмоне, картхолдер або&amp;nbsp;косметичка. А ключниця з натуральної шкіри це ще й вдале вкладення грошей, оскільки прослужить не один рік. У цій ключниці можна зберігати не тільки ключі, а й монети чи дрібні предмети.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Бордовий</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Пол">Женский</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Тип застежки">Молния</param>
-        <param name="Особенности">Для ключей</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">ST Leather</param>
-        <param name="Размеры (см)">16х7х0,5</param>
       </offer>
       <offer id="s1_53358" group_id="111452421" available="true">
         <url>https://sumkioptom.com.ua/sovremennyj-koshelek-klatch-dlya-stilnyh-zhenschin-iz-naturalnoj-kozhi-st-leather-22534-bordovyj.html</url>
@@ -11010,7 +10987,7 @@
         <param name="Цвет">Чорний</param>
         <param name="Страна происхождения ТМ">Украина</param>
         <param name="Страна производитель">Китай</param>
-        <param name="Особенности сумки">Городской стиль|Карман для ноутбука|Вмещает А4|Для документов|Деловой стиль|Для ноутбука</param>
+        <param name="Особенности сумки">Карман для ноутбука|Городской стиль|Вмещает А4|Для документов|Деловой стиль|Для ноутбука</param>
         <param name="Можно носить">В руке|Через плечо</param>
         <param name="Формат">Горизонтальный|Прямоугольный</param>
         <param name="Материал">Натуральная кожа</param>
@@ -12014,6 +11991,46 @@
         <param name="Размер">Средние</param>
         <param name="Бренд">Vintage</param>
         <param name="Размеры (см)">21х25х7,5</param>
+      </offer>
+      <offer id="s1_49896" group_id="111858420" available="true">
+        <url>https://sumkioptom.com.ua/sumka-muzhskaya-vintage-14067-s-ruchkami-chernaya.html</url>
+        <oldprice>10857</oldprice>
+        <price>7057</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_62</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/47/64149306694563_+ca8b859edf.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/47/36197861570236_+8d3389f28e.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/47/84811007693826_+99e89cb1f5.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/47/68514708297576_+76f572d6a1.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/47/68773302781737_+296bccddd0.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/47/33450102245128_+40abcbd069.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/47/sumka-muzhskaya-vintage-14067-s-ruchkami-chernaya.html-22315402062172_+736cb823ea.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/47/sumka-muzhskaya-vintage-14067-s-ruchkami-chernaya.html-38098964290501_+68f49c4daf.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/47/20625378289497_+3c7b002e8d.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/47/90168123045224_+07a91f6683.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/47/32589859445355_+a1405e61a3.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/47/62313879518529_+81316bfbbf.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/47/50284647687061_+88268c4968.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/47/sumka-muzhskaya-vintage-14067-s-ruchkami-chernaya.html-98175292744824_+65de6c493b.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/47/sumka-muzhskaya-vintage-14067-s-ruchkami-chernaya.html-55383680609229_+accc5ef886.jpeg</picture>
+        <vendorCode>s1_14067</vendorCode>
+        <vendor>Vintage</vendor>
+        <name>Сумка мужская Vintage 14067 с ручками Черная</name>
+        <description>&lt;p&gt;Цвет: черный;&lt;br /&gt;  Материал: натуральная кожа;&lt;br /&gt;  Размеры: 39.5 на 30 на 8 см.&lt;/p&gt;    &lt;p&gt;Классическая горизонтальная сумка черного цвета. Суму можно носить как с помощью плечевого ремня так и в руках.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;br /&gt;  - кожаные ручки;&lt;br /&gt;  - кожаный плечевой ремень;&lt;br /&gt;  - спереди сзади есть карманы на молнии;&lt;br /&gt;  -также на фасаде есть карман сеточка;&lt;br /&gt;  - основное отделение на молнии;&lt;br /&gt;  - внутри есть отделение для нэтбука или планшета и потайной карман на молнии;&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Преимущества:&lt;/strong&gt;&lt;br /&gt;  - сумка изготовлена из качественной телячьей кожи;&lt;br /&gt;  - модель разработана исходя из последних тенденций моды;&lt;br /&gt;  - можно носить как в руках, так и не плече;&lt;br /&gt;  - цены на модели аналогичного качества гораздо выше.&lt;/p&gt;    &lt;p&gt;&amp;nbsp;&lt;/p&gt;  </description>
+        <name_ua>Сумка чоловіча Vintage 14067 з ручками Чорна</name_ua>
+        <description_ua>&lt;p&gt;Колір: чорний;&lt;br /&gt;  Матеріал: натуральна шкіра;&lt;br /&gt;  Розміри: 39.5 на 30 на 8 см.&lt;/p&gt;    &lt;p&gt;Класична горизонтальна сумка чорного кольору. Сумку можна носити як з допомогою плечового ременя так і в руках.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості&lt;/strong&gt;:&amp;nbsp;&lt;br /&gt;  - шкіряні ручки;&lt;br /&gt;  - шкіряний плечовий ремінь;&lt;br /&gt;  - на передній і задній панелі є кишені на блискавці;&lt;br /&gt;  - також на фасаді є кишеня сіточка;&lt;br /&gt;  - основне відділення на блискавці;&lt;br /&gt;  - всередині є відділення для нетбука або планшета і потайна кишеня на блискавці;&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Переваги&lt;/strong&gt;:   &lt;br /&gt;  - сумка виготовлена   з якісної телячої шкіри;&lt;br /&gt;  - модель розроблена виходячи з останніх тенденцій моди;&lt;br /&gt;  - можна носити як в руках, так і на плечі;&lt;br /&gt;  - ціни на моделі аналогічної якості набагато вище.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;&lt;strong&gt;&lt;!-- p--&gt;&lt;/strong&gt;&lt;/strong&gt;&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Чорний</param>
+        <param name="Пол">Мужской</param>
+        <param name="Страна производитель">Китай</param>
+        <param name="Особенности сумки">Вмещает А4|Для документов|Деловой стиль</param>
+        <param name="Можно носить">На спине</param>
+        <param name="Формат">Горизонтальный</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Размер">Большие</param>
+        <param name="Бренд">Vintage</param>
+        <param name="Размеры (см)">39,5х30х8</param>
+        <param name="Иконки">TopPrice</param>
       </offer>
       <offer id="s1_49947" group_id="111907420" available="true">
         <url>https://sumkioptom.com.ua/sumka-muzhskaya-vintage-14479-chernaya.html</url>
@@ -14897,46 +14914,6 @@
         <param name="Размеры (см)">11х9,3х1,5</param>
         <param name="Тип кошелька">бумажники|портмоне|вместительные|двойного сложения</param>
       </offer>
-      <offer id="s1_53289" group_id="111392421" available="true">
-        <url>https://sumkioptom.com.ua/bumazhnik-dlya-muzhchin-udobnogo-razmera-iz-naturalnoj-kozhi-st-leather-22463-chernyj.html</url>
-        <oldprice>1594</oldprice>
-        <price>956</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_18</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/40/64362619911662_+19ae8f8d9b.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/40/65512410147715_+66bd3aa803.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/40/87446681666600_+2257600079.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/40/28184544778897_+607f20c027.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/40/78792062533598_+37813fdb4b.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/40/bumazhnik-dlya-muzhchin-udobnogo-razmera-iz-naturalnoj-kozhi-st-leather-22463-chernyj.html-92136961878180_+25562b5ed4.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/40/bumazhnik-dlya-muzhchin-udobnogo-razmera-iz-naturalnoj-kozhi-st-leather-22463-chernyj.html-92685020167566_+76172f07bf.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/40/46565420539098_+46bbe441cd.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/40/11265903989367_+48cf9a550d.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/40/73832176511423_+ab41482a8d.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/40/34191357335286_+847af58050.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/40/36952580110348_+d2816a2c20.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/40/90575183494314_+c84a3b5e00.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/40/83099077330611_+42fca5cb9e.jpg</picture>
-        <vendorCode>s1_22463</vendorCode>
-        <vendor>ST Leather</vendor>
-        <name>Бумажник для мужчин удобного размера из натуральной кожи ST Leather 22463 Черный</name>
-        <description>&lt;p&gt;Материал: натуральная кожа;&lt;br /&gt;  Цвет: черный;&lt;br /&gt;  Размеры (ШхВхГ)см: 11,5х9,5х2 см;&lt;br /&gt;  Страна производства: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- 2 отделения для купюр;&lt;br /&gt;  - 1 карман на молнии;&lt;br /&gt;  - 3 ячейки для кредиток;&lt;br /&gt;  - 2 скрытых кармана;&lt;br /&gt;  - 1 карман для монет, что закрывается клапаном на кнопку;&lt;br /&gt;  - закрывается пополам хлястиком на кнопку.&lt;/p&gt;    &lt;p&gt;Мужское портмоне горизонтального типа, которое украшено тисненым логотипом производителя на лицевой стороне. Аксессуар из натуральной кожи, он состоит из двух отделений для купюр, кармана на молнии, трех ячеек для карт, двух скрытых карманов и кармана для монет. Портмоне дополнено надежной фурнитурой и крепкой подкладкой, закрывается пополам, хлястиком на кнопку. Кожаный и качественный аксессуар на подарок, это всегда очень хорошая идея.&lt;/p&gt;  </description>
-        <name_ua>Гаманець для чоловіків зручного розміру з натуральної шкіри ST Leather 22463 Чорний</name_ua>
-        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&lt;br /&gt;  Колір: чорний;&lt;br /&gt;  Розміри (ШхВхГ)см: 11,5х9,5х2 см;&lt;br /&gt;  Країна виробництва: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- 2 відділення для купюр;&lt;br /&gt;  - 1 кишеня на блискавці;&lt;br /&gt;  - 3 осередки для кредиток;&lt;br /&gt;  - 2 приховані кишені;&lt;br /&gt;  - 1 кишеня для монет, що закривається клапаном на кнопку;&lt;br /&gt;  - закривається навпіл хлястиком на кнопку.&lt;/p&gt;    &lt;p&gt;Чоловіче портмоне горизонтального типу, прикрашене тисненим логотипом виробника на лицьовій стороні. Аксесуар з натуральної шкіри, він складається з двох відділень для купюр, кишені на блискавці, трьох осередків для карт, двох прихованих кишень та кишені для монет. Портмоне доповнено надійною фурнітурою та міцною підкладкою, закривається навпіл, хлястиком на кнопку. Шкіряний та якісний аксесуар на подарунок, це завжди дуже хороша ідея.&lt;br /&gt;  &amp;nbsp;&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Пол">Мужской</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Особенности кошелька">для карт|с монетницей</param>
-        <param name="Тип застежки">Кожаный хлястик с кнопкой</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Размер">Маленькие</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">ST Leather</param>
-        <param name="Размеры (см)">11,5х9,5х2</param>
-        <param name="Тип кошелька">бумажники|портмоне|вместительные|двойного сложения</param>
-      </offer>
       <offer id="s1_53292" group_id="111395421" available="true">
         <url>https://sumkioptom.com.ua/muzhskoj-gorizontalnyj-bumazhnik-iz-naturalnoj-kozhi-st-leather-22466-chernyj.html</url>
         <oldprice>1546</oldprice>
@@ -15049,6 +15026,39 @@
         <param name="Бренд">ST Leather</param>
         <param name="Размеры (см)">11,5х9х1</param>
         <param name="Тип кошелька">бумажники|портмоне|вместительные|двойного сложения</param>
+      </offer>
+      <offer id="s1_53314" group_id="117089415" available="true">
+        <url>https://sumkioptom.com.ua/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html</url>
+        <oldprice>945</oldprice>
+        <price>709</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_37</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-20412558533124_+3d0176ad36.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-79681736592619_+f536be2d62.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-19007181920127_+58e69f1b76.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-95498254562726_+82e32e9bd5.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-17014069386744_+d961964582.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-78404188435339_+80bd35e3e2.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-49203681069355_+b8505ba7a4.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-39534313569661_+27b70b4544.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-37152272088000_+01d5d4aaef.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/15/vmestitelnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22508-bordovyj.html-75639048437632_+2c61c4984c.jpg</picture>
+        <vendorCode>s1_22508</vendorCode>
+        <vendor>ST Leather</vendor>
+        <name>Вместительная ключница из натуральной кожи ST Leather 22508 Бордовый</name>
+        <description>&lt;p&gt;Материал: натуральная кожа;&lt;br /&gt;  Цвет: бордовый;&lt;br /&gt;  Размеры (ШхВхГ)см: 16х7х0,5 см;&lt;br /&gt;  Страна производства: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- 2 отделения для ключей;&lt;br /&gt;  - 4 металлических карабина для ключей;&lt;br /&gt;  - 2 металлических кольца на цепочках для ключей;&lt;br /&gt;  - закрывается на молнию.&lt;/p&gt;    &lt;p&gt;Надежная ключница это такой же необходимый аксессуар в нашей сумке как и портмоне, картхолдер, косметичка. А ключница из натуральной кожи это еще и удачное вложение денег, так как прослужит не один год. В данной ключнице можно хранить не только ключи, но и монеты или мелкие предметы.&amp;nbsp;&lt;/p&gt;  </description>
+        <name_ua>Містка ключниця з натуральної шкіри ST Leather 22508 Бордовий</name_ua>
+        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&lt;br /&gt;  Колір: бордовий;&lt;br /&gt;  Розміри (ШхВхГ)см: 16х7х0,5 см;&lt;br /&gt;  Країна виробництва: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- 2 відділення для ключів;&lt;br /&gt;  - 4 металеві карабіни для ключів;&lt;br /&gt;  - 2 металеві кільця на ланцюжках для ключів;&lt;br /&gt;  - закривається на блискавку.&lt;/p&gt;    &lt;p&gt;Надійна ключниця це такий же необхідний аксесуар у нашій сумці як і портмоне, картхолдер або&amp;nbsp;косметичка. А ключниця з натуральної шкіри це ще й вдале вкладення грошей, оскільки прослужить не один рік. У цій ключниці можна зберігати не тільки ключі, а й монети чи дрібні предмети.&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Бордовий</param>
+        <param name="Страна происхождения ТМ">Украина</param>
+        <param name="Пол">Женский</param>
+        <param name="Страна производитель">Китай</param>
+        <param name="Тип застежки">Молния</param>
+        <param name="Особенности">Для ключей</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">ST Leather</param>
+        <param name="Размеры (см)">16х7х0,5</param>
       </offer>
       <offer id="s1_53317" group_id="117092415" available="true">
         <url>https://sumkioptom.com.ua/universalnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22511-chernyj.html</url>
@@ -42903,31 +42913,6 @@
         <param name="Размеры (см)">8х11,5</param>
         <param name="Иконки">Новинка</param>
       </offer>
-      <offer id="s1_55031" group_id="117441415" available="true">
-        <url>https://sumkioptom.com.ua/stilnyj-futlyar-dlya-sigaret-iz-naturalnoj-telyachej-kozhi-tony-perotti-211771-5082-nero-chernyj.html</url>
-        <price>1448</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_1177</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/32/97265627998119_+c21d428bc8.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/32/46252134951110_+df8e0a17d0.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/32/71192607557221_+624be69c74.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/32/27685367009036_+5e86bdac3c.jpg</picture>
-        <vendorCode>s1_21177_1</vendorCode>
-        <vendor>Tony Perotti</vendor>
-        <name>Стильный футляр для сигарет из натуральной телячьей кожи Tony Perotti 21177_1 (5082 nero) Черный</name>
-        <description>&lt;p&gt;&lt;strong&gt;Материал:&lt;/strong&gt; натуральная телячья кожа&lt;br /&gt;&lt;strong&gt;Цвет:&lt;/strong&gt; черный&lt;br /&gt;&lt;strong&gt;Коллекция:&lt;/strong&gt; Cortina&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 5082&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;- Предназначен для хранения сигарет.&lt;br /&gt;- Изготовлен из натуральной телячьей кожи.&lt;/p&gt;&lt;p&gt;Футляр подойдет тем, кто предпочитает хранить сигареты в отдельном кожаном аксессуаре. Модель из коллекции Cortina выполнена в черном цвете.&lt;/p&gt;</description>
-        <name_ua>Стильний футляр для сигарет з натуральної телячої шкіри Tony Perotti 21177_1 (5082 nero) Чорний</name_ua>
-        <description_ua>&lt;p&gt;&lt;strong&gt;Матеріал:&lt;/strong&gt; натуральна теляча шкіра&lt;br /&gt;&lt;strong&gt;Колір:&lt;/strong&gt; чорний&lt;br /&gt;&lt;strong&gt;Колекція:&lt;/strong&gt; Cortina&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 5082&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;br /&gt;- Призначений для зберігання сигарет.&lt;br /&gt;- Виготовлений з натуральної телячої шкіри.&lt;/p&gt;&lt;p&gt;Футляр підійде тим, хто віддає перевагу зберіганню сигарет в окремому шкіряному аксесуарі. Модель із колекції Cortina виконана в чорному кольорі.&lt;/p&gt;</description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Страна происхождения ТМ">Италия</param>
-        <param name="Страна производитель">Италия</param>
-        <param name="Тип застежки">Кожаный хлястик с кнопкой</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">Tony Perotti</param>
-        <param name="Размеры (см)">8х11,5</param>
-        <param name="Иконки">Новинка</param>
-      </offer>
       <offer id="s1_47007" group_id="111008420" available="true">
         <url>https://sumkioptom.com.ua/bananka-iz-kozhi-14999-vintage-chernaya.html</url>
         <oldprice>1864</oldprice>
@@ -48590,46 +48575,6 @@
         <param name="Бренд">Vintage</param>
         <param name="Размеры (см)">55х19,5x24</param>
       </offer>
-      <offer id="s1_49896" group_id="111858420" available="true">
-        <url>https://sumkioptom.com.ua/sumka-muzhskaya-vintage-14067-s-ruchkami-chernaya.html</url>
-        <oldprice>10857</oldprice>
-        <price>7057</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_62</categoryId>
-        <quantity_in_stock>3</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/47/64149306694563_+ca8b859edf.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/47/36197861570236_+8d3389f28e.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/47/84811007693826_+99e89cb1f5.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/47/68514708297576_+76f572d6a1.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/47/68773302781737_+296bccddd0.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/47/33450102245128_+40abcbd069.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/47/sumka-muzhskaya-vintage-14067-s-ruchkami-chernaya.html-22315402062172_+736cb823ea.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/47/sumka-muzhskaya-vintage-14067-s-ruchkami-chernaya.html-38098964290501_+68f49c4daf.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/47/20625378289497_+3c7b002e8d.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/47/90168123045224_+07a91f6683.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/47/32589859445355_+a1405e61a3.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/47/62313879518529_+81316bfbbf.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/47/50284647687061_+88268c4968.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/47/sumka-muzhskaya-vintage-14067-s-ruchkami-chernaya.html-98175292744824_+65de6c493b.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/47/sumka-muzhskaya-vintage-14067-s-ruchkami-chernaya.html-55383680609229_+accc5ef886.jpeg</picture>
-        <vendorCode>s1_14067</vendorCode>
-        <vendor>Vintage</vendor>
-        <name>Сумка мужская Vintage 14067 с ручками Черная</name>
-        <description>&lt;p&gt;Цвет: черный;&lt;br /&gt;  Материал: натуральная кожа;&lt;br /&gt;  Размеры: 39.5 на 30 на 8 см.&lt;/p&gt;    &lt;p&gt;Классическая горизонтальная сумка черного цвета. Суму можно носить как с помощью плечевого ремня так и в руках.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;br /&gt;  - кожаные ручки;&lt;br /&gt;  - кожаный плечевой ремень;&lt;br /&gt;  - спереди сзади есть карманы на молнии;&lt;br /&gt;  -также на фасаде есть карман сеточка;&lt;br /&gt;  - основное отделение на молнии;&lt;br /&gt;  - внутри есть отделение для нэтбука или планшета и потайной карман на молнии;&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Преимущества:&lt;/strong&gt;&lt;br /&gt;  - сумка изготовлена из качественной телячьей кожи;&lt;br /&gt;  - модель разработана исходя из последних тенденций моды;&lt;br /&gt;  - можно носить как в руках, так и не плече;&lt;br /&gt;  - цены на модели аналогичного качества гораздо выше.&lt;/p&gt;    &lt;p&gt;&amp;nbsp;&lt;/p&gt;  </description>
-        <name_ua>Сумка чоловіча Vintage 14067 з ручками Чорна</name_ua>
-        <description_ua>&lt;p&gt;Колір: чорний;&lt;br /&gt;  Матеріал: натуральна шкіра;&lt;br /&gt;  Розміри: 39.5 на 30 на 8 см.&lt;/p&gt;    &lt;p&gt;Класична горизонтальна сумка чорного кольору. Сумку можна носити як з допомогою плечового ременя так і в руках.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості&lt;/strong&gt;:&amp;nbsp;&lt;br /&gt;  - шкіряні ручки;&lt;br /&gt;  - шкіряний плечовий ремінь;&lt;br /&gt;  - на передній і задній панелі є кишені на блискавці;&lt;br /&gt;  - також на фасаді є кишеня сіточка;&lt;br /&gt;  - основне відділення на блискавці;&lt;br /&gt;  - всередині є відділення для нетбука або планшета і потайна кишеня на блискавці;&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Переваги&lt;/strong&gt;:   &lt;br /&gt;  - сумка виготовлена   з якісної телячої шкіри;&lt;br /&gt;  - модель розроблена виходячи з останніх тенденцій моди;&lt;br /&gt;  - можна носити як в руках, так і на плечі;&lt;br /&gt;  - ціни на моделі аналогічної якості набагато вище.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;&lt;strong&gt;&lt;!-- p--&gt;&lt;/strong&gt;&lt;/strong&gt;&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Пол">Мужской</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Особенности сумки">Вмещает А4|Для документов|Деловой стиль</param>
-        <param name="Можно носить">На спине</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Размер">Большие</param>
-        <param name="Бренд">Vintage</param>
-        <param name="Размеры (см)">39,5х30х8</param>
-        <param name="Иконки">TopPrice</param>
-      </offer>
       <offer id="s1_49926" group_id="111887420" available="true">
         <url>https://sumkioptom.com.ua/sumka-muzhskaya-vintage-14370-korichnevaya.html</url>
         <oldprice>9920</oldprice>
@@ -50635,7 +50580,7 @@
         <price>467</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_42</categoryId>
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>8</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/6/99829600134203_+e75c02214c.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/6/79209268518732_+9e82520e31.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/6/31177979417009_+a2770b7e4b.jpg</picture>
@@ -52054,7 +51999,7 @@
         <price>781</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_98</categoryId>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/44/42551123890176_+0b12763c61.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/44/18891652590416_+9329ebdd75.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/44/kozhanaya-vintazhnaya-oblozhka-dlya-prav-grande-pelle-11535-chernyj.html-54396999305609_+f86334f6f4.jpg</picture>
@@ -54710,7 +54655,7 @@
         <price>1486</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>6</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/27/80848636399171_+2fea7bef5f.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/27/66119207519928_+492a85153e.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/27/63104984250341_+f786efa07f.jpg</picture>
@@ -58470,6 +58415,31 @@
         <param name="Раздел">Кожаные женские сумки</param>
         <param name="Размеры (см)">23х14х7</param>
       </offer>
+      <offer id="s1_55031" group_id="117441415" available="true">
+        <url>https://sumkioptom.com.ua/stilnyj-futlyar-dlya-sigaret-iz-naturalnoj-telyachej-kozhi-tony-perotti-211771-5082-nero-chernyj.html</url>
+        <price>1448</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_1177</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/32/97265627998119_+c21d428bc8.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/32/46252134951110_+df8e0a17d0.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/32/71192607557221_+624be69c74.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/32/27685367009036_+5e86bdac3c.jpg</picture>
+        <vendorCode>s1_21177_1</vendorCode>
+        <vendor>Tony Perotti</vendor>
+        <name>Стильный футляр для сигарет из натуральной телячьей кожи Tony Perotti 21177_1 (5082 nero) Черный</name>
+        <description>&lt;p&gt;&lt;strong&gt;Материал:&lt;/strong&gt; натуральная телячья кожа&lt;br /&gt;&lt;strong&gt;Цвет:&lt;/strong&gt; черный&lt;br /&gt;&lt;strong&gt;Коллекция:&lt;/strong&gt; Cortina&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 5082&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;- Предназначен для хранения сигарет.&lt;br /&gt;- Изготовлен из натуральной телячьей кожи.&lt;/p&gt;&lt;p&gt;Футляр подойдет тем, кто предпочитает хранить сигареты в отдельном кожаном аксессуаре. Модель из коллекции Cortina выполнена в черном цвете.&lt;/p&gt;</description>
+        <name_ua>Стильний футляр для сигарет з натуральної телячої шкіри Tony Perotti 21177_1 (5082 nero) Чорний</name_ua>
+        <description_ua>&lt;p&gt;&lt;strong&gt;Матеріал:&lt;/strong&gt; натуральна теляча шкіра&lt;br /&gt;&lt;strong&gt;Колір:&lt;/strong&gt; чорний&lt;br /&gt;&lt;strong&gt;Колекція:&lt;/strong&gt; Cortina&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 5082&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;br /&gt;- Призначений для зберігання сигарет.&lt;br /&gt;- Виготовлений з натуральної телячої шкіри.&lt;/p&gt;&lt;p&gt;Футляр підійде тим, хто віддає перевагу зберіганню сигарет в окремому шкіряному аксесуарі. Модель із колекції Cortina виконана в чорному кольорі.&lt;/p&gt;</description_ua>
+        <param name="Цвет">Чорний</param>
+        <param name="Страна происхождения ТМ">Италия</param>
+        <param name="Страна производитель">Италия</param>
+        <param name="Тип застежки">Кожаный хлястик с кнопкой</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">Tony Perotti</param>
+        <param name="Размеры (см)">8х11,5</param>
+        <param name="Иконки">Новинка</param>
+      </offer>
       <offer id="s1_55032" group_id="117442415" available="true">
         <url>https://sumkioptom.com.ua/praktichnaya-oblozhka-dlya-dokumentov-iz-naturalnoj-telyachej-kozhi-tony-perotti-211781-2351-moro-korichnevyj.html</url>
         <price>1895</price>
@@ -60782,7 +60752,7 @@
         <price>1528</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>15</quantity_in_stock>
+        <quantity_in_stock>14</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/37/31400932673471_+cbec0d29a7.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/37/34422678802114_+8a2f58025c.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/37/18746413223913_+4c656e0859.jpg</picture>
@@ -63892,7 +63862,7 @@
         <price>2454</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>19</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/36/89059039754839_+66ba8cb978.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/36/34027087819194_+ad35c20d71.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/36/34673930365059_+3aba6bd569.jpg</picture>
@@ -66618,7 +66588,7 @@
         <price>1148</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>19</quantity_in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/10/90047165155778_+eabf9295e3.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/10/21985957624853_+b3596f8a7c.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/10/18075648526878_+35f9912bf1.jpg</picture>
