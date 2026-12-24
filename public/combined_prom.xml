@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-24 04:50">
+<yml_catalog date="2026-12-24 08:53">
   <shop>
     <name>Мій Магазин</name>
     <company>ФОП</company>
@@ -9141,50 +9141,6 @@
         <param name="Размер">Маленькие</param>
         <param name="Бренд">GRANDE PELLE</param>
         <param name="Размеры (см)">20,5х14,5х6,5</param>
-      </offer>
-      <offer id="s1_53417" group_id="111494421" available="true">
-        <url>https://sumkioptom.com.ua/shikarnyj-koshelek-s-mnozhestvom-otdelenij-iz-lyuksovoj-naturalnoj-kozhi-grande-pelle-22573-chernyj.html</url>
-        <oldprice>3150</oldprice>
-        <price>2457</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_33</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/18/24093277185320_+e0a2a7a028.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/18/15445901638719_+63cb24148a.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/18/89050266776429_+a92b5458a0.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/18/79485509389593_+50f92601d1.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/18/75250765467271_+2f533a7af0.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/18/64242639482787_+bcfd7aa2c3.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/18/82831734460982_+17a061856b.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/18/14388507574839_+8b6a8fdca9.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/18/34090964702975_+034c8017b0.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/18/34362678128299_+af471acba2.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/18/50419924031029_+6b743cf988.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/18/94157490967376_+92edc45e2c.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/18/36782466292176_+f9e6875dd4.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/18/54034771367172_+32ad1d11ac.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/18/86888023035942_+e0da12275a.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/18/27213328165352_+87edd83783.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/18/52462676815358_+97d0ad36a3.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/18/15968859299602_+ded36b8b6a.jpg</picture>
-        <vendorCode>s1_22573</vendorCode>
-        <vendor>GRANDE PELLE</vendor>
-        <name>Шикарный кошелек с множеством отделений из люксовой натуральной кожи GRANDE PELLE 22573 Черный</name>
-        <description>&lt;p&gt;Материал: натуральная кожа;&lt;br /&gt;  Цвет: черный;&lt;br /&gt;  Размеры (ШхВхГ, см): 10,8х11,5х2,5 см;&lt;br /&gt;  Страна производитель: Украина;&lt;br /&gt;  Бренд: GRANDE PELLE.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;  - два основных отделения для бумажных купюр;&lt;br /&gt;  - 7 слотов под пластиковые карты;&lt;br /&gt;  - 3 скрытых кармана;&lt;br /&gt;  - монетница на кнопке на тыльной стороне;&lt;br /&gt;  - закрывается в два сложения хлястиком на кнопку.&lt;/p&gt;    &lt;p&gt;Добротное портмоне унисекс, выполнено исключительно из натуральной итальянской кожи высочайшего качества, которая имеет благородный блеск и приятную фактуру. Аксессуар состоит из двух отделений для купюр, семи слотов для пластиковых карт, трех потайных карманов и монетницы на тыльной стороне. По краям изделие прошито ровной строчкой в дизайн изделия. Портмоне упаковано в стильную фирменную коробку, что очень удобно если аксессуар предназначен на подарок.&lt;br /&gt;  &amp;nbsp;&lt;br /&gt;  &amp;nbsp;&lt;/p&gt;  </description>
-        <name_ua>Шикарний гаманець з безліччю відділень із люксової натуральної шкіри GRANDE PELLE 22573 Чорний</name_ua>
-        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&lt;br /&gt;  Колір: чорний;&lt;br /&gt;  Розміри (ШхВхГ, см): 10,8х11,5х2,5 см;&lt;br /&gt;  Країна виробник: Україна;&lt;br /&gt;  Бренд: GRANDE PELLE.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;br /&gt;  - два основні відділення для паперових купюр;&lt;br /&gt;  - 7 слотів під пластикові картки;&lt;br /&gt;  - 3 приховані кишені;&lt;br /&gt;  - монетниця на кнопці на тильній стороні;&lt;br /&gt;  - закривається у два складання хлястиком на кнопку.&lt;/p&gt;    &lt;p&gt;Добротне портмоне унісекс, виконане виключно з натуральної італійської шкіри найвищої якості, яка має благородний блиск та приємну фактуру. Аксесуар складається з двох відділень для купюр, семи слотів для пластикових карток, трьох потайних кишень та монетниці на тильній стороні. По краях виріб прошито рівним рядком у дизайн виробу. Портмоне упаковано в стильну фірмову коробку, що дуже зручно, якщо аксесуар призначений на подарунок.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Пол">Унисекс</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Страна производитель">Украина</param>
-        <param name="Особенности кошелька">молодежные|для карт|с монетницей</param>
-        <param name="Тип застежки">Кожаный хлястик с кнопкой</param>
-        <param name="Формат">Вертикальный|Прямоугольный</param>
-        <param name="Размер">Средние</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">GRANDE PELLE</param>
-        <param name="Размеры (см)">10,8х11,5х2,5</param>
-        <param name="Тип кошелька">бумажники|портмоне|вместительные|двойного сложения</param>
       </offer>
       <offer id="s1_53441" group_id="113019420" available="true">
         <url>https://sumkioptom.com.ua/zhenskaya-stilnaya-sumka-iz-naturalnoj-kozhi-vintage-22599-bezhevaya.html</url>
@@ -45318,7 +45274,7 @@
         <price>877</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_18</categoryId>
-        <quantity_in_stock>7</quantity_in_stock>
+        <quantity_in_stock>6</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/48/40697391440576_+f2d2b40ffb.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/48/74387844256276_+2a0235c7a6.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/48/21673758531693_+eb8df89ba4.jpg</picture>
@@ -48348,7 +48304,7 @@
         <price>2341</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/49/26777796624362_+5774105d67.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/49/11112457617848_+274a40b0b0.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/49/32412121897327_+6bed35099b.jpg</picture>
@@ -56666,7 +56622,7 @@
         <price>948</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_18</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/29/45733925784872_+e5064e4a1a.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/29/99717290463726_+e2ef9e6cfa.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/29/61839178792542_+d6e16ae43a.jpg</picture>
@@ -60137,7 +60093,7 @@
         <price>1155</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>19</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/21/78664940206329_+e082d6a989.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/21/39439303718618_+9f08c4dabb.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/21/42291136446366_+41be398b32.jpg</picture>
@@ -63343,7 +63299,7 @@
         <price>1886</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>16</quantity_in_stock>
+        <quantity_in_stock>15</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/4/31354176625576_+078ec539cd.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/4/16272912047764_+e7faf1e3d3.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/4/muzhskaya-kozhanaya-sumka-na-poyas-vintage-20487-chernyj.html-94472396710978_+042f6c4364.jpg</picture>
