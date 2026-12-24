@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-24 16:44">
+<yml_catalog date="2026-12-24 20:37">
   <shop>
     <name>Мій Магазин</name>
     <company>ФОП</company>
@@ -3188,6 +3188,41 @@
         <param name="Материал">Натуральная кожа</param>
         <param name="Бренд">ST Leather</param>
         <param name="Размеры (см)">11х9,5х2,5</param>
+      </offer>
+      <offer id="s1_47716" group_id="18745421" available="true">
+        <url>https://sumkioptom.com.ua/koshelek-st-leather-18383-st420-nadezhnyj-chernyj.html</url>
+        <oldprice>1845</oldprice>
+        <price>1346</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_33</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/17/22746631710286_+35f7674be9.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/17/39551671319366_+b6662b6d54.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/17/92423411639498_+058c868ea5.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/17/71629884528753_+9ec82db996.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/17/99855810715378_+8968bf186d.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/17/70184787524329_+a10ae03966.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/17/koshelek-st-leather-18383-st420-nadezhnyj-chernyj.html-58163118926751_+95ed5ad50b.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/17/koshelek-st-leather-18383-st420-nadezhnyj-chernyj.html-82443538887057_+91b4511da9.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/17/27999292016331_+d4df9dc951.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/17/20931662374314_+6bd43c01bf.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/17/42955150805096_+36c2451af5.jpeg</picture>
+        <vendorCode>s1_18383</vendorCode>
+        <vendor>ST Leather</vendor>
+        <name>Кошелек ST Leather 18383 (ST420) надежный Черный</name>
+        <description>&lt;p&gt;Материал: натуральная кожа;&lt;br /&gt;  Цвет: черный;&lt;br /&gt;  Размеры (ШхВхГ): 10х19х2,5.&lt;br /&gt;  Страна производства: Китай.&lt;/p&gt;    &lt;p&gt;Особенности&lt;br /&gt;  3 вместительных отделения для банкнот;&lt;br /&gt;  12 накладных кармашков для пластиковых карточек (1 прозрачный для прав);&lt;br /&gt;  2 вместительных кармана на молнии;&lt;br /&gt;  1 накладной карман на внешней лицевой стороне.&lt;/p&gt;    &lt;p&gt;Эта модель кошелька очень понравится стильным людям, которые любят небольшие и аккуратные аксессуары, особенно если они производятся с натуральной и экологически чистой кожи. Портмоне легко поместится в любые карманы имея компактные размеры, имея при этом хорошую вместительность и функциональность, с дополнительными наружными карманами и отделениями. Приобрести аксессуар можно на нашем сайте, где есть большой ассортимент по доступной стоимости.&lt;/p&gt;  </description>
+        <name_ua>Гаманець ST Leather 18383 (ST420) надійний Чорний</name_ua>
+        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&lt;br /&gt;  Колір: чорний;&lt;br /&gt;  Розміри (ШхВхГ): 10х19х2,5.&lt;br /&gt;  Країна виробництва: Китай. &lt;!-- P--&gt;&lt;/p&gt;    &lt;p&gt;Особливості&lt;br /&gt;  3 містких відділення для банкнот;&lt;br /&gt;  12 накладних відділів&amp;nbsp;для пластикових карток (1 прозора&amp;nbsp;для прав);&lt;br /&gt;  2 містких кишені на блискавці;&lt;br /&gt;  1 накладна кишеня на зовнішньої лицьовій стороні. &lt;!-- P--&gt;&lt;/p&gt;    &lt;p&gt;Ця модель гаманця дуже сподобається стильним людям, які люблять невеликі й акуратні аксесуари, особливо якщо вони вироблені&amp;nbsp;з натуральної та екологічно чистої шкіри. Портмоне легко поміститься в будь-кишені маючи компактні розміри, маючи при цьому хорошу місткість і функціональність, з додатковими зовнішніми кишенями та відділеннями. Придбати аксесуар можна на нашому сайті, де є великий асортимент за доступною вартістю. &lt;!-- P--&gt;&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Чорний</param>
+        <param name="Пол">Женский</param>
+        <param name="Страна производитель">Китай</param>
+        <param name="Особенности кошелька">для прав</param>
+        <param name="Тип застежки">Кнопка</param>
+        <param name="Формат">Горизонтальный</param>
+        <param name="Размер">Большие</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">ST Leather</param>
+        <param name="Размеры (см)">10х19х2,5</param>
       </offer>
       <offer id="s1_47729" group_id="18758421" available="true">
         <url>https://sumkioptom.com.ua/koshelek-vintage-14597-kozhanyj-ryzhij.html</url>
@@ -10244,41 +10279,6 @@
         <param name="Размер">Средние</param>
         <param name="Бренд">SHVIGEL</param>
         <param name="Размеры (см)">20х22х4</param>
-      </offer>
-      <offer id="s1_47716" group_id="18745421" available="true">
-        <url>https://sumkioptom.com.ua/koshelek-st-leather-18383-st420-nadezhnyj-chernyj.html</url>
-        <oldprice>1845</oldprice>
-        <price>1346</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_33</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/17/22746631710286_+35f7674be9.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/17/39551671319366_+b6662b6d54.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/17/92423411639498_+058c868ea5.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/17/71629884528753_+9ec82db996.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/17/99855810715378_+8968bf186d.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/17/70184787524329_+a10ae03966.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/17/koshelek-st-leather-18383-st420-nadezhnyj-chernyj.html-58163118926751_+95ed5ad50b.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/17/koshelek-st-leather-18383-st420-nadezhnyj-chernyj.html-82443538887057_+91b4511da9.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/17/27999292016331_+d4df9dc951.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/17/20931662374314_+6bd43c01bf.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/17/42955150805096_+36c2451af5.jpeg</picture>
-        <vendorCode>s1_18383</vendorCode>
-        <vendor>ST Leather</vendor>
-        <name>Кошелек ST Leather 18383 (ST420) надежный Черный</name>
-        <description>&lt;p&gt;Материал: натуральная кожа;&lt;br /&gt;  Цвет: черный;&lt;br /&gt;  Размеры (ШхВхГ): 10х19х2,5.&lt;br /&gt;  Страна производства: Китай.&lt;/p&gt;    &lt;p&gt;Особенности&lt;br /&gt;  3 вместительных отделения для банкнот;&lt;br /&gt;  12 накладных кармашков для пластиковых карточек (1 прозрачный для прав);&lt;br /&gt;  2 вместительных кармана на молнии;&lt;br /&gt;  1 накладной карман на внешней лицевой стороне.&lt;/p&gt;    &lt;p&gt;Эта модель кошелька очень понравится стильным людям, которые любят небольшие и аккуратные аксессуары, особенно если они производятся с натуральной и экологически чистой кожи. Портмоне легко поместится в любые карманы имея компактные размеры, имея при этом хорошую вместительность и функциональность, с дополнительными наружными карманами и отделениями. Приобрести аксессуар можно на нашем сайте, где есть большой ассортимент по доступной стоимости.&lt;/p&gt;  </description>
-        <name_ua>Гаманець ST Leather 18383 (ST420) надійний Чорний</name_ua>
-        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&lt;br /&gt;  Колір: чорний;&lt;br /&gt;  Розміри (ШхВхГ): 10х19х2,5.&lt;br /&gt;  Країна виробництва: Китай. &lt;!-- P--&gt;&lt;/p&gt;    &lt;p&gt;Особливості&lt;br /&gt;  3 містких відділення для банкнот;&lt;br /&gt;  12 накладних відділів&amp;nbsp;для пластикових карток (1 прозора&amp;nbsp;для прав);&lt;br /&gt;  2 містких кишені на блискавці;&lt;br /&gt;  1 накладна кишеня на зовнішньої лицьовій стороні. &lt;!-- P--&gt;&lt;/p&gt;    &lt;p&gt;Ця модель гаманця дуже сподобається стильним людям, які люблять невеликі й акуратні аксесуари, особливо якщо вони вироблені&amp;nbsp;з натуральної та екологічно чистої шкіри. Портмоне легко поміститься в будь-кишені маючи компактні розміри, маючи при цьому хорошу місткість і функціональність, з додатковими зовнішніми кишенями та відділеннями. Придбати аксесуар можна на нашому сайті, де є великий асортимент за доступною вартістю. &lt;!-- P--&gt;&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Пол">Женский</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Особенности кошелька">для прав</param>
-        <param name="Тип застежки">Кнопка</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Размер">Большие</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">ST Leather</param>
-        <param name="Размеры (см)">10х19х2,5</param>
       </offer>
       <offer id="s1_47745" group_id="18774421" available="true">
         <url>https://sumkioptom.com.ua/koshelek-gorizontalnyj-zhenskij-kozhanyj-baliya-18980-oranzhevyj.html</url>
@@ -20018,6 +20018,35 @@
         <param name="Материал">Натуральная кожа</param>
         <param name="Бренд">Tony Perotti</param>
         <param name="Размеры (см)">13x10</param>
+      </offer>
+      <offer id="s1_54232" group_id="117195415" available="true">
+        <url>https://sumkioptom.com.ua/kreditnitsa-tony-perotti-cortina-5065-moro-90157-korichnevaya.html</url>
+        <price>1777</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_77</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/33/66503652468543_+0fdd851a6a.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/33/46943619386171_+b7305125af.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/33/53671986913288_+c7f97c563f.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/33/47448731161031_+ecf4a345f9.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/33/22903965444345_+c8477c3bf2.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/33/66154505104850_+d72e192a65.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/33/40276427504444_+242462b823.jpg</picture>
+        <vendorCode>s1_90157</vendorCode>
+        <vendor>Tony Perotti</vendor>
+        <name>Кредитница Tony Perotti Cortina 5065 moro (90157) Коричневая</name>
+        <description>&lt;p&gt;&lt;strong&gt;Основные характеристики:&lt;/strong&gt;&lt;br /&gt; Бренд: Tony Perotti&lt;br /&gt; Материал: натуральная кожа&lt;br /&gt; Цвет: коричневый&lt;br /&gt; Размер: 8 х 11,5 см&lt;br /&gt; Форма: вертикальная&lt;br /&gt; Тип закрытия: без застежки&lt;br /&gt; Слоты для карт: 10 - 20&lt;br /&gt; Особенности: отделение для купюр&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Преимущества модели:&lt;/strong&gt;&lt;br /&gt; Изготовлена из натуральной кожи теленка (Nappa)&lt;br /&gt; Гладкая фактура кожи&lt;br /&gt; Практичная и износостойкая&lt;br /&gt; Стильный дизайн с тиснением в виде звезды&lt;br /&gt; Упакована в картонную коробку коллекции Cortina&lt;/p&gt; &lt;p&gt;Кредитница Tony Perotti Cortina 5065 moro - это элегантный аксессуар, изготовленный из высококачественной натуральной кожи, который сочетает в себе стиль и функциональность. Она имеет одно отделение для купюр, двенадцать отделений для карточек, одно сетчатое отделение и три внутренних отделения, что делает её идеальным выбором для организации ваших финансов.&lt;/p&gt; &lt;p&gt;Эта кредитница станет отличным дополнением к вашему стилю, сочетая в себе качество и элегантность, что характерно для продукции Tony Perotti.&lt;/p&gt;</description>
+        <name_ua>Кредитниця Tony Perotti Cortina 5065 moro (90157) Коричнева</name_ua>
+        <description_ua>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt;&lt;br /&gt; Бренд: Tony Perotti&lt;br /&gt; Матеріал: натуральна шкіра&lt;br /&gt; Колір: коричневий&lt;br /&gt; Розмір: 8 х 11,5 см&lt;br /&gt; Форма: вертикальна&lt;br /&gt; Тип закриття: без застібки&lt;br /&gt; Слоти для карт: 10 - 20&lt;br /&gt; Особливості: відділення для купюр&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Переваги моделі:&lt;/strong&gt;&lt;br /&gt; Виготовлена з натуральної шкіри теляти (Nappa)&lt;br /&gt; Гладка фактура шкіри&lt;br /&gt; Практична та зносостійка&lt;br /&gt; Стильний дизайн з тисненням у вигляді зірки&lt;br /&gt; Упакована в картонну коробку колекції Cortina&lt;/p&gt; &lt;p&gt;Кредитниця Tony Perotti Cortina 5065 moro - це елегантний аксесуар, виготовлений з високоякісної натуральної шкіри, що поєднує в собі стиль та функціональність. Вона має одне відділення для купюр, дванадцять відділень для карток, одне сітчасте відділення та три внутрішніх відділення, що робить її ідеальним вибором для організації ваших фінансів.&lt;/p&gt; &lt;p&gt;Ця кредитниця стане відмінним доповненням до вашого стилю, поєднуючи в собі якість та елегантність, що характерно для продукції Tony Perotti.&lt;/p&gt;</description_ua>
+        <param name="Цвет">Коричневий</param>
+        <param name="Страна происхождения ТМ">Италия</param>
+        <param name="Пол">Унисекс</param>
+        <param name="Страна производитель">Италия</param>
+        <param name="Тип застежки">Без застежки</param>
+        <param name="Особенности">Для визиток</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">Tony Perotti</param>
+        <param name="Размеры (см)">8x11,5</param>
       </offer>
       <offer id="s1_54233" group_id="117196415" available="true">
         <url>https://sumkioptom.com.ua/kreditnitsa-tony-perotti-cortina-5065-navy-90158-temno-sinyaya.html</url>
@@ -48147,7 +48176,7 @@
         <price>457</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_33</categoryId>
-        <quantity_in_stock>3</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/31/44696271046817_+9ef35c5e4e.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/31/42868218050762_+69a3b1f180.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/31/41833663344802_+8ad71b7c0b.jpg</picture>
@@ -61517,7 +61546,7 @@
         <price>1803</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>19</quantity_in_stock>
+        <quantity_in_stock>20</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/32/sumka-riukzak-na-odno-plecho-vintage-20142-korychnevaia.html-33659343873464_+db6a44443e.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/32/sumka-riukzak-na-odno-plecho-vintage-20142-korychnevaia.html-82573743752588_+34cee2dc2f.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/32/sumka-riukzak-na-odno-plecho-vintage-20142-korychnevaia.html-59492969925099_+aad64fef04.jpg</picture>
