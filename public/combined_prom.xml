@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-25 00:53">
+<yml_catalog date="2026-12-25 04:52">
   <shop>
     <name>Мій Магазин</name>
     <company>ФОП</company>
@@ -9538,44 +9538,6 @@
         <param name="Материал">Натуральная кожа</param>
         <param name="Бренд">ST Leather</param>
         <param name="Размеры (см)">19х9х3</param>
-        <param name="Тип кошелька">бумажники|портмоне|вместительные|двойного сложения</param>
-      </offer>
-      <offer id="s1_53826" group_id="111619421" available="true">
-        <url>https://sumkioptom.com.ua/vmestitelnyj-muzhskoj-bumazhnik-gorizontalnogo-formata-iz-naturalnoj-kozhi-st-leather-23090-chernyj.html</url>
-        <oldprice>1250</oldprice>
-        <price>1000</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_18</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/27/11243105693868_+ee713c27b1.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/27/97209160556705_+f4ee930d37.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/27/63163773086477_+af02c69edd.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/27/27761758930763_+3c29b33219.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/27/92492675773252_+a5739c9d5d.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/27/30077168738822_+ce9b333129.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/27/97845721778893_+32540f533e.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/27/15151955737233_+091b1fb854.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/27/78934420798746_+475420882b.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/27/94538289797712_+29d0de83b7.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/27/99519146693585_+da81460de1.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/27/28464515897023_+97f2753559.jpg</picture>
-        <vendorCode>s1_23090</vendorCode>
-        <vendor>ST Leather</vendor>
-        <name>Вместительный мужской бумажник горизонтального формата из натуральной кожи ST Leather 23090 Черный</name>
-        <description>&lt;p&gt;Материал: натуральная кожа;&lt;br /&gt;  Цвет: черный;&lt;br /&gt;  Размеры (ШхВхГ): 11,5х9,5х3;&lt;br /&gt;  Страна производства: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности&lt;/strong&gt;&lt;br /&gt;  - 2 отделения для банкнот;&lt;br /&gt;  - 2 скрытых кармана;&lt;br /&gt;  - 3 прозрачных карманчика;&lt;br /&gt;  - 8 ячеек для пластиковых карточек;&lt;br /&gt;  - 1 карман на молнии;&lt;br /&gt;  - 1 отделение для монет на кнопке.&lt;/p&gt;    &lt;p&gt;Вместительный кошелек для мужчин которые ценят качество и практичность. Аксессуар из натуральной добротной кожи, он состоит из двух вместительных отделений для купюр, двух скрытых карманов ,трех карманов под пленкой, восьми ячеек для пластиковых карт, кармана на молнии и кармана для монет В нижнем правом углу находится аккуратный металлический логотип бренда, подтверждающий оригинальность и качество изделия.&amp;nbsp;&lt;br /&gt;  &amp;nbsp;&lt;/p&gt;  </description>
-        <name_ua>Місткий чоловічий гаманець горизонтального формату з натуральної шкіри ST Leather 23090 Чорний</name_ua>
-        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&lt;br /&gt;  Колір: чорний;&lt;br /&gt;  Розміри (ШхВхГ): 11,5 х9, 5х3;&lt;br /&gt;  Країна виробництва: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості&lt;/strong&gt;&lt;br /&gt;  - 2 відділення для банкнот;&lt;br /&gt;  - 2 приховані кишені;&lt;br /&gt;  - 3 прозорі кишеньки;&lt;br /&gt;  - 8 осередків для пластикових карток;&lt;br /&gt;  - 1 кишеня на блискавці;&lt;br /&gt;  - 1 відділення для монет на кнопці.&lt;/p&gt;    &lt;p&gt;Місткий гаманець для чоловіків, які цінують якість та практичність. Аксесуар з натуральної добротної шкіри, він складається з двох містких відділень для купюр, двох прихованих кишень, трьох кишень під плівкою, восьми осередків для пластикових карток, кишені на блискавці та кишені для монет. У нижньому правому кутку знаходиться акуратний металевий логотип бренду, що підтверджує оригінальність та оригінальність.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Пол">Мужской</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Особенности кошелька">молодежные|с монетницей</param>
-        <param name="Тип застежки">Кожаный хлястик с кнопкой</param>
-        <param name="Формат">Горизонтальный|Прямоугольный</param>
-        <param name="Размер">Средние</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">ST Leather</param>
-        <param name="Размеры (см)">11,5х9,5х3</param>
         <param name="Тип кошелька">бумажники|портмоне|вместительные|двойного сложения</param>
       </offer>
       <offer id="s1_53830" group_id="111623421" available="true">
