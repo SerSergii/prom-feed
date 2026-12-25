@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-25 16:40">
+<yml_catalog date="2026-12-25 20:35">
   <shop>
     <name>Мій Магазин</name>
     <company>ФОП</company>
@@ -2691,6 +2691,42 @@
         <param name="Бренд">SHVIGEL</param>
         <param name="Размеры (см)">19х9,5х1</param>
       </offer>
+      <offer id="s1_47554" group_id="18587421" available="true">
+        <url>https://sumkioptom.com.ua/bumazhnik-muzhskoj-vertikalnyj-na-knopkah-shvigel-16175-korichnevyj.html</url>
+        <oldprice>2372</oldprice>
+        <price>1518</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_18</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/5/52127269565565_+2cdd67a512.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/82081397890745_+4af2e1e020.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/43813363458018_+f5529187d8.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/87961329711999_+c160fa9944.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/46422713087133_+0adc0d30a4.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/84529748858717_+f0255a30a7.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/78683603346567_+d06fa29725.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/bumazhnik-muzhskoj-vertikalnyj-na-knopkah-shvigel-16175-korichnevyj.html-81075119610338_+bf0053c5c9.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/bumazhnik-muzhskoj-vertikalnyj-na-knopkah-shvigel-16175-korichnevyj.html-70410564581840_+526e394280.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/47102071194597_+2dc3a522cf.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/33751877075338_+9e4b7a769d.jpeg</picture>
+        <vendorCode>s1_16175</vendorCode>
+        <vendor>SHVIGEL</vendor>
+        <name>Бумажник мужской вертикальный на кнопках SHVIGEL 16175 Коричневый</name>
+        <description>&lt;p&gt;Цвет: коричневый;&lt;br /&gt;  Материал: натуральная кожа высокого качества;&lt;br /&gt;  Размеры (ШхВ, см): 18х8,5х1;&lt;br /&gt;  Страна производитель: Украина.&lt;br /&gt;  &lt;strong&gt;Внутри:&lt;/strong&gt;&lt;br /&gt;  - 4 отделения для купюр;&lt;br /&gt;  - 14 отделений для пластиковых карточек.&lt;br /&gt;  - карман на молнии на тыльной стороне.&lt;/p&gt;    &lt;p&gt;Кошелек из натуральной кожи классического коричневого цвета. Застегивается на хлястик с кнопками. Модель имеет глянцевое покрытие. Достаточно оригинально смотрится. Богатый внешний вид. Сверху прошита ровной строчкой в дизайн изделия. Имеет строгий выдержанный дизайн в классическом стиле. Идеально подойдет для тех, кто любит стиль и оригинальность. Не занимает много места в вашей сумке. Тонкий и одновременно вместительный. Будет отличным подарком. Кошелек имеет высокую износостойкость к потертостям и трещинам. Модель доступна в разных цветах и типах кожи. Мы уверены, что бумажник удивит своего владельца.&lt;/p&gt;  </description>
+        <name_ua>Гаманець чоловічий вертикальний на кнопках SHVIGEL 16175 Коричневий</name_ua>
+        <description_ua>&lt;p&gt;Колір коричневий;&lt;br /&gt;  Матеріал: натуральна шкіра високої якості;&lt;br /&gt;  Розміри (ШхВ, см): 18х8,5х1;&lt;br /&gt;  Країна виробник: Україна.&lt;br /&gt;  &lt;strong&gt;Всередині:&lt;/strong&gt;&lt;br /&gt;  - 4 відділення для купюр;&lt;br /&gt;  - 14 відділень для пластикових карток.&lt;br /&gt;  - кишеня на блискавці на тильній стороні.&lt;/p&gt;    &lt;p&gt;Гаманець з натуральної шкіри класичного коричневого кольору. Застібається на хлястик з кнопками. Модель має глянсове покриття. Досить оригінально виглядає. Багатий зовнішній вигляд. Зверху прошита рівним рядком в дизайн виробу. Має строгий витриманий дизайн в класичному стилі. Ідеально підійде для тих, хто любить стиль і оригінальність. Не займає багато місця у вашій сумці. Тонкий і одночасно місткий. Буде чудовим подарунком. Гаманець має високу зносостійкість до потертості і тріщин. Модель доступна в різних кольорах і типах шкіри. Ми впевнені, що гаманець здивує свого власника.&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Коричневий</param>
+        <param name="Пол">Мужской</param>
+        <param name="Страна происхождения ТМ">Украина</param>
+        <param name="Страна производитель">Украина</param>
+        <param name="Особенности кошелька">молодежные|для карт|с монетницей</param>
+        <param name="Тип застежки">Кожаный хлястик </param>
+        <param name="Формат">Вертикальный</param>
+        <param name="Размер">Средние|Тонкие</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">SHVIGEL</param>
+        <param name="Размеры (см)">18х8,5х1</param>
+      </offer>
       <offer id="s1_47589" group_id="18621421" available="true">
         <url>https://sumkioptom.com.ua/gorizontalnoe-portmone-uniseks-grande-pelle-11218-korichnevoe.html</url>
         <oldprice>2481</oldprice>
@@ -4276,52 +4312,6 @@
         <param name="Бренд">SHVIGEL</param>
         <param name="Размеры (см)">9,5х13</param>
         <param name="Иконки">TopPrice</param>
-      </offer>
-      <offer id="s1_49507" group_id="111729420" available="true">
-        <url>https://sumkioptom.com.ua/portfel-vintage-14066-korichnevyj.html</url>
-        <oldprice>12565</oldprice>
-        <price>8544</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_32</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-87349566423113_+e58f6ed2d5.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-88868764264612_+468449f094.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-78544295870865_+e384e49880.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-33571317728049_+e4ab433e2c.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-22058681340105_+c4a9223391.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-25384951618308_+9e7de44ce3.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-26733046889915_+e95b95e6ab.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-68865467949405_+1a2cb45de8.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-26224476824466_+ea60ac0f0d.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-62423521650263_+1d97c9f184.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-34492091460430_+9df9cdd3bf.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-92982137826015_+84e3aa1ebd.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-29667857039299_+a83cef3ac4.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-87347519515226_+1e053df810.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-93750320631093_+d2bc73362f.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-36461586710968_+21a1fcd505.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-28952569054272_+1d25f86170.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-69048072351705_+295901c475.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-66311808804489_+9a2c0800e5.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-53807794912224_+72e0af2018.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-15239090247189_+2717af0a73.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-84563963295882_+984f36d47f.jpg</picture>
-        <vendorCode>s1_14066</vendorCode>
-        <vendor>Vintage</vendor>
-        <name>Кожаный портфель для ноутбука работы и документов Vintage 14066 Коричневый</name>
-        <description>&lt;p style="margin:0;"&gt;&lt;strong&gt;Материал:&lt;/strong&gt; натуральная кожа;&lt;br /&gt;  &lt;strong&gt;Цвет:&lt;/strong&gt; коричневый винтаж;&lt;br /&gt;  &lt;strong&gt;Размеры:&lt;/strong&gt; 38 &amp;times; 30 &amp;times; 8 см;&lt;br /&gt;  &lt;strong&gt;Пол:&lt;/strong&gt; мужской;&lt;br /&gt;  &lt;strong&gt;Страна производитель:&lt;/strong&gt; Китай;&lt;br /&gt;  &lt;strong&gt;Особенности:&lt;/strong&gt; вмещает А4, подходит для документов, ноутбука и делового стиля.&lt;/p&gt;    &lt;p&gt;Стильный кожаный портфель &amp;mdash; практичный аксессуар для работы, документов, деловых встреч и ежедневного использования. Модель сочетает в себе классический внешний вид, удобный формат и продуманную организацию внутреннего пространства, поэтому хорошо подходит для офиса, города и делового ритма.&lt;/p&gt;    &lt;p&gt;Изделие выполнено из натуральной кожи в коричневом винтажном цвете. Материал приятный на ощупь, выглядит солидно и хорошо подходит для повседневного использования. Классический дизайн делает модель удачным выбором для мужчин, которые ценят практичность и аккуратный деловой стиль.&lt;/p&gt;    &lt;p&gt;Портфель удобно носить как в руке, так и через плечо благодаря удобным кожаным ручкам и текстильному плечевому ремню коричневого цвета. Такой формат особенно удобен для работы, поездок по городу и деловых встреч.&lt;/p&gt;    &lt;p&gt;На фасаде расположен карман на магнитных кнопках, а на задней панели предусмотрен карман на молнии для вещей, которые должны быть под рукой. Внутри находится отделение для ноутбука до 13 дюймов на липучке, потайной карман на молнии, а также карманы для мобильного телефона и ручек.&lt;/p&gt;    &lt;p style="margin:10px 0 0 0;"&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;/p&gt;    &lt;ul style="margin:0; padding-left:18px;"&gt;   &lt;li&gt;удобные кожаные ручки;&lt;/li&gt;   &lt;li&gt;текстильный плечевой ремень;&lt;/li&gt;   &lt;li&gt;карман на фасаде на магнитных кнопках;&lt;/li&gt;   &lt;li&gt;карман на задней панели на молнии;&lt;/li&gt;   &lt;li&gt;отделение для ноутбука до 13 дюймов на липучке;&lt;/li&gt;   &lt;li&gt;потайной карман на молнии внутри;&lt;/li&gt;   &lt;li&gt;карманы для мобильного телефона и ручек;&lt;/li&gt;   &lt;li&gt;подходит для документов формата А4.&lt;/li&gt;  &lt;/ul&gt;    &lt;p&gt;Благодаря продуманной конструкции портфель хорошо подходит для ноутбука, документов, ежедневных рабочих вещей и всего необходимого в течение дня. Это удачный выбор для тех, кто ищет стильный, практичный и функциональный кожаный портфель.&lt;/p&gt;  </description>
-        <name_ua>Шкіряний портфель для ноутбука роботи та документів Vintage 14066 Коричневий</name_ua>
-        <description_ua>&lt;p style="margin:0;"&gt;&lt;strong&gt;Матеріал:&lt;/strong&gt; натуральна шкіра високої якості;&lt;br /&gt;  &lt;strong&gt;Колір:&lt;/strong&gt; чорний;&lt;br /&gt;  &lt;strong&gt;Розміри:&lt;/strong&gt; 42 &amp;times; 30,5 &amp;times; 13 см;&lt;br /&gt;  &lt;strong&gt;Колір фурнітури:&lt;/strong&gt; мідь;&lt;br /&gt;  &lt;strong&gt;Стать:&lt;/strong&gt; чоловіча;&lt;br /&gt;  &lt;strong&gt;Країна виробник:&lt;/strong&gt; Китай;&lt;br /&gt;  &lt;strong&gt;Особливості:&lt;/strong&gt; в дорогу, вміщує А4, підходить для ноутбука та документів.&lt;/p&gt;    &lt;p&gt;Багатофункціональна шкіряна сумка &amp;mdash; практичний аксесуар для роботи, поїздок, документів і щоденного використання. Модель поєднує в собі місткість, продуману організацію простору та солідний зовнішній вигляд, тому добре підходить для ділового ритму, міста й дороги.&lt;/p&gt;    &lt;p&gt;Виріб виконаний з натуральної високоякісної шкіри в чорному кольорі. Аксесуар прошитий міцною ниткою білого кольору, що підкреслює характер моделі та додає їй виразності. Фурнітура кольору міді гармонійно доповнює дизайн і робить сумку ще більш стильною.&lt;/p&gt;    &lt;p&gt;Сумку зручно носити в руці за допомогою двох шкіряних ручок, через плече за допомогою плечового ременя, а також за верхню ручку. Такий формат робить модель комфортною для роботи, поїздок і активного міського використання.&lt;/p&gt;    &lt;p&gt;Сумка має одне основне відділення на блискавці. Усередині передбачені кишені для мобільного телефону та кишеня на блискавці. На задній панелі розташована кишеня на блискавці, з боків знаходяться кишені з хлястиком на магніті, а спереду розміщені дві кишені на магнітах і три кишені на блискавках. Завдяки такій кількості відділень усі необхідні речі зручно розподіляються і завжди знаходяться під рукою.&lt;/p&gt;    &lt;p style="margin:10px 0 0 0;"&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;/p&gt;    &lt;ul style="margin:0; padding-left:18px;"&gt;   &lt;li&gt;одне основне відділення на блискавці;&lt;/li&gt;   &lt;li&gt;внутрішні кишені для мобільного телефону;&lt;/li&gt;   &lt;li&gt;внутрішня кишеня на блискавці;&lt;/li&gt;   &lt;li&gt;задня кишеня на блискавці;&lt;/li&gt;   &lt;li&gt;бічні кишені з хлястиком на магніті;&lt;/li&gt;   &lt;li&gt;2 передні кишені на магнітах;&lt;/li&gt;   &lt;li&gt;3 передні кишені на блискавках;&lt;/li&gt;   &lt;li&gt;зручний плечовий ремінь у комплекті;&lt;/li&gt;   &lt;li&gt;2 шкіряні ручки;&lt;/li&gt;   &lt;li&gt;верхня ручка.&lt;/li&gt;  &lt;/ul&gt;    &lt;p&gt;Завдяки розміру та продуманій конструкції сумка добре підходить для документів формату А4, робочих речей і всього необхідного в дорозі. Це вдалий вибір для тих, хто шукає стильну, містку і функціональну шкіряну сумку на кожен день.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Коричневий</param>
-        <param name="Пол">Мужской</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Особенности сумки">Винтажный стиль|Вмещает А4|Для документов|Деловой стиль</param>
-        <param name="Можно носить">На спине</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Размер">Большие</param>
-        <param name="Бренд">Vintage</param>
-        <param name="Размеры (см)">38х30х8</param>
       </offer>
       <offer id="s1_49737" group_id="16424419" available="true">
         <url>https://sumkioptom.com.ua/ryukzak-bolshoj-v-kozhe-crazy-horse-shvigel-15307-korichnevyj.html</url>
@@ -10036,42 +10026,6 @@
         <param name="Бренд">SHVIGEL</param>
         <param name="Размеры (см)">20х22х4</param>
       </offer>
-      <offer id="s1_47554" group_id="18587421" available="true">
-        <url>https://sumkioptom.com.ua/bumazhnik-muzhskoj-vertikalnyj-na-knopkah-shvigel-16175-korichnevyj.html</url>
-        <oldprice>2372</oldprice>
-        <price>1518</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_18</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/5/52127269565565_+2cdd67a512.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/82081397890745_+4af2e1e020.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/43813363458018_+f5529187d8.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/87961329711999_+c160fa9944.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/46422713087133_+0adc0d30a4.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/84529748858717_+f0255a30a7.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/78683603346567_+d06fa29725.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/bumazhnik-muzhskoj-vertikalnyj-na-knopkah-shvigel-16175-korichnevyj.html-81075119610338_+bf0053c5c9.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/bumazhnik-muzhskoj-vertikalnyj-na-knopkah-shvigel-16175-korichnevyj.html-70410564581840_+526e394280.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/47102071194597_+2dc3a522cf.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/33751877075338_+9e4b7a769d.jpeg</picture>
-        <vendorCode>s1_16175</vendorCode>
-        <vendor>SHVIGEL</vendor>
-        <name>Бумажник мужской вертикальный на кнопках SHVIGEL 16175 Коричневый</name>
-        <description>&lt;p&gt;Цвет: коричневый;&lt;br /&gt;  Материал: натуральная кожа высокого качества;&lt;br /&gt;  Размеры (ШхВ, см): 18х8,5х1;&lt;br /&gt;  Страна производитель: Украина.&lt;br /&gt;  &lt;strong&gt;Внутри:&lt;/strong&gt;&lt;br /&gt;  - 4 отделения для купюр;&lt;br /&gt;  - 14 отделений для пластиковых карточек.&lt;br /&gt;  - карман на молнии на тыльной стороне.&lt;/p&gt;    &lt;p&gt;Кошелек из натуральной кожи классического коричневого цвета. Застегивается на хлястик с кнопками. Модель имеет глянцевое покрытие. Достаточно оригинально смотрится. Богатый внешний вид. Сверху прошита ровной строчкой в дизайн изделия. Имеет строгий выдержанный дизайн в классическом стиле. Идеально подойдет для тех, кто любит стиль и оригинальность. Не занимает много места в вашей сумке. Тонкий и одновременно вместительный. Будет отличным подарком. Кошелек имеет высокую износостойкость к потертостям и трещинам. Модель доступна в разных цветах и типах кожи. Мы уверены, что бумажник удивит своего владельца.&lt;/p&gt;  </description>
-        <name_ua>Гаманець чоловічий вертикальний на кнопках SHVIGEL 16175 Коричневий</name_ua>
-        <description_ua>&lt;p&gt;Колір коричневий;&lt;br /&gt;  Матеріал: натуральна шкіра високої якості;&lt;br /&gt;  Розміри (ШхВ, см): 18х8,5х1;&lt;br /&gt;  Країна виробник: Україна.&lt;br /&gt;  &lt;strong&gt;Всередині:&lt;/strong&gt;&lt;br /&gt;  - 4 відділення для купюр;&lt;br /&gt;  - 14 відділень для пластикових карток.&lt;br /&gt;  - кишеня на блискавці на тильній стороні.&lt;/p&gt;    &lt;p&gt;Гаманець з натуральної шкіри класичного коричневого кольору. Застібається на хлястик з кнопками. Модель має глянсове покриття. Досить оригінально виглядає. Багатий зовнішній вигляд. Зверху прошита рівним рядком в дизайн виробу. Має строгий витриманий дизайн в класичному стилі. Ідеально підійде для тих, хто любить стиль і оригінальність. Не займає багато місця у вашій сумці. Тонкий і одночасно місткий. Буде чудовим подарунком. Гаманець має високу зносостійкість до потертості і тріщин. Модель доступна в різних кольорах і типах шкіри. Ми впевнені, що гаманець здивує свого власника.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Коричневий</param>
-        <param name="Пол">Мужской</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Страна производитель">Украина</param>
-        <param name="Особенности кошелька">молодежные|для карт|с монетницей</param>
-        <param name="Тип застежки">Кожаный хлястик </param>
-        <param name="Формат">Вертикальный</param>
-        <param name="Размер">Средние|Тонкие</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">SHVIGEL</param>
-        <param name="Размеры (см)">18х8,5х1</param>
-      </offer>
       <offer id="s1_47555" group_id="18588421" available="true">
         <url>https://sumkioptom.com.ua/bumazhnik-muzhskoj-iz-vintazhnoj-kozhi-shvigel-16167-korichnevyj.html</url>
         <oldprice>2420</oldprice>
@@ -11162,7 +11116,7 @@
         <price>750</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_42</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/39/44566178136492_+6270e1f1a6.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/39/31979002736179_+1613473887.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/39/37615012468073_+5757c8b059.jpg</picture>
@@ -11787,6 +11741,52 @@
         <param name="Материал">Натуральная кожа</param>
         <param name="Бренд">SHVIGEL</param>
         <param name="Размеры (см)">10х7х1</param>
+      </offer>
+      <offer id="s1_49507" group_id="111729420" available="true">
+        <url>https://sumkioptom.com.ua/portfel-vintage-14066-korichnevyj.html</url>
+        <oldprice>12565</oldprice>
+        <price>8544</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_32</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-87349566423113_+e58f6ed2d5.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-88868764264612_+468449f094.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-78544295870865_+e384e49880.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-33571317728049_+e4ab433e2c.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-22058681340105_+c4a9223391.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-25384951618308_+9e7de44ce3.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-26733046889915_+e95b95e6ab.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-68865467949405_+1a2cb45de8.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-26224476824466_+ea60ac0f0d.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-62423521650263_+1d97c9f184.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-34492091460430_+9df9cdd3bf.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-92982137826015_+84e3aa1ebd.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-29667857039299_+a83cef3ac4.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-87347519515226_+1e053df810.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-93750320631093_+d2bc73362f.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-36461586710968_+21a1fcd505.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-28952569054272_+1d25f86170.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-69048072351705_+295901c475.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-66311808804489_+9a2c0800e5.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-53807794912224_+72e0af2018.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-15239090247189_+2717af0a73.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/8/portfel-vintage-14066-korichnevyj.html-84563963295882_+984f36d47f.jpg</picture>
+        <vendorCode>s1_14066</vendorCode>
+        <vendor>Vintage</vendor>
+        <name>Кожаный портфель для ноутбука работы и документов Vintage 14066 Коричневый</name>
+        <description>&lt;p style="margin:0;"&gt;&lt;strong&gt;Материал:&lt;/strong&gt; натуральная кожа;&lt;br /&gt;  &lt;strong&gt;Цвет:&lt;/strong&gt; коричневый винтаж;&lt;br /&gt;  &lt;strong&gt;Размеры:&lt;/strong&gt; 38 &amp;times; 30 &amp;times; 8 см;&lt;br /&gt;  &lt;strong&gt;Пол:&lt;/strong&gt; мужской;&lt;br /&gt;  &lt;strong&gt;Страна производитель:&lt;/strong&gt; Китай;&lt;br /&gt;  &lt;strong&gt;Особенности:&lt;/strong&gt; вмещает А4, подходит для документов, ноутбука и делового стиля.&lt;/p&gt;    &lt;p&gt;Стильный кожаный портфель &amp;mdash; практичный аксессуар для работы, документов, деловых встреч и ежедневного использования. Модель сочетает в себе классический внешний вид, удобный формат и продуманную организацию внутреннего пространства, поэтому хорошо подходит для офиса, города и делового ритма.&lt;/p&gt;    &lt;p&gt;Изделие выполнено из натуральной кожи в коричневом винтажном цвете. Материал приятный на ощупь, выглядит солидно и хорошо подходит для повседневного использования. Классический дизайн делает модель удачным выбором для мужчин, которые ценят практичность и аккуратный деловой стиль.&lt;/p&gt;    &lt;p&gt;Портфель удобно носить как в руке, так и через плечо благодаря удобным кожаным ручкам и текстильному плечевому ремню коричневого цвета. Такой формат особенно удобен для работы, поездок по городу и деловых встреч.&lt;/p&gt;    &lt;p&gt;На фасаде расположен карман на магнитных кнопках, а на задней панели предусмотрен карман на молнии для вещей, которые должны быть под рукой. Внутри находится отделение для ноутбука до 13 дюймов на липучке, потайной карман на молнии, а также карманы для мобильного телефона и ручек.&lt;/p&gt;    &lt;p style="margin:10px 0 0 0;"&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;/p&gt;    &lt;ul style="margin:0; padding-left:18px;"&gt;   &lt;li&gt;удобные кожаные ручки;&lt;/li&gt;   &lt;li&gt;текстильный плечевой ремень;&lt;/li&gt;   &lt;li&gt;карман на фасаде на магнитных кнопках;&lt;/li&gt;   &lt;li&gt;карман на задней панели на молнии;&lt;/li&gt;   &lt;li&gt;отделение для ноутбука до 13 дюймов на липучке;&lt;/li&gt;   &lt;li&gt;потайной карман на молнии внутри;&lt;/li&gt;   &lt;li&gt;карманы для мобильного телефона и ручек;&lt;/li&gt;   &lt;li&gt;подходит для документов формата А4.&lt;/li&gt;  &lt;/ul&gt;    &lt;p&gt;Благодаря продуманной конструкции портфель хорошо подходит для ноутбука, документов, ежедневных рабочих вещей и всего необходимого в течение дня. Это удачный выбор для тех, кто ищет стильный, практичный и функциональный кожаный портфель.&lt;/p&gt;  </description>
+        <name_ua>Шкіряний портфель для ноутбука роботи та документів Vintage 14066 Коричневий</name_ua>
+        <description_ua>&lt;p style="margin:0;"&gt;&lt;strong&gt;Матеріал:&lt;/strong&gt; натуральна шкіра високої якості;&lt;br /&gt;  &lt;strong&gt;Колір:&lt;/strong&gt; чорний;&lt;br /&gt;  &lt;strong&gt;Розміри:&lt;/strong&gt; 42 &amp;times; 30,5 &amp;times; 13 см;&lt;br /&gt;  &lt;strong&gt;Колір фурнітури:&lt;/strong&gt; мідь;&lt;br /&gt;  &lt;strong&gt;Стать:&lt;/strong&gt; чоловіча;&lt;br /&gt;  &lt;strong&gt;Країна виробник:&lt;/strong&gt; Китай;&lt;br /&gt;  &lt;strong&gt;Особливості:&lt;/strong&gt; в дорогу, вміщує А4, підходить для ноутбука та документів.&lt;/p&gt;    &lt;p&gt;Багатофункціональна шкіряна сумка &amp;mdash; практичний аксесуар для роботи, поїздок, документів і щоденного використання. Модель поєднує в собі місткість, продуману організацію простору та солідний зовнішній вигляд, тому добре підходить для ділового ритму, міста й дороги.&lt;/p&gt;    &lt;p&gt;Виріб виконаний з натуральної високоякісної шкіри в чорному кольорі. Аксесуар прошитий міцною ниткою білого кольору, що підкреслює характер моделі та додає їй виразності. Фурнітура кольору міді гармонійно доповнює дизайн і робить сумку ще більш стильною.&lt;/p&gt;    &lt;p&gt;Сумку зручно носити в руці за допомогою двох шкіряних ручок, через плече за допомогою плечового ременя, а також за верхню ручку. Такий формат робить модель комфортною для роботи, поїздок і активного міського використання.&lt;/p&gt;    &lt;p&gt;Сумка має одне основне відділення на блискавці. Усередині передбачені кишені для мобільного телефону та кишеня на блискавці. На задній панелі розташована кишеня на блискавці, з боків знаходяться кишені з хлястиком на магніті, а спереду розміщені дві кишені на магнітах і три кишені на блискавках. Завдяки такій кількості відділень усі необхідні речі зручно розподіляються і завжди знаходяться під рукою.&lt;/p&gt;    &lt;p style="margin:10px 0 0 0;"&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;/p&gt;    &lt;ul style="margin:0; padding-left:18px;"&gt;   &lt;li&gt;одне основне відділення на блискавці;&lt;/li&gt;   &lt;li&gt;внутрішні кишені для мобільного телефону;&lt;/li&gt;   &lt;li&gt;внутрішня кишеня на блискавці;&lt;/li&gt;   &lt;li&gt;задня кишеня на блискавці;&lt;/li&gt;   &lt;li&gt;бічні кишені з хлястиком на магніті;&lt;/li&gt;   &lt;li&gt;2 передні кишені на магнітах;&lt;/li&gt;   &lt;li&gt;3 передні кишені на блискавках;&lt;/li&gt;   &lt;li&gt;зручний плечовий ремінь у комплекті;&lt;/li&gt;   &lt;li&gt;2 шкіряні ручки;&lt;/li&gt;   &lt;li&gt;верхня ручка.&lt;/li&gt;  &lt;/ul&gt;    &lt;p&gt;Завдяки розміру та продуманій конструкції сумка добре підходить для документів формату А4, робочих речей і всього необхідного в дорозі. Це вдалий вибір для тих, хто шукає стильну, містку і функціональну шкіряну сумку на кожен день.&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Коричневий</param>
+        <param name="Пол">Мужской</param>
+        <param name="Страна производитель">Китай</param>
+        <param name="Особенности сумки">Винтажный стиль|Вмещает А4|Для документов|Деловой стиль</param>
+        <param name="Можно носить">На спине</param>
+        <param name="Формат">Горизонтальный</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Размер">Большие</param>
+        <param name="Бренд">Vintage</param>
+        <param name="Размеры (см)">38х30х8</param>
       </offer>
       <offer id="s1_49514" group_id="111736420" available="true">
         <url>https://sumkioptom.com.ua/portfel-vintage-14100-korichnevyj.html</url>
