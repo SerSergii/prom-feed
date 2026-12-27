@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-26 20:30">
+<yml_catalog date="2026-12-27 00:50">
   <shop>
     <name>Мій Магазин</name>
     <company>ФОП</company>
@@ -6181,6 +6181,46 @@
         <param name="Размеры (см)">20х14,5х8,5</param>
         <param name="Иконки">TopPrice</param>
       </offer>
+      <offer id="s1_52636" group_id="111159421" available="true">
+        <url>https://sumkioptom.com.ua/udobnyj-muzhskoj-koshelek-v-tri-slozheniya-grande-pelle-16787-temno-korichnevyj.html</url>
+        <oldprice>1950</oldprice>
+        <price>1716</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_18</categoryId>
+        <quantity_in_stock>1</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/37/76290569977056_+7279e605af.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/37/57049063325519_+376ff33a17.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/37/15745672055448_+869cdc9748.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/37/21938216376731_+af87e97cd6.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/37/18211881198409_+2388fe64e3.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/37/47137671569779_+0ce19d6f5a.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/37/udobnyj-muzhskoj-koshelek-v-tri-slozheniya-grande-pelle-16787-temno-korichnevyj.html-48844515034602_+e956c52019.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/37/udobnyj-muzhskoj-koshelek-v-tri-slozheniya-grande-pelle-16787-temno-korichnevyj.html-63783489420977_+4608728c0c.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/37/98358615283900_+479e67c3d4.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/37/95479167512802_+ceb82f768c.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/37/15376525321627_+fc471725e5.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/37/74474295794932_+1d850461a2.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/37/90574970468661_+ee9e4bebe0.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/37/86500337849602_+55d9f30562.jpeg</picture>
+        <vendorCode>s1_16787</vendorCode>
+        <vendor>GRANDE PELLE</vendor>
+        <name>Удобный мужской кошелек в три сложения GRANDE PELLE 16787 Темно-коричневый</name>
+        <description>&lt;p&gt;Материал: натуральная кожа.&lt;br /&gt;  Цвет: темно-коричневый.&lt;br /&gt;  Размеры (ШхВхГ, см): 8х10х1,5 см.&lt;br /&gt;  Страна производитель: Украина.&lt;br /&gt;  Бренд: GRANDE PELLE.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- закрывается в три сложения на магнит;&lt;br /&gt;  - внутри 1 отделение на всю длину;&lt;br /&gt;  - 5 слотов для карточек;&lt;br /&gt;  - монетница снаружи.&lt;/p&gt;    &lt;p&gt;Удобное мужское портмоне для тех кто ценит удобство, стиль и минимализм. Выполнено изделие из натуральной высококлассной кожи с мягкой приятной фактурой. Внутри есть просторное отделение для купюр и удобные слоты для пластиковых карточек, также снаружи есть монетница,что закрывается клапаном на магнит. Закрывается аксессуар в три сложения на магнит. Упаковано портмоне в фирменный чехол.&lt;br /&gt;  &amp;nbsp;&lt;/p&gt;  </description>
+        <name_ua>Зручний чоловічий гаманець у три складання GRANDE PELLE 16787 Темно-коричневий</name_ua>
+        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра.&lt;br /&gt;  Колір: темно- коричневий.&lt;br /&gt;  Розміри (ШхВхГ, см): 8х10х1,5 см;&lt;br /&gt;  Країна виробник: Україна.&lt;br /&gt;  Бренд: GRANDE PELLE.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- закривається у три складання на магніт;&lt;br /&gt;  - усередині 1 відділення на всю довжину;&lt;br /&gt;  - 5 слотів для карток;&lt;br /&gt;  - монетниця зовні.&lt;/p&gt;    &lt;p&gt;Зручне чоловіче портмоне для тих хто цінує зручність, стиль та мінімалізм. Виконано виріб із натуральної висококласної шкіри з м&amp;#39;якою приємною фактурою. Усередині є просторе відділення для купюр та зручні слоти для пластикових карток, також зовні є монетниця, що закривається клапаном на магніт. Закривається аксесуар у три складення на магніт. Запаковано портмоне у фірмовий чохол.&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Темно-коричневий</param>
+        <param name="Пол">Мужской</param>
+        <param name="Страна происхождения ТМ">Украина</param>
+        <param name="Страна производитель">Украина</param>
+        <param name="Особенности кошелька">с монетницей</param>
+        <param name="Тип застежки">Магнит</param>
+        <param name="Формат">Вертикальный|Прямоугольный</param>
+        <param name="Размер">Маленькие</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">GRANDE PELLE</param>
+        <param name="Размеры (см)">8х10х1,5</param>
+        <param name="Тип кошелька">бумажники|портмоне|вместительные|тройного сложения</param>
+      </offer>
       <offer id="s1_52819" group_id="117068415" available="true">
         <url>https://sumkioptom.com.ua/praktichnaya-kozhanaya-klyuchnitsa-grande-pelle-11637-chernyj.html</url>
         <oldprice>864</oldprice>
@@ -9541,41 +9581,6 @@
         <param name="Бренд">Vintage</param>
         <param name="Раздел">Кожаные женские сумки</param>
         <param name="Размеры (см)">28х23х11</param>
-      </offer>
-      <offer id="s1_54105" group_id="113471420" available="true">
-        <url>https://sumkioptom.com.ua/udobnaya-sumka-dlya-muzhchin-na-plecho-iz-naturalnoj-vintazhnoj-kozhi-shvigel-23147-chernyj.html</url>
-        <oldprice>4500</oldprice>
-        <price>3465</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_62</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/6/25838561253103_+f9629c7506.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/6/45348078090776_+106894726c.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/6/48735775433422_+7f5fa7daad.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/6/80677265657883_+5e64f7021e.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/6/47366831922296_+a61861f4e5.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/6/12473801934166_+88cb047ee6.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/6/19197477983600_+aac8f79e38.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/6/64609884860749_+bf29fbb0f8.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/6/59340576411471_+6f0360d634.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/6/28854034191437_+15e0d7515a.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/6/33105861379182_+9ee968fb81.jpg</picture>
-        <vendorCode>s1_23147</vendorCode>
-        <vendor>SHVIGEL</vendor>
-        <name>Удобная сумка для мужчин на плечо из натуральной винтажной кожи Shvigel 23147 Черный</name>
-        <description>&lt;p&gt;Материал: натуральная винтажная кожа&lt;br /&gt;  Цвет: черный с синей декоративной строчкой&lt;br /&gt;  Размеры (ШхВхГ, см): 20&amp;times;22&amp;times;4&lt;br /&gt;  Страна производитель: Украина&lt;br /&gt;  Бренд: SHVIGEL&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- одно основное отделение, закрывается на молнию;&lt;br /&gt;  - внутри: карман на молнии, открытый карман и ячейка для кредитных карт;&lt;br /&gt;  - снаружи: вертикальный карман на молнии на лицевой стороне и - карман на молнии на тыльной стороне;&lt;br /&gt;  - несъемный регулируемый текстильный ремень;&lt;br /&gt;  - фурнитура цвета тёмное серебро.&lt;/p&gt;    &lt;p&gt;Компактная мужская вертикальная сумка SHVIGEL выполнена из натуральной винтажной кожи с декоративной синей строчкой по контуру. Лаконичный дизайн в сочетании с функциональной организацией пространства делает её удобным аксессуаром для повседневного использования.&lt;br /&gt;  Благодаря прочным материалам и стильным акцентам сумка подчеркивает статус владельца и станет удачным вариантом для подарка.&lt;/p&gt;  </description>
-        <name_ua>Зручна сумка для чоловіків на плече із натуральної вінтажної шкіри Shvigel 23147 Чорний</name_ua>
-        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра&lt;br /&gt;  Колір: чорний з синім декоративним рядком&lt;br /&gt;  Розміри (ШхВхГ, см): 20&amp;times;22&amp;times;4&lt;br /&gt;  Країна виробник: Україна&lt;br /&gt;  Бренд: SHVIGEL&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- одне основне відділення, що закривається на блискавку;&lt;br /&gt;  - всередині: кишеня на блискавці, відкрита кишеня та осередок для кредитних карток;&lt;br /&gt;  - зовні: вертикальна кишеня на блискавці на лицьовій стороні та - кишеня на блискавці на тильній стороні;&lt;br /&gt;  - незнімний регульований текстильний ремінь;&lt;br /&gt;  - фурнітура кольору темне срібло.&lt;/p&gt;    &lt;p&gt;Компактна чоловіча вертикальна сумка SHVIGEL виконана з натуральної вінтажної шкіри з декоративним синім рядком по контуру. Лаконічний дизайн у поєднанні з функціональною організацією простору робить її зручним аксесуаром для повсякденного використання.&lt;br /&gt;  Завдяки міцним матеріалам та стильним акцентам сумка підкреслює статус власника та стане вдалим варіантом для подарунка.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Страна производитель">Украина</param>
-        <param name="Особенности сумки">Городской стиль|Деловой стиль</param>
-        <param name="Можно носить">Через плечо</param>
-        <param name="Формат">Вертикальный|Прямоугольный</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Размер">Средние</param>
-        <param name="Бренд">SHVIGEL</param>
-        <param name="Размеры (см)">20х22х4</param>
       </offer>
       <offer id="s1_47011" group_id="111012420" available="true">
         <url>https://sumkioptom.com.ua/bananka-tekstilnaya-na-poyas-vintage-20158-sinyaya.html</url>
@@ -14323,46 +14328,6 @@
         <param name="Размеры (см)">27х12х9,5</param>
         <param name="Иконки">TopPrice</param>
       </offer>
-      <offer id="s1_52636" group_id="111159421" available="true">
-        <url>https://sumkioptom.com.ua/udobnyj-muzhskoj-koshelek-v-tri-slozheniya-grande-pelle-16787-temno-korichnevyj.html</url>
-        <oldprice>1950</oldprice>
-        <price>1716</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_18</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/37/76290569977056_+7279e605af.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/37/57049063325519_+376ff33a17.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/37/15745672055448_+869cdc9748.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/37/21938216376731_+af87e97cd6.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/37/18211881198409_+2388fe64e3.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/37/47137671569779_+0ce19d6f5a.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/37/udobnyj-muzhskoj-koshelek-v-tri-slozheniya-grande-pelle-16787-temno-korichnevyj.html-48844515034602_+e956c52019.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/37/udobnyj-muzhskoj-koshelek-v-tri-slozheniya-grande-pelle-16787-temno-korichnevyj.html-63783489420977_+4608728c0c.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/37/98358615283900_+479e67c3d4.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/37/95479167512802_+ceb82f768c.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/37/15376525321627_+fc471725e5.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/37/74474295794932_+1d850461a2.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/37/90574970468661_+ee9e4bebe0.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/37/86500337849602_+55d9f30562.jpeg</picture>
-        <vendorCode>s1_16787</vendorCode>
-        <vendor>GRANDE PELLE</vendor>
-        <name>Удобный мужской кошелек в три сложения GRANDE PELLE 16787 Темно-коричневый</name>
-        <description>&lt;p&gt;Материал: натуральная кожа.&lt;br /&gt;  Цвет: темно-коричневый.&lt;br /&gt;  Размеры (ШхВхГ, см): 8х10х1,5 см.&lt;br /&gt;  Страна производитель: Украина.&lt;br /&gt;  Бренд: GRANDE PELLE.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- закрывается в три сложения на магнит;&lt;br /&gt;  - внутри 1 отделение на всю длину;&lt;br /&gt;  - 5 слотов для карточек;&lt;br /&gt;  - монетница снаружи.&lt;/p&gt;    &lt;p&gt;Удобное мужское портмоне для тех кто ценит удобство, стиль и минимализм. Выполнено изделие из натуральной высококлассной кожи с мягкой приятной фактурой. Внутри есть просторное отделение для купюр и удобные слоты для пластиковых карточек, также снаружи есть монетница,что закрывается клапаном на магнит. Закрывается аксессуар в три сложения на магнит. Упаковано портмоне в фирменный чехол.&lt;br /&gt;  &amp;nbsp;&lt;/p&gt;  </description>
-        <name_ua>Зручний чоловічий гаманець у три складання GRANDE PELLE 16787 Темно-коричневий</name_ua>
-        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра.&lt;br /&gt;  Колір: темно- коричневий.&lt;br /&gt;  Розміри (ШхВхГ, см): 8х10х1,5 см;&lt;br /&gt;  Країна виробник: Україна.&lt;br /&gt;  Бренд: GRANDE PELLE.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- закривається у три складання на магніт;&lt;br /&gt;  - усередині 1 відділення на всю довжину;&lt;br /&gt;  - 5 слотів для карток;&lt;br /&gt;  - монетниця зовні.&lt;/p&gt;    &lt;p&gt;Зручне чоловіче портмоне для тих хто цінує зручність, стиль та мінімалізм. Виконано виріб із натуральної висококласної шкіри з м&amp;#39;якою приємною фактурою. Усередині є просторе відділення для купюр та зручні слоти для пластикових карток, також зовні є монетниця, що закривається клапаном на магніт. Закривається аксесуар у три складення на магніт. Запаковано портмоне у фірмовий чохол.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Темно-коричневий</param>
-        <param name="Пол">Мужской</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Страна производитель">Украина</param>
-        <param name="Особенности кошелька">с монетницей</param>
-        <param name="Тип застежки">Магнит</param>
-        <param name="Формат">Вертикальный|Прямоугольный</param>
-        <param name="Размер">Маленькие</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">GRANDE PELLE</param>
-        <param name="Размеры (см)">8х10х1,5</param>
-        <param name="Тип кошелька">бумажники|портмоне|вместительные|тройного сложения</param>
-      </offer>
       <offer id="s1_52644" group_id="16059422" available="true">
         <url>https://sumkioptom.com.ua/bryuchnyj-muzhskoj-remen-s-pryazhkoj-avtomat-iz-naturalnoj-kozhi-21465-vintage-chernyj.html</url>
         <oldprice>1125</oldprice>
@@ -17507,6 +17472,41 @@
         <param name="Размер">Большие</param>
         <param name="Бренд">Tony Perotti</param>
         <param name="Размеры (см)">34х24,5х3</param>
+      </offer>
+      <offer id="s1_54105" group_id="113471420" available="true">
+        <url>https://sumkioptom.com.ua/udobnaya-sumka-dlya-muzhchin-na-plecho-iz-naturalnoj-vintazhnoj-kozhi-shvigel-23147-chernyj.html</url>
+        <oldprice>4500</oldprice>
+        <price>3465</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_62</categoryId>
+        <quantity_in_stock>1</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/6/25838561253103_+f9629c7506.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/6/45348078090776_+106894726c.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/6/48735775433422_+7f5fa7daad.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/6/80677265657883_+5e64f7021e.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/6/47366831922296_+a61861f4e5.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/6/12473801934166_+88cb047ee6.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/6/19197477983600_+aac8f79e38.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/6/64609884860749_+bf29fbb0f8.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/6/59340576411471_+6f0360d634.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/6/28854034191437_+15e0d7515a.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/6/33105861379182_+9ee968fb81.jpg</picture>
+        <vendorCode>s1_23147</vendorCode>
+        <vendor>SHVIGEL</vendor>
+        <name>Удобная сумка для мужчин на плечо из натуральной винтажной кожи Shvigel 23147 Черный</name>
+        <description>&lt;p&gt;Материал: натуральная винтажная кожа&lt;br /&gt;  Цвет: черный с синей декоративной строчкой&lt;br /&gt;  Размеры (ШхВхГ, см): 20&amp;times;22&amp;times;4&lt;br /&gt;  Страна производитель: Украина&lt;br /&gt;  Бренд: SHVIGEL&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- одно основное отделение, закрывается на молнию;&lt;br /&gt;  - внутри: карман на молнии, открытый карман и ячейка для кредитных карт;&lt;br /&gt;  - снаружи: вертикальный карман на молнии на лицевой стороне и - карман на молнии на тыльной стороне;&lt;br /&gt;  - несъемный регулируемый текстильный ремень;&lt;br /&gt;  - фурнитура цвета тёмное серебро.&lt;/p&gt;    &lt;p&gt;Компактная мужская вертикальная сумка SHVIGEL выполнена из натуральной винтажной кожи с декоративной синей строчкой по контуру. Лаконичный дизайн в сочетании с функциональной организацией пространства делает её удобным аксессуаром для повседневного использования.&lt;br /&gt;  Благодаря прочным материалам и стильным акцентам сумка подчеркивает статус владельца и станет удачным вариантом для подарка.&lt;/p&gt;  </description>
+        <name_ua>Зручна сумка для чоловіків на плече із натуральної вінтажної шкіри Shvigel 23147 Чорний</name_ua>
+        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра&lt;br /&gt;  Колір: чорний з синім декоративним рядком&lt;br /&gt;  Розміри (ШхВхГ, см): 20&amp;times;22&amp;times;4&lt;br /&gt;  Країна виробник: Україна&lt;br /&gt;  Бренд: SHVIGEL&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- одне основне відділення, що закривається на блискавку;&lt;br /&gt;  - всередині: кишеня на блискавці, відкрита кишеня та осередок для кредитних карток;&lt;br /&gt;  - зовні: вертикальна кишеня на блискавці на лицьовій стороні та - кишеня на блискавці на тильній стороні;&lt;br /&gt;  - незнімний регульований текстильний ремінь;&lt;br /&gt;  - фурнітура кольору темне срібло.&lt;/p&gt;    &lt;p&gt;Компактна чоловіча вертикальна сумка SHVIGEL виконана з натуральної вінтажної шкіри з декоративним синім рядком по контуру. Лаконічний дизайн у поєднанні з функціональною організацією простору робить її зручним аксесуаром для повсякденного використання.&lt;br /&gt;  Завдяки міцним матеріалам та стильним акцентам сумка підкреслює статус власника та стане вдалим варіантом для подарунка.&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Чорний</param>
+        <param name="Страна происхождения ТМ">Украина</param>
+        <param name="Страна производитель">Украина</param>
+        <param name="Особенности сумки">Городской стиль|Деловой стиль</param>
+        <param name="Можно носить">Через плечо</param>
+        <param name="Формат">Вертикальный|Прямоугольный</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Размер">Средние</param>
+        <param name="Бренд">SHVIGEL</param>
+        <param name="Размеры (см)">20х22х4</param>
       </offer>
       <offer id="s1_54111" group_id="113477420" available="true">
         <url>https://sumkioptom.com.ua/stilnaya-i-praktichnaya-muzhskaya-sumka-na-plecho-iz-naturalnoj-gladkoj-kozhi-shvigel-23153-chernyj.html</url>
@@ -21332,7 +21332,7 @@
         <price>2119</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_1177</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/41/23117337565277_+a5f22d5c6a.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/41/53495439255963_+4dd1be09b2.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/41/47019000144369_+f602e35bd2.jpg</picture>
@@ -58698,7 +58698,7 @@
         <price>1155</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/21/78664940206329_+e082d6a989.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/21/39439303718618_+9f08c4dabb.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/21/42291136446366_+41be398b32.jpg</picture>
@@ -59034,7 +59034,7 @@
         <price>1318</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>18</quantity_in_stock>
+        <quantity_in_stock>16</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/33/85226475865469_+158127a53f.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/33/49445349448729_+89bdef0799.jpeg</picture>
         <picture>https://sumkioptom.com.ua/content/images/33/sumka-vertikalnaya-kozhanaya-14994-vintage-chernaya.html-53048110793374_+4ac936b3a6.jpg</picture>
@@ -61455,7 +61455,7 @@
         <price>965</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/38/90735477013636_+825f7388ac.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/38/58177113299225_+5ddd7df161.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/38/84761193913416_+bd7f1362cd.jpg</picture>
@@ -64211,7 +64211,7 @@
         <price>1258</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/25/38653787476047_+392df81cd7.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/25/76551847664165_+080d039768.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/25/54359607889179_+8342a1fb24.jpg</picture>
@@ -64654,7 +64654,7 @@
         <price>1148</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/10/90047165155778_+eabf9295e3.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/10/21985957624853_+b3596f8a7c.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/10/18075648526878_+35f9912bf1.jpg</picture>
@@ -64689,7 +64689,7 @@
         <price>1218</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/11/78288605639150_+9547bdd4b6.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/11/54944775931083_+b052b284dd.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/11/99459843951854_+842b835a5f.jpg</picture>
@@ -64726,7 +64726,7 @@
         <price>1233</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>20</quantity_in_stock>
+        <quantity_in_stock>18</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/12/49349775943128_+78cca75e69.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/12/28645137321196_+2aabb3042b.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/12/60234652302444_+f849bcbdfe.jpg</picture>
