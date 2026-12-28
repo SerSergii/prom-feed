@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-27 20:31">
+<yml_catalog date="2026-12-28 00:55">
   <shop>
     <name>Мій Магазин</name>
     <company>ФОП</company>
@@ -7030,6 +7030,39 @@
         <param name="Цвет">Бордовий</param>
         <param name="Страна происхождения ТМ">Украина</param>
         <param name="Пол">Женский</param>
+        <param name="Страна производитель">Китай</param>
+        <param name="Тип застежки">Молния</param>
+        <param name="Особенности">Для ключей</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">ST Leather</param>
+        <param name="Размеры (см)">16х7х0,5</param>
+      </offer>
+      <offer id="s1_53317" group_id="117092415" available="true">
+        <url>https://sumkioptom.com.ua/universalnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22511-chernyj.html</url>
+        <oldprice>945</oldprice>
+        <price>709</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_37</categoryId>
+        <quantity_in_stock>1</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/18/98099447859931_+ba36fa303c.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/18/38948407593072_+78a2332d0c.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/18/universalnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22511-chernyj.html-82278005830358_+bfad368d9c.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/18/universalnaya-klyuchnitsa-iz-naturalnoj-kozhi-st-leather-22511-chernyj.html-12397348086588_+93f9b911b8.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/18/46874311851773_+603b804b5f.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/18/63045016457048_+ae56f11e26.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/18/37876218672393_+ad35d46fb9.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/18/56695713277323_+0bb7637ccf.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/18/82647311943908_+74b707873c.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/18/74212282904575_+889eeb368d.jpg</picture>
+        <vendorCode>s1_22511</vendorCode>
+        <vendor>ST Leather</vendor>
+        <name>Универсальная ключница из натуральной кожи ST Leather 22511 Черный</name>
+        <description>&lt;p&gt;Материал: натуральная кожа;&lt;br /&gt;  Цвет: черный;&lt;br /&gt;  Размеры (ШхВхГ)см: 16х7х0,5 см;&lt;br /&gt;  Страна производства: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- 2 отделения для ключей;&lt;br /&gt;  - 4 металлических карабина для ключей;&lt;br /&gt;  - 2 металлических кольца на цепочках для ключей;&lt;br /&gt;  - закрывается на молнию.&lt;/p&gt;    &lt;p&gt;Удобная ключница это такой же необходимый аксессуар в нашей сумке как и портмоне, картхолдер или косметичка. А ключница из натуральной кожи это еще и удачное вложение денег, так как прослужит не один год. В данной ключнице можно хранить не только ключи, но и монеты или мелкие предметы.&amp;nbsp;&lt;/p&gt;  </description>
+        <name_ua>Універсальна ключниця із натуральної шкіри ST Leather 22511 Чорний</name_ua>
+        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&lt;br /&gt;  Колір: чорний;&lt;br /&gt;  Розміри (ШхВхГ)см: 16х7х0,5 см;&lt;br /&gt;  Країна виробництва: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- 2 відділення для ключів;&lt;br /&gt;  - 4 металеві карабіни для ключів;&lt;br /&gt;  - 2 металеві кільця на ланцюжках для ключів;&lt;br /&gt;  - Закривається на блискавку.&lt;/p&gt;    &lt;p&gt;Зручна ключниця це такий самий необхідний аксесуар у нашій сумці як і портмоне, картхолдер або косметичка. А ключниця з натуральної шкіри це ще й вдале вкладення грошей, оскільки прослужить не один рік. У цій ключниці можна зберігати не тільки ключі, а й монети чи дрібні предмети.&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Чорний</param>
+        <param name="Страна происхождения ТМ">Украина</param>
+        <param name="Пол">Мужской</param>
         <param name="Страна производитель">Китай</param>
         <param name="Тип застежки">Молния</param>
         <param name="Особенности">Для ключей</param>
@@ -20227,7 +20260,7 @@
         <price>1592</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_37</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
+        <quantity_in_stock>2</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/5/92990752921797_+59ec602d98.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/5/21523731864842_+1c5c82f99f.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/5/15828857912772_+8ed599dbdc.jpg</picture>
@@ -25216,6 +25249,36 @@
         <param name="Размер">Средние</param>
         <param name="Бренд">Tony Perotti</param>
         <param name="Размеры (см)">39x13x7,5</param>
+      </offer>
+      <offer id="s1_54705" group_id="111925421" available="true">
+        <url>https://sumkioptom.com.ua/muzhskoe-portmone-tony-perotti-accademia-1471-nero-90591-chernoe.html</url>
+        <price>4514</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_18</categoryId>
+        <quantity_in_stock>1</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/6/63692086772147_+d479f549c1.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/6/27777430561795_+d11418776a.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/6/91407379223594_+40eee873e1.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/6/90692100470525_+53f2966bc3.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/6/74193866290803_+283be8c351.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/6/54860389585993_+55280f9eb0.jpg</picture>
+        <vendorCode>s1_90591</vendorCode>
+        <vendor>Tony Perotti</vendor>
+        <name>Мужское портмоне Tony Perotti Accademia 1471 nero (90591) Черное</name>
+        <description>&lt;p&gt;&lt;strong&gt;Основные характеристики:&lt;/strong&gt;&lt;br /&gt;  Бренд: Tony Perotti&lt;br /&gt;  Материал: кожа&lt;br /&gt;  Цвет: черный&lt;br /&gt;  Размер: 13 х 9,5 х 3 см&lt;br /&gt;  Коллекция: Accademia&lt;br /&gt;  Форма портмоне: горизонтальная&lt;br /&gt;  Вид застежки: с застежкой&lt;br /&gt;  Наличие монетницы: с монетником&lt;br /&gt;  Фактура кожи портмоне: гладкая&lt;br /&gt;  Особенности портмоне: с отделением для документов, с откидной кишеней&lt;br /&gt;  Количество отделений: два отделения&lt;br /&gt;  Тип портмоне: под сложенную купюру&lt;br /&gt;  Слоты для карт: 6-10 слотов&lt;br /&gt;  Фурнитура: стального цвета&lt;br /&gt;  Страна регистрации бренда: Италия&lt;br /&gt;  Страна производитель товара: Италия&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Преимущества модели:&lt;/strong&gt;&lt;br /&gt;  Изготовлено из натуральной гладкой кожи&lt;br /&gt;  Высокое качество материалов&lt;br /&gt;  Стильный и элегантный дизайн&lt;br /&gt;  Удобная организация отделений&lt;br /&gt;  Компактный размер для удобного ношения&lt;br /&gt;  Упаковано в фирменную коробку и пакет&lt;/p&gt;    &lt;p&gt;Мужское портмоне из натуральной гладкой кожи коллекции Accademia от итальянской компании Tony Perotti является идеальным выбором для современного мужчины. Изготовленное из высококачественной кожи, портмоне имеет стильный вид и приятно на ощупь. Благодаря продуманной организации отделений, вы сможете удобно хранить купюры, монеты и пластиковые карточки.&lt;/p&gt;    &lt;p&gt;Это портмоне станет не только практичным аксессуаром, но и стильным дополнением к вашему образу.&lt;/p&gt;  </description>
+        <name_ua>Чоловіче портмоне Tony Perotti Accademia 1471 nero (90591) Чорне</name_ua>
+        <description_ua>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt;&lt;br /&gt;  Бренд: Tony Perotti&lt;br /&gt;  Матеріал: шкіра&lt;br /&gt;  Колір: чорний&lt;br /&gt;  Розмір: 13 х 9,5 х 3 см&lt;br /&gt;  Колекція: Accademia&lt;br /&gt;  Форма портмоне: горизонтальна&lt;br /&gt;  Вид застібки: із застібкою&lt;br /&gt;  Наявність монетниці: з монетником&lt;br /&gt;  Фактура шкіри портмоне: гладка&lt;br /&gt;  Особливості портмоне: з відділенням для документів, з відкидною кишенею&lt;br /&gt;  Кількість відділень: два відділення&lt;br /&gt;  Тип портмоне: під складену купюру&lt;br /&gt;  Слоти для карт: 6-10 слотів&lt;br /&gt;  Фурнітура: сталевого кольору&lt;br /&gt;  Країна реєстрації бренда: Італія&lt;br /&gt;  Країна виробник товару: Італія&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Переваги моделі:&lt;/strong&gt;&lt;br /&gt;  Виготовлено з натуральної гладкої шкіри&lt;br /&gt;  Висока якість матеріалів&lt;br /&gt;  Стильний та елегантний дизайн&lt;br /&gt;  Зручна організація відділень&lt;br /&gt;  Компактний розмір для зручного носіння&lt;br /&gt;  Упаковане у фірмову коробку та пакет&lt;/p&gt;    &lt;p&gt;Чоловіче портмоне з натуральної гладкої шкіри колекції Accademia від італійської компанії Tony Perotti є ідеальним вибором для сучасного чоловіка. Виготовлене з високоякісної шкіри, портмоне має стильний вигляд та приємний на дотик. Завдяки продуманій організації відділень, ви зможете зручно зберігати купюри, монети та пластикові картки.&lt;/p&gt;    &lt;p&gt;Це портмоне стане не лише практичним аксесуаром, а й стильним доповненням до вашого образу.&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Чорний</param>
+        <param name="Пол">Мужской</param>
+        <param name="Страна происхождения ТМ">Италия</param>
+        <param name="Страна производитель">Италия</param>
+        <param name="Особенности кошелька">молодежные</param>
+        <param name="Тип застежки">Кнопка</param>
+        <param name="Формат">Горизонтальный</param>
+        <param name="Размер">Средние</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">Tony Perotti</param>
+        <param name="Размеры (см)">13 х 9,5 х 3</param>
       </offer>
       <offer id="s1_54444" group_id="113541420" available="true">
         <url>https://sumkioptom.com.ua/muzhskaya-sumka-iz-naturalnoj-kozhi-tony-perotti-new-contatto-6036-38-90628-temno-sinyaya.html</url>
@@ -32856,36 +32919,6 @@
         <param name="Материал">Натуральная кожа</param>
         <param name="Бренд">Tony Perotti</param>
         <param name="Размеры (см)">11,5 x 9 x 2,5</param>
-      </offer>
-      <offer id="s1_54705" group_id="111925421" available="true">
-        <url>https://sumkioptom.com.ua/muzhskoe-portmone-tony-perotti-accademia-1471-nero-90591-chernoe.html</url>
-        <price>4514</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_18</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/6/63692086772147_+d479f549c1.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/6/27777430561795_+d11418776a.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/6/91407379223594_+40eee873e1.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/6/90692100470525_+53f2966bc3.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/6/74193866290803_+283be8c351.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/6/54860389585993_+55280f9eb0.jpg</picture>
-        <vendorCode>s1_90591</vendorCode>
-        <vendor>Tony Perotti</vendor>
-        <name>Мужское портмоне Tony Perotti Accademia 1471 nero (90591) Черное</name>
-        <description>&lt;p&gt;&lt;strong&gt;Основные характеристики:&lt;/strong&gt;&lt;br /&gt;  Бренд: Tony Perotti&lt;br /&gt;  Материал: кожа&lt;br /&gt;  Цвет: черный&lt;br /&gt;  Размер: 13 х 9,5 х 3 см&lt;br /&gt;  Коллекция: Accademia&lt;br /&gt;  Форма портмоне: горизонтальная&lt;br /&gt;  Вид застежки: с застежкой&lt;br /&gt;  Наличие монетницы: с монетником&lt;br /&gt;  Фактура кожи портмоне: гладкая&lt;br /&gt;  Особенности портмоне: с отделением для документов, с откидной кишеней&lt;br /&gt;  Количество отделений: два отделения&lt;br /&gt;  Тип портмоне: под сложенную купюру&lt;br /&gt;  Слоты для карт: 6-10 слотов&lt;br /&gt;  Фурнитура: стального цвета&lt;br /&gt;  Страна регистрации бренда: Италия&lt;br /&gt;  Страна производитель товара: Италия&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Преимущества модели:&lt;/strong&gt;&lt;br /&gt;  Изготовлено из натуральной гладкой кожи&lt;br /&gt;  Высокое качество материалов&lt;br /&gt;  Стильный и элегантный дизайн&lt;br /&gt;  Удобная организация отделений&lt;br /&gt;  Компактный размер для удобного ношения&lt;br /&gt;  Упаковано в фирменную коробку и пакет&lt;/p&gt;    &lt;p&gt;Мужское портмоне из натуральной гладкой кожи коллекции Accademia от итальянской компании Tony Perotti является идеальным выбором для современного мужчины. Изготовленное из высококачественной кожи, портмоне имеет стильный вид и приятно на ощупь. Благодаря продуманной организации отделений, вы сможете удобно хранить купюры, монеты и пластиковые карточки.&lt;/p&gt;    &lt;p&gt;Это портмоне станет не только практичным аксессуаром, но и стильным дополнением к вашему образу.&lt;/p&gt;  </description>
-        <name_ua>Чоловіче портмоне Tony Perotti Accademia 1471 nero (90591) Чорне</name_ua>
-        <description_ua>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt;&lt;br /&gt;  Бренд: Tony Perotti&lt;br /&gt;  Матеріал: шкіра&lt;br /&gt;  Колір: чорний&lt;br /&gt;  Розмір: 13 х 9,5 х 3 см&lt;br /&gt;  Колекція: Accademia&lt;br /&gt;  Форма портмоне: горизонтальна&lt;br /&gt;  Вид застібки: із застібкою&lt;br /&gt;  Наявність монетниці: з монетником&lt;br /&gt;  Фактура шкіри портмоне: гладка&lt;br /&gt;  Особливості портмоне: з відділенням для документів, з відкидною кишенею&lt;br /&gt;  Кількість відділень: два відділення&lt;br /&gt;  Тип портмоне: під складену купюру&lt;br /&gt;  Слоти для карт: 6-10 слотів&lt;br /&gt;  Фурнітура: сталевого кольору&lt;br /&gt;  Країна реєстрації бренда: Італія&lt;br /&gt;  Країна виробник товару: Італія&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Переваги моделі:&lt;/strong&gt;&lt;br /&gt;  Виготовлено з натуральної гладкої шкіри&lt;br /&gt;  Висока якість матеріалів&lt;br /&gt;  Стильний та елегантний дизайн&lt;br /&gt;  Зручна організація відділень&lt;br /&gt;  Компактний розмір для зручного носіння&lt;br /&gt;  Упаковане у фірмову коробку та пакет&lt;/p&gt;    &lt;p&gt;Чоловіче портмоне з натуральної гладкої шкіри колекції Accademia від італійської компанії Tony Perotti є ідеальним вибором для сучасного чоловіка. Виготовлене з високоякісної шкіри, портмоне має стильний вигляд та приємний на дотик. Завдяки продуманій організації відділень, ви зможете зручно зберігати купюри, монети та пластикові картки.&lt;/p&gt;    &lt;p&gt;Це портмоне стане не лише практичним аксесуаром, а й стильним доповненням до вашого образу.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Пол">Мужской</param>
-        <param name="Страна происхождения ТМ">Италия</param>
-        <param name="Страна производитель">Италия</param>
-        <param name="Особенности кошелька">молодежные</param>
-        <param name="Тип застежки">Кнопка</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Размер">Средние</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">Tony Perotti</param>
-        <param name="Размеры (см)">13 х 9,5 х 3</param>
       </offer>
       <offer id="s1_54707" group_id="111927421" available="true">
         <url>https://sumkioptom.com.ua/muzhskoe-portmone-tony-perotti-accademia-1693-moro-90593-korichnevoe.html</url>
@@ -50376,6 +50409,7 @@
         <param name="Размер">Средние</param>
         <param name="Бренд">Vintage</param>
         <param name="Размеры (см)">20х23х7</param>
+        <param name="Иконки">BESTSELLER</param>
       </offer>
       <offer id="s1_51995" group_id="112553420" available="true">
         <url>https://sumkioptom.com.ua/sumka-muzhskaya-cherez-plecho-iz-naturalnoj-vintazhnoj-kozhi-21285-vintage-korichnevaya.html</url>
@@ -50497,7 +50531,7 @@
         <price>5236</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/6/51220989132636_+fdc7f6be5f.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/6/91988212215062_+5fa08d8610.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/6/90467979495602_+ff76ef77ed.jpg</picture>
@@ -61614,7 +61648,7 @@
         <param name="Размер">Средние</param>
         <param name="Бренд">Vintage</param>
         <param name="Размеры (см)">16х30х5</param>
-        <param name="Иконки">TopPrice</param>
+        <param name="Иконки">BESTSELLER|TopPrice</param>
       </offer>
       <offer id="s1_52013" group_id="112571420" available="true">
         <url>https://sumkioptom.com.ua/stilnaya-muzhskaya-sumka-iz-naturalnoj-zernistoj-kozhi-21398-vintage-chernaya.html</url>
