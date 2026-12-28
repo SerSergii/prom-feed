@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-28 00:55">
+<yml_catalog date="2026-12-28 05:03">
   <shop>
     <name>Мій Магазин</name>
     <company>ФОП</company>
@@ -17084,7 +17084,7 @@
         <price>3488</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_18</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
+        <quantity_in_stock>1</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/47/41720926873941_+892a715df4.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/47/99301578149580_+6b814a12d7.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/47/42279828140740_+5a8000fd50.jpg</picture>
@@ -50531,7 +50531,7 @@
         <price>5236</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_62</categoryId>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>5</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/6/51220989132636_+fdc7f6be5f.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/6/91988212215062_+5fa08d8610.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/6/90467979495602_+ff76ef77ed.jpg</picture>
