@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-29 20:40">
+<yml_catalog date="2026-12-30 00:50">
   <shop>
     <name>Мій Магазин</name>
     <company>ФОП</company>
@@ -10617,6 +10617,39 @@
         <param name="Материал">Натуральная кожа</param>
         <param name="Бренд">GRANDE PELLE</param>
         <param name="Размеры (см)">23х10,5х7,5</param>
+      </offer>
+      <offer id="s1_50413" group_id="15825422" available="true">
+        <url>https://sumkioptom.com.ua/remen-klassika-muzhskoj-vintage-20382-chernyj.html</url>
+        <oldprice>1201</oldprice>
+        <price>853</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_42</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/14/24494042192171_+f529b92b7d.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/14/84588758101121_+6b8b994e41.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/14/71058955771543_+9e82ee0be5.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/14/14688905901383_+9594a01670.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/14/71227863146729_+7582f3f256.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/14/55679072180915_+1375be2e27.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/14/44348583711648_+7ec360f7ad.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/14/28252246737573_+85bac04a69.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/14/28592266909013_+779a1fe1cb.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/14/67593090910625_+35606de5c5.jpeg</picture>
+        <vendorCode>s1_20382</vendorCode>
+        <vendor>Vintage</vendor>
+        <name>Ремень классика мужской Vintage 20382 Черный</name>
+        <description>&lt;p&gt;Материал: натуральная кожа высокого качества;&lt;br /&gt;  Размер: ширина 3,4 см;&lt;br /&gt;  Цвет: черный;&lt;br /&gt;  Длина: 120 см (при необходимости регулируется в меньшую сторону).&lt;/p&gt;    &lt;p&gt;Кожаный ремень - must have для любого мужчины. Ремень выполнен из плотной натуральной кожи высокого качества. Дополнен ремень классической затемненной пряжкой. Классический черный цвет подойдет под любую обувь и аксессуары. Модель очень универсальная. Пряжка ремешка выполнена из крепкого металла. Дизайн ремня продуман с учетом всех модных тенденций и новинок этого сезона. Классический ремень в черном цвете всегда останется в тренде. Рекомендуем вам кожаный ремень как для себя, так и в качестве подарка близкому мужчине.&lt;/p&gt;  </description>
+        <name_ua>Ремінь класика чоловічий Vintage 20382 Чорний</name_ua>
+        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра високої якості;&lt;br /&gt;  Розмір: ширина 3,4 см;&lt;br /&gt;  Колір чорний;&lt;br /&gt;  Довжина: 120 см (при необхідності регулюється в меншу сторону).&lt;/p&gt;    &lt;p&gt;Шкіряний ремінь - must have для будь-якого чоловіка. Ремінь виконаний з щільної натуральної шкіри високої якості. Доповнено ремінь класичною затемненою пряжкою. Класичний чорний колір підійде під будь-яке взуття та аксесуари. Модель дуже універсальна. Пряжка ремінця виконана з міцного металу. Дизайн ременя продуманий з урахуванням всіх модних тенденцій і новинок цього сезону. Класичний ремінь в чорному кольорі завжди залишиться в тренді. Рекомендуємо вам шкіряний ремінь як для себе, так і в якості подарунка близькій людині.&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Чорний</param>
+        <param name="Пол">Мужской</param>
+        <param name="Страна происхождения ТМ">Украина</param>
+        <param name="Страна производитель">Китай</param>
+        <param name="Тип пряжки">Классическая</param>
+        <param name="Тип ремня">Брючный</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">Vintage</param>
+        <param name="Размеры (см)">115х3,4</param>
       </offer>
       <offer id="s1_50414" group_id="15826422" available="true">
         <url>https://sumkioptom.com.ua/remen-s-dyrkami-muzhskoj-vintage-20381-korichnevyj.html</url>
@@ -23703,38 +23736,6 @@
         <param name="Бренд">Tony Perotti</param>
         <param name="Размеры (см)">39x28x1</param>
       </offer>
-      <offer id="s1_54716" group_id="111936421" available="true">
-        <url>https://sumkioptom.com.ua/muzhskoe-portmone-tony-perotti-italico-3645-nero-90608-chernoe.html</url>
-        <price>4080</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_18</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/17/83673789631177_+2a1664359c.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/17/92964206141819_+a47235334c.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/17/78240168258536_+491473a162.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/17/33171261396828_+62c951448b.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/17/97503561648313_+ca84404112.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/17/62681035269984_+dd59a3b178.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/17/24156657791385_+152077050c.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/17/66508293247088_+24f9a8dd92.jpg</picture>
-        <vendorCode>s1_90608</vendorCode>
-        <vendor>Tony Perotti</vendor>
-        <name>Мужское портмоне Tony Perotti Italico 3645 nero (90608) Черное</name>
-        <description>&lt;p&gt;&lt;strong&gt;Основные характеристики:&lt;/strong&gt;&lt;br /&gt; Бренд: Tony Perotti&lt;br /&gt; Материал: кожа&lt;br /&gt; Цвет: черный&lt;br /&gt; Размер: 12 х 9.5 см&lt;br /&gt; Форма: горизонтальная&lt;br /&gt; Вид застежки: с застежкой&lt;br /&gt; Наличие монетницы: с монетником&lt;br /&gt; Фактура: гладкая&lt;br /&gt; Количество отделений: два отделения&lt;br /&gt; Слоты для карт: 2-5 слотов&lt;br /&gt; Фурнитура: стального или бронзового цвета&lt;br /&gt; Страна регистрации бренда: Италия&lt;br /&gt; Страна производитель товара: Италия&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Преимущества модели:&lt;/strong&gt;&lt;br /&gt; Стильный дизайн, подходящий для любого случая&lt;br /&gt; Изготовлено из натуральной кожи, что обеспечивает долговечность&lt;br /&gt; Компактный размер, удобный для ношения&lt;br /&gt; Наличие монетницы для удобства хранения мелочи&lt;br /&gt; Высокое качество фурнитуры, подчеркивающее элегантность&lt;/p&gt; &lt;p&gt;Мужское портмоне Tony Perotti Italico 3645 nero &amp;ndash; это идеальное сочетание стиля и функциональности. Благодаря своей компактной форме и продуманной структуре, оно позволяет удобно хранить деньги и карточки. Изготовленное из натуральной гладкой кожи, портмоне отличается высоким качеством и элегантным видом.&lt;/p&gt; &lt;p&gt;Это портмоне станет отличным выбором для тех, кто ценит стиль и практичность в каждом дне.&lt;/p&gt;</description>
-        <name_ua>Чоловіче портмоне Tony Perotti Italico 3645 nero (90608) Чорне</name_ua>
-        <description_ua>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt;&lt;br /&gt; Бренд: Tony Perotti&lt;br /&gt; Матеріал: шкіра&lt;br /&gt; Колір: чорний&lt;br /&gt; Розмір: 12 х 9.5 см&lt;br /&gt; Форма: горизонтальна&lt;br /&gt; Вид застібки: із застібкою&lt;br /&gt; Наявність монетниці: з монетником&lt;br /&gt; Фактура: гладка&lt;br /&gt; Кількість відділень: два відділення&lt;br /&gt; Слоти для карт: 2-5 слотів&lt;br /&gt; Фурнітура: сталевого або бронзового кольору&lt;br /&gt; Країна реєстрації бренда: Італія&lt;br /&gt; Країна виробник товару: Італія&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Переваги моделі:&lt;/strong&gt;&lt;br /&gt; Стильний дизайн, що підходить для будь-якого випадку&lt;br /&gt; Виготовлене з натуральної шкіри, що забезпечує довговічність&lt;br /&gt; Компактний розмір, зручний для носіння&lt;br /&gt; Наявність монетниці для зручності зберігання дрібниці&lt;br /&gt; Висока якість фурнітури, що підкреслює елегантність&lt;/p&gt; &lt;p&gt;Чоловіче портмоне Tony Perotti Italico 3645 nero &amp;ndash; це ідеальне поєднання стилю та функціональності. Завдяки своїй компактній формі та продуманій структурі, воно дозволяє зручно зберігати гроші та картки. Виготовлене з натуральної гладкої шкіри, портмоне відрізняється високою якістю та елегантним виглядом.&lt;/p&gt; &lt;p&gt;Це портмоне стане відмінним вибором для тих, хто цінує стиль та практичність у кожному дні.&lt;/p&gt;</description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Пол">Мужской</param>
-        <param name="Страна происхождения ТМ">Италия</param>
-        <param name="Страна производитель">Италия</param>
-        <param name="Особенности кошелька">с монетницей</param>
-        <param name="Тип застежки">Молния</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Размер">Средние</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">Tony Perotti</param>
-        <param name="Размеры (см)">12x9.5</param>
-      </offer>
       <offer id="s1_54407" group_id="113504420" available="true">
         <url>https://sumkioptom.com.ua/muzhskaya-kozhanaya-papka-tony-perotti-italico-8017l-90054-konyachnaya.html</url>
         <price>7594</price>
@@ -32660,6 +32661,38 @@
         <param name="Бренд">Tony Perotti</param>
         <param name="Размеры (см)">11x9x1,5</param>
       </offer>
+      <offer id="s1_54716" group_id="111936421" available="true">
+        <url>https://sumkioptom.com.ua/muzhskoe-portmone-tony-perotti-italico-3645-nero-90608-chernoe.html</url>
+        <price>4080</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_18</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/17/83673789631177_+2a1664359c.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/17/92964206141819_+a47235334c.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/17/78240168258536_+491473a162.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/17/33171261396828_+62c951448b.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/17/97503561648313_+ca84404112.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/17/62681035269984_+dd59a3b178.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/17/24156657791385_+152077050c.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/17/66508293247088_+24f9a8dd92.jpg</picture>
+        <vendorCode>s1_90608</vendorCode>
+        <vendor>Tony Perotti</vendor>
+        <name>Мужское портмоне Tony Perotti Italico 3645 nero (90608) Черное</name>
+        <description>&lt;p&gt;&lt;strong&gt;Основные характеристики:&lt;/strong&gt;&lt;br /&gt; Бренд: Tony Perotti&lt;br /&gt; Материал: кожа&lt;br /&gt; Цвет: черный&lt;br /&gt; Размер: 12 х 9.5 см&lt;br /&gt; Форма: горизонтальная&lt;br /&gt; Вид застежки: с застежкой&lt;br /&gt; Наличие монетницы: с монетником&lt;br /&gt; Фактура: гладкая&lt;br /&gt; Количество отделений: два отделения&lt;br /&gt; Слоты для карт: 2-5 слотов&lt;br /&gt; Фурнитура: стального или бронзового цвета&lt;br /&gt; Страна регистрации бренда: Италия&lt;br /&gt; Страна производитель товара: Италия&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Преимущества модели:&lt;/strong&gt;&lt;br /&gt; Стильный дизайн, подходящий для любого случая&lt;br /&gt; Изготовлено из натуральной кожи, что обеспечивает долговечность&lt;br /&gt; Компактный размер, удобный для ношения&lt;br /&gt; Наличие монетницы для удобства хранения мелочи&lt;br /&gt; Высокое качество фурнитуры, подчеркивающее элегантность&lt;/p&gt; &lt;p&gt;Мужское портмоне Tony Perotti Italico 3645 nero &amp;ndash; это идеальное сочетание стиля и функциональности. Благодаря своей компактной форме и продуманной структуре, оно позволяет удобно хранить деньги и карточки. Изготовленное из натуральной гладкой кожи, портмоне отличается высоким качеством и элегантным видом.&lt;/p&gt; &lt;p&gt;Это портмоне станет отличным выбором для тех, кто ценит стиль и практичность в каждом дне.&lt;/p&gt;</description>
+        <name_ua>Чоловіче портмоне Tony Perotti Italico 3645 nero (90608) Чорне</name_ua>
+        <description_ua>&lt;p&gt;&lt;strong&gt;Основні характеристики:&lt;/strong&gt;&lt;br /&gt; Бренд: Tony Perotti&lt;br /&gt; Матеріал: шкіра&lt;br /&gt; Колір: чорний&lt;br /&gt; Розмір: 12 х 9.5 см&lt;br /&gt; Форма: горизонтальна&lt;br /&gt; Вид застібки: із застібкою&lt;br /&gt; Наявність монетниці: з монетником&lt;br /&gt; Фактура: гладка&lt;br /&gt; Кількість відділень: два відділення&lt;br /&gt; Слоти для карт: 2-5 слотів&lt;br /&gt; Фурнітура: сталевого або бронзового кольору&lt;br /&gt; Країна реєстрації бренда: Італія&lt;br /&gt; Країна виробник товару: Італія&lt;/p&gt; &lt;p&gt;&lt;strong&gt;Переваги моделі:&lt;/strong&gt;&lt;br /&gt; Стильний дизайн, що підходить для будь-якого випадку&lt;br /&gt; Виготовлене з натуральної шкіри, що забезпечує довговічність&lt;br /&gt; Компактний розмір, зручний для носіння&lt;br /&gt; Наявність монетниці для зручності зберігання дрібниці&lt;br /&gt; Висока якість фурнітури, що підкреслює елегантність&lt;/p&gt; &lt;p&gt;Чоловіче портмоне Tony Perotti Italico 3645 nero &amp;ndash; це ідеальне поєднання стилю та функціональності. Завдяки своїй компактній формі та продуманій структурі, воно дозволяє зручно зберігати гроші та картки. Виготовлене з натуральної гладкої шкіри, портмоне відрізняється високою якістю та елегантним виглядом.&lt;/p&gt; &lt;p&gt;Це портмоне стане відмінним вибором для тих, хто цінує стиль та практичність у кожному дні.&lt;/p&gt;</description_ua>
+        <param name="Цвет">Чорний</param>
+        <param name="Пол">Мужской</param>
+        <param name="Страна происхождения ТМ">Италия</param>
+        <param name="Страна производитель">Италия</param>
+        <param name="Особенности кошелька">с монетницей</param>
+        <param name="Тип застежки">Молния</param>
+        <param name="Формат">Горизонтальный</param>
+        <param name="Размер">Средние</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">Tony Perotti</param>
+        <param name="Размеры (см)">12x9.5</param>
+      </offer>
       <offer id="s1_54717" group_id="111937421" available="true">
         <url>https://sumkioptom.com.ua/muzhskoe-portmone-tony-perotti-italico-3645-moro-90609-korichnevoe.html</url>
         <price>4080</price>
@@ -39317,40 +39350,6 @@
         <param name="Тип кошелька">портмоне|двойного сложения</param>
         <param name="Иконки">Новинка</param>
       </offer>
-      <offer id="s1_54953" group_id="112057421" available="true">
-        <url>https://sumkioptom.com.ua/praktichnyj-koshelek-s-monetnitsej-iz-naturalnoj-kozhi-tony-perotti-210551-1165-navy-sinij.html</url>
-        <price>1961</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_18</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/4/83387540772813_+48c983f338.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/19338002155160_+b3633f5524.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/29462273578566_+e3c814b09b.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/95131594583500_+709037d95b.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/32341193952168_+0fd6fb2f10.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/67351399083490_+c8d94109b8.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/39494352555174_+63093cf3ab.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/4/62222269415795_+72ade7adf9.jpg</picture>
-        <vendorCode>s1_21055_1</vendorCode>
-        <vendor>Tony Perotti</vendor>
-        <name>Практичный кошелек с монетницей из натуральной кожи Tony Perotti 21055_1 (1165 navy) Синий</name>
-        <description>&lt;p&gt;&lt;strong&gt;Материал:&lt;/strong&gt; натуральная кожа&lt;br /&gt;&lt;strong&gt;Цвет:&lt;/strong&gt; синий&lt;br /&gt;&lt;strong&gt;Размер:&lt;/strong&gt; 9 10,5 см&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;br /&gt;&lt;strong&gt;Коллекция:&lt;/strong&gt; Viasorte&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 1165&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;- Изготовлен из натуральной кожи.&lt;br /&gt;- Монетница с клапаном/хлястиком закрывается на кнопку.&lt;/p&gt;&lt;p&gt;Кошелек Tony Perotti Viasorte подойдет тем, кто пользуется наличными и ищет модель с монетницей. Клапан/хлястик на кнопке удерживает ее закрытой.&lt;/p&gt;</description>
-        <name_ua>Практичний гаманець з монетницею з натуральної шкіри Tony Perotti 21055_1 (1165 navy) Синій</name_ua>
-        <description_ua>&lt;p&gt;&lt;strong&gt;Матеріал:&lt;/strong&gt; натуральна шкіра&lt;br /&gt;&lt;strong&gt;Колір:&lt;/strong&gt; синій&lt;br /&gt;&lt;strong&gt;Розмір:&lt;/strong&gt; 9 10,5 см&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;br /&gt;&lt;strong&gt;Колекція:&lt;/strong&gt; Viasorte&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 1165&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;br /&gt;- Виготовлений з натуральної шкіри.&lt;br /&gt;- Монетниця з клапаном/хлястиком закривається на кнопку.&lt;/p&gt;&lt;p&gt;Гаманець Tony Perotti Viasorte підійде тим, хто користується готівкою та шукає модель з монетницею. Клапан/хлястик на кнопці утримує її закритою.&lt;/p&gt;</description_ua>
-        <param name="Цвет">Синій</param>
-        <param name="Пол">Мужской</param>
-        <param name="Страна происхождения ТМ">Италия</param>
-        <param name="Страна производитель">Италия</param>
-        <param name="Особенности кошелька">с монетницей</param>
-        <param name="Тип застежки">Кнопка</param>
-        <param name="Формат">Вертикальный</param>
-        <param name="Размер">Средние</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">Tony Perotti</param>
-        <param name="Размеры (см)">9х10,5</param>
-        <param name="Тип кошелька">портмоне|двойного сложения</param>
-        <param name="Иконки">Новинка</param>
-      </offer>
       <offer id="s1_47024" group_id="111025420" available="true">
         <url>https://sumkioptom.com.ua/delovaya-muzhskaya-sumka-kozhanaya-vintage-14789-korichnevaya.html</url>
         <oldprice>3289</oldprice>
@@ -45404,39 +45403,6 @@
         <param name="Страна происхождения ТМ">Украина</param>
         <param name="Страна производитель">Китай</param>
         <param name="Тип пряжки">Автомат</param>
-        <param name="Тип ремня">Брючный</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">Vintage</param>
-        <param name="Размеры (см)">115х3,4</param>
-      </offer>
-      <offer id="s1_50413" group_id="15825422" available="true">
-        <url>https://sumkioptom.com.ua/remen-klassika-muzhskoj-vintage-20382-chernyj.html</url>
-        <oldprice>1201</oldprice>
-        <price>853</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_42</categoryId>
-        <quantity_in_stock>3</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/14/24494042192171_+f529b92b7d.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/14/84588758101121_+6b8b994e41.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/14/71058955771543_+9e82ee0be5.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/14/14688905901383_+9594a01670.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/14/71227863146729_+7582f3f256.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/14/55679072180915_+1375be2e27.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/14/44348583711648_+7ec360f7ad.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/14/28252246737573_+85bac04a69.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/14/28592266909013_+779a1fe1cb.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/14/67593090910625_+35606de5c5.jpeg</picture>
-        <vendorCode>s1_20382</vendorCode>
-        <vendor>Vintage</vendor>
-        <name>Ремень классика мужской Vintage 20382 Черный</name>
-        <description>&lt;p&gt;Материал: натуральная кожа высокого качества;&lt;br /&gt;  Размер: ширина 3,4 см;&lt;br /&gt;  Цвет: черный;&lt;br /&gt;  Длина: 120 см (при необходимости регулируется в меньшую сторону).&lt;/p&gt;    &lt;p&gt;Кожаный ремень - must have для любого мужчины. Ремень выполнен из плотной натуральной кожи высокого качества. Дополнен ремень классической затемненной пряжкой. Классический черный цвет подойдет под любую обувь и аксессуары. Модель очень универсальная. Пряжка ремешка выполнена из крепкого металла. Дизайн ремня продуман с учетом всех модных тенденций и новинок этого сезона. Классический ремень в черном цвете всегда останется в тренде. Рекомендуем вам кожаный ремень как для себя, так и в качестве подарка близкому мужчине.&lt;/p&gt;  </description>
-        <name_ua>Ремінь класика чоловічий Vintage 20382 Чорний</name_ua>
-        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра високої якості;&lt;br /&gt;  Розмір: ширина 3,4 см;&lt;br /&gt;  Колір чорний;&lt;br /&gt;  Довжина: 120 см (при необхідності регулюється в меншу сторону).&lt;/p&gt;    &lt;p&gt;Шкіряний ремінь - must have для будь-якого чоловіка. Ремінь виконаний з щільної натуральної шкіри високої якості. Доповнено ремінь класичною затемненою пряжкою. Класичний чорний колір підійде під будь-яке взуття та аксесуари. Модель дуже універсальна. Пряжка ремінця виконана з міцного металу. Дизайн ременя продуманий з урахуванням всіх модних тенденцій і новинок цього сезону. Класичний ремінь в чорному кольорі завжди залишиться в тренді. Рекомендуємо вам шкіряний ремінь як для себе, так і в якості подарунка близькій людині.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Пол">Мужской</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Тип пряжки">Классическая</param>
         <param name="Тип ремня">Брючный</param>
         <param name="Материал">Натуральная кожа</param>
         <param name="Бренд">Vintage</param>
@@ -52166,6 +52132,40 @@
         <param name="Бренд">Vintage</param>
         <param name="Раздел">Кожаные женские сумки</param>
         <param name="Размеры (см)">22х13х6,5</param>
+      </offer>
+      <offer id="s1_54953" group_id="112057421" available="true">
+        <url>https://sumkioptom.com.ua/praktichnyj-koshelek-s-monetnitsej-iz-naturalnoj-kozhi-tony-perotti-210551-1165-navy-sinij.html</url>
+        <price>1961</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_18</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/4/83387540772813_+48c983f338.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/4/19338002155160_+b3633f5524.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/4/29462273578566_+e3c814b09b.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/4/95131594583500_+709037d95b.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/4/32341193952168_+0fd6fb2f10.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/4/67351399083490_+c8d94109b8.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/4/39494352555174_+63093cf3ab.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/4/62222269415795_+72ade7adf9.jpg</picture>
+        <vendorCode>s1_21055_1</vendorCode>
+        <vendor>Tony Perotti</vendor>
+        <name>Практичный кошелек с монетницей из натуральной кожи Tony Perotti 21055_1 (1165 navy) Синий</name>
+        <description>&lt;p&gt;&lt;strong&gt;Материал:&lt;/strong&gt; натуральная кожа&lt;br /&gt;&lt;strong&gt;Цвет:&lt;/strong&gt; синий&lt;br /&gt;&lt;strong&gt;Размер:&lt;/strong&gt; 9 10,5 см&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;br /&gt;&lt;strong&gt;Коллекция:&lt;/strong&gt; Viasorte&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 1165&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;- Изготовлен из натуральной кожи.&lt;br /&gt;- Монетница с клапаном/хлястиком закрывается на кнопку.&lt;/p&gt;&lt;p&gt;Кошелек Tony Perotti Viasorte подойдет тем, кто пользуется наличными и ищет модель с монетницей. Клапан/хлястик на кнопке удерживает ее закрытой.&lt;/p&gt;</description>
+        <name_ua>Практичний гаманець з монетницею з натуральної шкіри Tony Perotti 21055_1 (1165 navy) Синій</name_ua>
+        <description_ua>&lt;p&gt;&lt;strong&gt;Матеріал:&lt;/strong&gt; натуральна шкіра&lt;br /&gt;&lt;strong&gt;Колір:&lt;/strong&gt; синій&lt;br /&gt;&lt;strong&gt;Розмір:&lt;/strong&gt; 9 10,5 см&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;br /&gt;&lt;strong&gt;Колекція:&lt;/strong&gt; Viasorte&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 1165&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;br /&gt;- Виготовлений з натуральної шкіри.&lt;br /&gt;- Монетниця з клапаном/хлястиком закривається на кнопку.&lt;/p&gt;&lt;p&gt;Гаманець Tony Perotti Viasorte підійде тим, хто користується готівкою та шукає модель з монетницею. Клапан/хлястик на кнопці утримує її закритою.&lt;/p&gt;</description_ua>
+        <param name="Цвет">Синій</param>
+        <param name="Пол">Мужской</param>
+        <param name="Страна происхождения ТМ">Италия</param>
+        <param name="Страна производитель">Италия</param>
+        <param name="Особенности кошелька">с монетницей</param>
+        <param name="Тип застежки">Кнопка</param>
+        <param name="Формат">Вертикальный</param>
+        <param name="Размер">Средние</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">Tony Perotti</param>
+        <param name="Размеры (см)">9х10,5</param>
+        <param name="Тип кошелька">портмоне|двойного сложения</param>
+        <param name="Иконки">Новинка</param>
       </offer>
       <offer id="s1_54954" group_id="112058421" available="true">
         <url>https://sumkioptom.com.ua/muzhskoj-koshelek-na-knopke-iz-glyantsevoj-naturalnoj-kozhi-tony-perotti-210561-1165-nero-chernyj.html</url>
@@ -59118,7 +59118,7 @@
         <param name="Размер">Маленький</param>
         <param name="Бренд">Vintage</param>
         <param name="Размеры (см)">11,5х18,5х4</param>
-        <param name="Иконки">BESTSELLER|TopPrice</param>
+        <param name="Иконки">TopPrice</param>
       </offer>
       <offer id="s1_50801" group_id="116810415" available="true">
         <url>https://sumkioptom.com.ua/kozhanaya-oblozhka-dlya-pensionnogo-udostovereniya-grande-pelle-11506-chernyj.html</url>
