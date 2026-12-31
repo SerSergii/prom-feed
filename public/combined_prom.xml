@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-31 16:45">
+<yml_catalog date="2026-12-31 20:36">
   <shop>
     <name>Мій Магазин</name>
     <company>ФОП</company>
@@ -715,6 +715,44 @@
         <param name="Бренд">Vintage</param>
         <param name="Размеры (см)">17х33,5х7</param>
         <param name="Иконки">TopPrice</param>
+      </offer>
+      <offer id="s1_47254" group_id="111255420" available="true">
+        <url>https://sumkioptom.com.ua/sumka-muzhskaya-pod-noutbuk-vintage-14669-korichnevaya.html</url>
+        <oldprice>3165</oldprice>
+        <price>2627</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_62</categoryId>
+        <quantity_in_stock>1</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/5/56524323893539_+3e2603e072.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/16325696074981_+dfbd7f65cb.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/13654084334186_+6edd7e8169.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/sumka-muzhskaya-pod-noutbuk-vintage-14669-korichnevaya.html-22406433853558_+52fe737e35.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/sumka-muzhskaya-pod-noutbuk-vintage-14669-korichnevaya.html-70981710604338_+bdccac8fbb.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/28492212036615_+1ec1c7aaa7.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/13978269579775_+05a0014329.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/81862915836740_+566d4ac748.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/80713211319204_+4cf52da318.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/24396665273764_+5b66ce174e.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/44820946895822_+aebf0066c0.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/24144291558661_+a6d1867ea6.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/5/14557721396268_+700f6d2af9.jpeg</picture>
+        <vendorCode>s1_14669</vendorCode>
+        <vendor>Vintage</vendor>
+        <name>Сумка мужская под ноутбук Vintage 14669 Коричневая</name>
+        <description>&lt;p&gt;Материал: натуральная кожа высокого качества.&lt;br /&gt;  Цвет: коричневый.&lt;br /&gt;  Размеры (ШхВхГ, см): 40х29,5х7 см.&lt;br /&gt;  Страна производитель: Китай.&lt;br /&gt;  Бренд: Vintage.&lt;br /&gt;  &lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;  - основное отделение на молнии;&lt;br /&gt;  - потайной карман на молнии;&lt;br /&gt;  - карман на липучке для ноутбука;&lt;br /&gt;  - два открытых накладных кармана;&lt;br /&gt;  - на тыльной стороне карман на молнии;&lt;br /&gt;  - 2 кармана на лицевой стороне на молнии;&lt;br /&gt;  - текстильный ремешок с кожаной вставкой на плечо (съемный);&lt;/p&gt;    &lt;p&gt;Стильная сумка для деловых мужчин. Подчеркнет ваш статус в обществе и отменное чувство стиля. Аксессуар прекрасно впишется в ваш деловой стиль. В сумке спокойно можно носить ноутбук и документы. Удобно носится как в руках, так и на плече с помощью текстильной ручки. Дизайн аксессуара изготовлен в классическом стиле. Модель прошита рыжей нитью и дополнена золотистой фурнитурой. Будет отличным подарком для любого мужчины. Покупая такую сумку, вы будете удивлены, как она приятно носится. Аксессуар упакован в тканевой чехол.&amp;nbsp;&lt;/p&gt;  </description>
+        <name_ua>Сумка чоловіча під ноутбук Vintage 14669 Коричнева</name_ua>
+        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра високої якості.&lt;br /&gt;  Колір: коричневий.&lt;br /&gt;  Розміри (ШхВхГ, см): 40х29,5х7 см.&lt;br /&gt;  Країна виробник: Китай.&lt;br /&gt;  Бренд: Vintage.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Опис:&amp;nbsp;&lt;/strong&gt;&lt;br /&gt;  - основне відділення на змійці;&lt;br /&gt;  - потайна кишеня на змійці;&lt;br /&gt;  - кишеня на липучці для ноутбука;&lt;br /&gt;  - дві відкриті накладні кишені;&lt;br /&gt;  - на тильній стороні кишеня на змійці;&lt;br /&gt;  - 2 кишені на зовнішній стороні на змійці;&lt;br /&gt;  - текстильний ремінець зі шкіряною вставкою на плече (зйомний);&lt;/p&gt;    &lt;p&gt;Стильна сумка для ділових чоловіків. Підкреслить ваш статус в суспільстві і відмінне почуття стилю. Аксесуар чудово впишеться в ваш діловий стиль.&amp;nbsp;У сумці спокійно можна носити ноутбук і документи. Зручно носиться як в руках, так і на плечі за допомогою текстильної ручки. Дизайн аксесуара виготовлений в класичному стилі. Модель прошита рудою ниткою і доповнена золотистою&amp;nbsp;фурнітурою. Буде чудовим подарунком для будь-якого чоловіка. Купуючи таку сумку, ви будете здивовані, як вона приємно носиться. Аксесуар упакований в тканинний чохол.&amp;nbsp;&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;&lt;!-- p--&gt;&lt;/strong&gt;&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Коричневий</param>
+        <param name="Пол">Мужской</param>
+        <param name="Страна производитель">Китай</param>
+        <param name="Особенности сумки">Для документов|Деловой стиль</param>
+        <param name="Можно носить">На спине</param>
+        <param name="Формат">Горизонтальный</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Размер">Большие</param>
+        <param name="Бренд">Vintage</param>
+        <param name="Размеры (см)">40х29,5х7</param>
+        <param name="Иконки">BESTSELLER|TopPrice</param>
       </offer>
       <offer id="s1_47267" group_id="111268420" available="true">
         <url>https://sumkioptom.com.ua/sumka-muzhskaya-cherez-plecho-vintage-14952-korichnevaya.html</url>
@@ -8698,46 +8736,6 @@
         <param name="Размеры (см)">16х30х8</param>
         <param name="Иконки">TopPrice</param>
       </offer>
-      <offer id="s1_53625" group_id="113126420" available="true">
-        <url>https://sumkioptom.com.ua/praktichnaya-zhenskaya-sumka-s-odnoj-lyamkoj-cherez-plecho-iz-ekokozhi-vintage-22758-ryzhij.html</url>
-        <oldprice>1258</oldprice>
-        <price>679</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_29</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/26/84067503493304_+bd4be32615.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/26/67508567650958_+850732f3d2.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/26/78556170852364_+2aa580f1d1.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/26/17405539173844_+23d2ed1a36.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/26/24207637935468_+94f22851d6.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/26/93366628188447_+11c76ee01d.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/26/77719144695816_+20e37ed8d0.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/26/42367276697627_+f161cb1673.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/26/71181833536681_+d870f2e551.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/26/65560939452837_+456978e839.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/26/12821944007275_+a279e96225.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/26/47470111818859_+92b9d897f7.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/26/24307377260779_+d47bac488b.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/26/95723389947940_+08055739ef.jpg</picture>
-        <vendorCode>s1_22758</vendorCode>
-        <vendor>Vintage</vendor>
-        <name>Практичная женская сумка с одной лямкой через плечо из экокожи Vintage 22758 Рыжий</name>
-        <description>&lt;p&gt;Материал: экокожа;&lt;br /&gt;  Цвет: рыжий;&lt;br /&gt;  Размеры (ШхВхГ, см): 17,5х29х8см;&lt;br /&gt;  Страна производитель: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;br /&gt;  - одно основное отделение на молнии;&lt;br /&gt;  - карман на молнии и карман открытого типа внутри;&lt;br /&gt;  - два кармана на молниях и один на магните, на лицевой стороне;&lt;br /&gt;  - отверстие для наушников на тыльной стороне;&lt;br /&gt;  - вертикальный карман на тыльной стороне, что закрывается на молнию;&lt;br /&gt;  - цвет фурнитуры желтый;&lt;br /&gt;  - текстильный плечевой регулируемый ремешок.&lt;/p&gt;    &lt;p&gt;Предлагаем Вашему вниманию удобную слинг сумку из экокожи топового рыжего цвета. Данная модель состоит из одного основного отделения которое закрывается на молнию и в котором находится карман на молнии и карман открытого типа внутри, а также четырех карманов снаружи и одного отверстия для кабеля или наушников, что очень удобно в современной мире. Основной фишкой модели является удобный регулируемый плечевой ремешок в этническом стиле, что очень модно уже несколько сезонов. Экокожа - высококачественная альтернатива натуральному материалу, которая очень устойчива к трению, к низким температурам, отлично носится в отличии от других искусственных материалов, а также имеет гипоаллергенный состав в отличии от натуральной кожи.&lt;/p&gt;  </description>
-        <name_ua>Практична жіноча сумка з однією лямкою через плече з екошкіри Vintage 22758 Рудий</name_ua>
-        <description_ua>&lt;p&gt;Матеріал: екошкіра;&lt;br /&gt;  Колір: рудий;&lt;br /&gt;  Розміри (ШхВхГ, см): 17,5 х29х8см;&lt;br /&gt;  Країна виробник: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;br /&gt;  - одне основне відділення на блискавці;&lt;br /&gt;  - кишеня на блискавці та кишеню відкритого типу всередині;&lt;br /&gt;  - дві кишені на блискавках і одна на магніті, на лицьовій стороні;&lt;br /&gt;  - отвір для навушників на тильній стороні;&lt;br /&gt;  - вертикальна кишеня на тильній стороні, що закривається на блискавку;&lt;br /&gt;  - колір фурнітури жовтий;&lt;br /&gt;  - текстильний плечовий регульований ремінець.&lt;/p&gt;    &lt;p&gt;Пропонуємо до Вашої уваги зручну слінг сумку з екошкіри топового рудого кольору. Дана модель складається з одного основного відділення, яке закривається на блискавку і в якому знаходиться кишеня на блискавці та кишеня відкритого типу всередині, а також чотирьох кишень зовні та одного отвору для кабелю або навушників, що дуже зручно в сучасному світі. Основною фішкою моделі є зручний регульований плечовий ремінець у етнічному стилі, що дуже модно вже кілька сезонів. Екошкіра &amp;ndash; високоякісна альтернатива натуральному матеріалу, яка дуже стійка до тертя, до низьких температур, відмінно носиться на відміну від інших штучних матеріалів, а також має гіпоалергенний склад на відміну від натуральної шкіри.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Рудий</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Особенности сумки">Городской стиль</param>
-        <param name="Можно носить">Через плечо</param>
-        <param name="Формат">Вертикальный</param>
-        <param name="Материал">Экокожа</param>
-        <param name="Размер">Средние</param>
-        <param name="Бренд">Vintage</param>
-        <param name="Раздел">Кожаные женские сумки</param>
-        <param name="Размеры (см)">17,5х29х8</param>
-        <param name="Иконки">TopPrice</param>
-      </offer>
       <offer id="s1_47007" group_id="111008420" available="true">
         <url>https://sumkioptom.com.ua/bananka-iz-kozhi-14999-vintage-chernaya.html</url>
         <oldprice>1864</oldprice>
@@ -15500,6 +15498,46 @@
         <param name="Бренд">ST Leather</param>
         <param name="Размеры (см)">9,5х7,5х2</param>
         <param name="Тип кошелька">бумажники|портмоне|вместительные|тройного сложения</param>
+      </offer>
+      <offer id="s1_53625" group_id="113126420" available="true">
+        <url>https://sumkioptom.com.ua/praktichnaya-zhenskaya-sumka-s-odnoj-lyamkoj-cherez-plecho-iz-ekokozhi-vintage-22758-ryzhij.html</url>
+        <oldprice>1258</oldprice>
+        <price>679</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_29</categoryId>
+        <quantity_in_stock>1</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/26/84067503493304_+bd4be32615.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/26/67508567650958_+850732f3d2.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/26/78556170852364_+2aa580f1d1.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/26/17405539173844_+23d2ed1a36.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/26/24207637935468_+94f22851d6.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/26/93366628188447_+11c76ee01d.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/26/77719144695816_+20e37ed8d0.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/26/42367276697627_+f161cb1673.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/26/71181833536681_+d870f2e551.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/26/65560939452837_+456978e839.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/26/12821944007275_+a279e96225.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/26/47470111818859_+92b9d897f7.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/26/24307377260779_+d47bac488b.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/26/95723389947940_+08055739ef.jpg</picture>
+        <vendorCode>s1_22758</vendorCode>
+        <vendor>Vintage</vendor>
+        <name>Практичная женская сумка с одной лямкой через плечо из экокожи Vintage 22758 Рыжий</name>
+        <description>&lt;p&gt;Материал: экокожа;&lt;br /&gt;  Цвет: рыжий;&lt;br /&gt;  Размеры (ШхВхГ, см): 17,5х29х8см;&lt;br /&gt;  Страна производитель: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;br /&gt;  - одно основное отделение на молнии;&lt;br /&gt;  - карман на молнии и карман открытого типа внутри;&lt;br /&gt;  - два кармана на молниях и один на магните, на лицевой стороне;&lt;br /&gt;  - отверстие для наушников на тыльной стороне;&lt;br /&gt;  - вертикальный карман на тыльной стороне, что закрывается на молнию;&lt;br /&gt;  - цвет фурнитуры желтый;&lt;br /&gt;  - текстильный плечевой регулируемый ремешок.&lt;/p&gt;    &lt;p&gt;Предлагаем Вашему вниманию удобную слинг сумку из экокожи топового рыжего цвета. Данная модель состоит из одного основного отделения которое закрывается на молнию и в котором находится карман на молнии и карман открытого типа внутри, а также четырех карманов снаружи и одного отверстия для кабеля или наушников, что очень удобно в современной мире. Основной фишкой модели является удобный регулируемый плечевой ремешок в этническом стиле, что очень модно уже несколько сезонов. Экокожа - высококачественная альтернатива натуральному материалу, которая очень устойчива к трению, к низким температурам, отлично носится в отличии от других искусственных материалов, а также имеет гипоаллергенный состав в отличии от натуральной кожи.&lt;/p&gt;  </description>
+        <name_ua>Практична жіноча сумка з однією лямкою через плече з екошкіри Vintage 22758 Рудий</name_ua>
+        <description_ua>&lt;p&gt;Матеріал: екошкіра;&lt;br /&gt;  Колір: рудий;&lt;br /&gt;  Розміри (ШхВхГ, см): 17,5 х29х8см;&lt;br /&gt;  Країна виробник: Китай.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;br /&gt;  - одне основне відділення на блискавці;&lt;br /&gt;  - кишеня на блискавці та кишеню відкритого типу всередині;&lt;br /&gt;  - дві кишені на блискавках і одна на магніті, на лицьовій стороні;&lt;br /&gt;  - отвір для навушників на тильній стороні;&lt;br /&gt;  - вертикальна кишеня на тильній стороні, що закривається на блискавку;&lt;br /&gt;  - колір фурнітури жовтий;&lt;br /&gt;  - текстильний плечовий регульований ремінець.&lt;/p&gt;    &lt;p&gt;Пропонуємо до Вашої уваги зручну слінг сумку з екошкіри топового рудого кольору. Дана модель складається з одного основного відділення, яке закривається на блискавку і в якому знаходиться кишеня на блискавці та кишеня відкритого типу всередині, а також чотирьох кишень зовні та одного отвору для кабелю або навушників, що дуже зручно в сучасному світі. Основною фішкою моделі є зручний регульований плечовий ремінець у етнічному стилі, що дуже модно вже кілька сезонів. Екошкіра &amp;ndash; високоякісна альтернатива натуральному матеріалу, яка дуже стійка до тертя, до низьких температур, відмінно носиться на відміну від інших штучних матеріалів, а також має гіпоалергенний склад на відміну від натуральної шкіри.&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Рудий</param>
+        <param name="Страна происхождения ТМ">Украина</param>
+        <param name="Страна производитель">Китай</param>
+        <param name="Особенности сумки">Городской стиль</param>
+        <param name="Можно носить">Через плечо</param>
+        <param name="Формат">Вертикальный</param>
+        <param name="Материал">Экокожа</param>
+        <param name="Размер">Средние</param>
+        <param name="Бренд">Vintage</param>
+        <param name="Раздел">Кожаные женские сумки</param>
+        <param name="Размеры (см)">17,5х29х8</param>
+        <param name="Иконки">TopPrice</param>
       </offer>
       <offer id="s1_53641" group_id="113142420" available="true">
         <url>https://sumkioptom.com.ua/stilnaya-zhenskaya-sumka-iz-ekokozhi-s-aktsentom-na-tekstilnuyu-lyamku-vintage-22774-belyj.html</url>
@@ -40921,39 +40959,6 @@
         <param name="Тип кошелька">вместительные|двойного сложения</param>
         <param name="Иконки">Новинка</param>
       </offer>
-      <offer id="s1_54960" group_id="112064421" available="true">
-        <url>https://sumkioptom.com.ua/muzhskoj-koshelek-bez-monetnitsy-iz-glyantsevoj-naturalnoj-kozhi-tony-perotti-210621-537-navy-sinij.html</url>
-        <price>2303</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_18</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/11/50611912757173_+31bf4bdfc5.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/11/24421171906535_+75d8fc0413.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/11/67193250098430_+b6c2ca2261.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/11/45120099447916_+890b485698.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/11/78409837482202_+335728a41f.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/11/81925594994164_+5f1641dc84.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/11/13603181910338_+b725147ab4.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/11/69074443665120_+85fac73873.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/11/62642131693132_+11ffbf1a6d.jpg</picture>
-        <vendorCode>s1_21062_1</vendorCode>
-        <vendor>Tony Perotti</vendor>
-        <name>Мужской кошелек без монетницы из глянцевой натуральной кожи Tony Perotti 21062_1 (537 navy) Синий</name>
-        <description>&lt;p&gt;&lt;strong&gt;Материал:&lt;/strong&gt; натуральная кожа&lt;br /&gt;&lt;strong&gt;Фактура:&lt;/strong&gt; глянцевая&lt;br /&gt;&lt;strong&gt;Цвет:&lt;/strong&gt; синий&lt;br /&gt;&lt;strong&gt;Размер:&lt;/strong&gt; 12,5 9,5 см&lt;br /&gt;&lt;strong&gt;Пол:&lt;/strong&gt; мужской&lt;br /&gt;&lt;strong&gt;Монетница:&lt;/strong&gt; нет&lt;br /&gt;&lt;strong&gt;Коллекция:&lt;/strong&gt; Viasorte&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 537&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;br /&gt;&lt;strong&gt;Страна производства:&lt;/strong&gt; Италия&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;- Натуральная кожа с глянцевой поверхностью.&lt;br /&gt;- Модель без монетницы для тех, кто не хранит монеты в кошельке.&lt;br /&gt;- Мужской кошелек из коллекции Viasorte итальянского производства.&lt;/p&gt;&lt;p&gt;Кошелек Tony Perotti подойдет мужчинам, которые предпочитают кожаные модели без монетницы. Синий цвет и глянцевая поверхность определяют его внешний вид, а размер 12,5 9,5 см поможет оценить, подходит ли вам такой формат.&lt;/p&gt;</description>
-        <name_ua>Чоловічий гаманець без монетниці з глянцевої натуральної шкіри Tony Perotti 21062_1 (537 navy) Синій</name_ua>
-        <description_ua>&lt;p&gt;&lt;strong&gt;Матеріал:&lt;/strong&gt; натуральна шкіра&lt;br /&gt;&lt;strong&gt;Фактура:&lt;/strong&gt; глянцева&lt;br /&gt;&lt;strong&gt;Колір:&lt;/strong&gt; синій&lt;br /&gt;&lt;strong&gt;Розмір:&lt;/strong&gt; 12,5 9,5 см&lt;br /&gt;&lt;strong&gt;Стать:&lt;/strong&gt; чоловіча&lt;br /&gt;&lt;strong&gt;Монетниця:&lt;/strong&gt; немає&lt;br /&gt;&lt;strong&gt;Колекція:&lt;/strong&gt; Viasorte&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 537&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;br /&gt;&lt;strong&gt;Країна виробництва:&lt;/strong&gt; Італія&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;br /&gt;- Натуральна шкіра з глянцевою поверхнею.&lt;br /&gt;- Модель без монетниці для тих, хто не зберігає монети в гаманці.&lt;br /&gt;- Чоловічий гаманець із колекції Viasorte італійського виробництва.&lt;/p&gt;&lt;p&gt;Гаманець Tony Perotti підійде чоловікам, які віддають перевагу шкіряним моделям без монетниці. Синій колір і глянцева поверхня визначають його зовнішній вигляд, а розмір 12,5 9,5 см допоможе оцінити, чи підходить вам такий формат.&lt;/p&gt;</description_ua>
-        <param name="Цвет">Синій</param>
-        <param name="Пол">Мужской</param>
-        <param name="Страна происхождения ТМ">Италия</param>
-        <param name="Страна производитель">Италия</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Размер">Средние</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">Tony Perotti</param>
-        <param name="Размеры (см)">12,5х9,5</param>
-        <param name="Тип кошелька">двойного сложения</param>
-        <param name="Иконки">Новинка</param>
-      </offer>
       <offer id="s1_47024" group_id="111025420" available="true">
         <url>https://sumkioptom.com.ua/delovaya-muzhskaya-sumka-kozhanaya-vintage-14789-korichnevaya.html</url>
         <oldprice>3289</oldprice>
@@ -41709,44 +41714,6 @@
         <param name="Размер">Средние</param>
         <param name="Бренд">Vintage</param>
         <param name="Размеры (см)">24х20х7</param>
-      </offer>
-      <offer id="s1_47254" group_id="111255420" available="true">
-        <url>https://sumkioptom.com.ua/sumka-muzhskaya-pod-noutbuk-vintage-14669-korichnevaya.html</url>
-        <oldprice>3165</oldprice>
-        <price>2627</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_62</categoryId>
-        <quantity_in_stock>4</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/5/56524323893539_+3e2603e072.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/16325696074981_+dfbd7f65cb.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/13654084334186_+6edd7e8169.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/sumka-muzhskaya-pod-noutbuk-vintage-14669-korichnevaya.html-22406433853558_+52fe737e35.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/sumka-muzhskaya-pod-noutbuk-vintage-14669-korichnevaya.html-70981710604338_+bdccac8fbb.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/28492212036615_+1ec1c7aaa7.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/13978269579775_+05a0014329.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/81862915836740_+566d4ac748.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/80713211319204_+4cf52da318.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/24396665273764_+5b66ce174e.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/44820946895822_+aebf0066c0.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/24144291558661_+a6d1867ea6.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/5/14557721396268_+700f6d2af9.jpeg</picture>
-        <vendorCode>s1_14669</vendorCode>
-        <vendor>Vintage</vendor>
-        <name>Сумка мужская под ноутбук Vintage 14669 Коричневая</name>
-        <description>&lt;p&gt;Материал: натуральная кожа высокого качества.&lt;br /&gt;  Цвет: коричневый.&lt;br /&gt;  Размеры (ШхВхГ, см): 40х29,5х7 см.&lt;br /&gt;  Страна производитель: Китай.&lt;br /&gt;  Бренд: Vintage.&lt;br /&gt;  &lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;  - основное отделение на молнии;&lt;br /&gt;  - потайной карман на молнии;&lt;br /&gt;  - карман на липучке для ноутбука;&lt;br /&gt;  - два открытых накладных кармана;&lt;br /&gt;  - на тыльной стороне карман на молнии;&lt;br /&gt;  - 2 кармана на лицевой стороне на молнии;&lt;br /&gt;  - текстильный ремешок с кожаной вставкой на плечо (съемный);&lt;/p&gt;    &lt;p&gt;Стильная сумка для деловых мужчин. Подчеркнет ваш статус в обществе и отменное чувство стиля. Аксессуар прекрасно впишется в ваш деловой стиль. В сумке спокойно можно носить ноутбук и документы. Удобно носится как в руках, так и на плече с помощью текстильной ручки. Дизайн аксессуара изготовлен в классическом стиле. Модель прошита рыжей нитью и дополнена золотистой фурнитурой. Будет отличным подарком для любого мужчины. Покупая такую сумку, вы будете удивлены, как она приятно носится. Аксессуар упакован в тканевой чехол.&amp;nbsp;&lt;/p&gt;  </description>
-        <name_ua>Сумка чоловіча під ноутбук Vintage 14669 Коричнева</name_ua>
-        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра високої якості.&lt;br /&gt;  Колір: коричневий.&lt;br /&gt;  Розміри (ШхВхГ, см): 40х29,5х7 см.&lt;br /&gt;  Країна виробник: Китай.&lt;br /&gt;  Бренд: Vintage.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Опис:&amp;nbsp;&lt;/strong&gt;&lt;br /&gt;  - основне відділення на змійці;&lt;br /&gt;  - потайна кишеня на змійці;&lt;br /&gt;  - кишеня на липучці для ноутбука;&lt;br /&gt;  - дві відкриті накладні кишені;&lt;br /&gt;  - на тильній стороні кишеня на змійці;&lt;br /&gt;  - 2 кишені на зовнішній стороні на змійці;&lt;br /&gt;  - текстильний ремінець зі шкіряною вставкою на плече (зйомний);&lt;/p&gt;    &lt;p&gt;Стильна сумка для ділових чоловіків. Підкреслить ваш статус в суспільстві і відмінне почуття стилю. Аксесуар чудово впишеться в ваш діловий стиль.&amp;nbsp;У сумці спокійно можна носити ноутбук і документи. Зручно носиться як в руках, так і на плечі за допомогою текстильної ручки. Дизайн аксесуара виготовлений в класичному стилі. Модель прошита рудою ниткою і доповнена золотистою&amp;nbsp;фурнітурою. Буде чудовим подарунком для будь-якого чоловіка. Купуючи таку сумку, ви будете здивовані, як вона приємно носиться. Аксесуар упакований в тканинний чохол.&amp;nbsp;&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;&lt;!-- p--&gt;&lt;/strong&gt;&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Коричневий</param>
-        <param name="Пол">Мужской</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Особенности сумки">Для документов|Деловой стиль</param>
-        <param name="Можно носить">На спине</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Размер">Большие</param>
-        <param name="Бренд">Vintage</param>
-        <param name="Размеры (см)">40х29,5х7</param>
-        <param name="Иконки">BESTSELLER|TopPrice</param>
       </offer>
       <offer id="s1_47275" group_id="111276420" available="true">
         <url>https://sumkioptom.com.ua/sumka-na-plecho-tekstilnaya-vintage-20149-pesochnaya.html</url>
@@ -54043,6 +54010,39 @@
         <param name="Бренд">Vintage</param>
         <param name="Раздел">Кожаные женские сумки</param>
         <param name="Размеры (см)">22х13х6,5</param>
+      </offer>
+      <offer id="s1_54960" group_id="112064421" available="true">
+        <url>https://sumkioptom.com.ua/muzhskoj-koshelek-bez-monetnitsy-iz-glyantsevoj-naturalnoj-kozhi-tony-perotti-210621-537-navy-sinij.html</url>
+        <price>2303</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_18</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/11/50611912757173_+31bf4bdfc5.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/11/24421171906535_+75d8fc0413.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/11/67193250098430_+b6c2ca2261.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/11/45120099447916_+890b485698.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/11/78409837482202_+335728a41f.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/11/81925594994164_+5f1641dc84.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/11/13603181910338_+b725147ab4.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/11/69074443665120_+85fac73873.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/11/62642131693132_+11ffbf1a6d.jpg</picture>
+        <vendorCode>s1_21062_1</vendorCode>
+        <vendor>Tony Perotti</vendor>
+        <name>Мужской кошелек без монетницы из глянцевой натуральной кожи Tony Perotti 21062_1 (537 navy) Синий</name>
+        <description>&lt;p&gt;&lt;strong&gt;Материал:&lt;/strong&gt; натуральная кожа&lt;br /&gt;&lt;strong&gt;Фактура:&lt;/strong&gt; глянцевая&lt;br /&gt;&lt;strong&gt;Цвет:&lt;/strong&gt; синий&lt;br /&gt;&lt;strong&gt;Размер:&lt;/strong&gt; 12,5 9,5 см&lt;br /&gt;&lt;strong&gt;Пол:&lt;/strong&gt; мужской&lt;br /&gt;&lt;strong&gt;Монетница:&lt;/strong&gt; нет&lt;br /&gt;&lt;strong&gt;Коллекция:&lt;/strong&gt; Viasorte&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 537&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;br /&gt;&lt;strong&gt;Страна производства:&lt;/strong&gt; Италия&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;- Натуральная кожа с глянцевой поверхностью.&lt;br /&gt;- Модель без монетницы для тех, кто не хранит монеты в кошельке.&lt;br /&gt;- Мужской кошелек из коллекции Viasorte итальянского производства.&lt;/p&gt;&lt;p&gt;Кошелек Tony Perotti подойдет мужчинам, которые предпочитают кожаные модели без монетницы. Синий цвет и глянцевая поверхность определяют его внешний вид, а размер 12,5 9,5 см поможет оценить, подходит ли вам такой формат.&lt;/p&gt;</description>
+        <name_ua>Чоловічий гаманець без монетниці з глянцевої натуральної шкіри Tony Perotti 21062_1 (537 navy) Синій</name_ua>
+        <description_ua>&lt;p&gt;&lt;strong&gt;Матеріал:&lt;/strong&gt; натуральна шкіра&lt;br /&gt;&lt;strong&gt;Фактура:&lt;/strong&gt; глянцева&lt;br /&gt;&lt;strong&gt;Колір:&lt;/strong&gt; синій&lt;br /&gt;&lt;strong&gt;Розмір:&lt;/strong&gt; 12,5 9,5 см&lt;br /&gt;&lt;strong&gt;Стать:&lt;/strong&gt; чоловіча&lt;br /&gt;&lt;strong&gt;Монетниця:&lt;/strong&gt; немає&lt;br /&gt;&lt;strong&gt;Колекція:&lt;/strong&gt; Viasorte&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 537&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;br /&gt;&lt;strong&gt;Країна виробництва:&lt;/strong&gt; Італія&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;br /&gt;- Натуральна шкіра з глянцевою поверхнею.&lt;br /&gt;- Модель без монетниці для тих, хто не зберігає монети в гаманці.&lt;br /&gt;- Чоловічий гаманець із колекції Viasorte італійського виробництва.&lt;/p&gt;&lt;p&gt;Гаманець Tony Perotti підійде чоловікам, які віддають перевагу шкіряним моделям без монетниці. Синій колір і глянцева поверхня визначають його зовнішній вигляд, а розмір 12,5 9,5 см допоможе оцінити, чи підходить вам такий формат.&lt;/p&gt;</description_ua>
+        <param name="Цвет">Синій</param>
+        <param name="Пол">Мужской</param>
+        <param name="Страна происхождения ТМ">Италия</param>
+        <param name="Страна производитель">Италия</param>
+        <param name="Формат">Горизонтальный</param>
+        <param name="Размер">Средние</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">Tony Perotti</param>
+        <param name="Размеры (см)">12,5х9,5</param>
+        <param name="Тип кошелька">двойного сложения</param>
+        <param name="Иконки">Новинка</param>
       </offer>
       <offer id="s1_54961" group_id="112065421" available="true">
         <url>https://sumkioptom.com.ua/muzhskoj-koshelek-bez-monetnitsy-iz-glyantsevoj-naturalnoj-kozhi-tony-perotti-210631-537-nero-chernyj.html</url>
