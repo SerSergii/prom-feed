@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2027-01-01 00:54">
+<yml_catalog date="2027-01-01 04:56">
   <shop>
     <name>Мій Магазин</name>
     <company>ФОП</company>
@@ -72776,6 +72776,7 @@
         <param name="Цвет">Коричневий</param>
         <param name="Розмір">20х37х32 см</param>
         <weight>0.8</weight>
+        <param name="Ширина, см">20</param>
         <picture>https://www.zoobaza.com.ua/content/images/44/312x234l80mc0/sumka-poll-zoobaza--20x37x32-korichneviy-13923170147474.jpg</picture>
         <barcode>4823118700640</barcode>
         <param name="Модель">Сумка Поллі</param>
@@ -72801,6 +72802,7 @@
         <param name="Цвет">Синій</param>
         <param name="Розмір">20х37х32 см</param>
         <weight>0.8</weight>
+        <param name="Ширина, см">20</param>
         <picture>https://www.zoobaza.com.ua/content/images/44/312x234l80mc0/sumka-poll-zoobaza--20x37x32-korichneviy-13923170147474.jpg</picture>
         <barcode>4823118701166</barcode>
         <param name="Модель">Сумка Поллі</param>
@@ -72826,6 +72828,7 @@
         <param name="Цвет">Синій</param>
         <param name="Розмір">20х43х37 см</param>
         <weight>1.1</weight>
+        <param name="Ширина, см">20</param>
         <picture>https://www.zoobaza.com.ua/content/images/44/312x234l80mc0/sumka-poll-zoobaza--20x37x32-korichneviy-13923170147474.jpg</picture>
         <barcode>4823118701173</barcode>
         <param name="Модель">Сумка Поллі</param>
@@ -72851,6 +72854,7 @@
         <param name="Цвет">бордовий</param>
         <param name="Розмір">20х37х32 см</param>
         <weight>0.8</weight>
+        <param name="Ширина, см">20</param>
         <picture>https://www.zoobaza.com.ua/content/images/44/312x234l80mc0/sumka-poll-zoobaza--20x37x32-korichneviy-13923170147474.jpg</picture>
         <barcode>4823118701180</barcode>
         <param name="Модель">Сумка Поллі</param>
@@ -72876,6 +72880,7 @@
         <param name="Цвет">бордовий</param>
         <param name="Розмір">20х43х37 см</param>
         <weight>1.1</weight>
+        <param name="Ширина, см">20</param>
         <picture>https://www.zoobaza.com.ua/content/images/44/312x234l80mc0/sumka-poll-zoobaza--20x37x32-korichneviy-13923170147474.jpg</picture>
         <barcode>4823118701197</barcode>
         <param name="Модель">Сумка Поллі</param>
@@ -80230,6 +80235,8 @@
         <description>Сумка-переноска Поллі   прямокутна сумка із закругленими кутами, яку шиють у з щільної плащовки у візерунок. Усередині наповнювач   повсть, тому стінки не провисають.дві ручки, які зручно тримати в руці або нести на плечі;застібка-блискавка на передній стінці та світлова смужка зверху;збоку сітчасте вікно для вентиляції.Розміри: 20х37х32 см і 20х43х37 см. Кольори: коричневий, синій, бордовий.Обирайте за довжиною тварини та вагою, яку вам комфортно нести: більший розмір дає більше простору, менший легше брати з собою.Шиємо самі. Доставка Новою Поштою по всій Україні, для магазинів і дропшиперів є оптові умови.</description>
         <param name="Цвет">Коричневий</param>
         <param name="Розмір">20х43х37 см</param>
+        <weight>1.1</weight>
+        <param name="Ширина, см">20</param>
         <picture>https://www.zoobaza.com.ua/content/images/44/312x234l80mc0/sumka-poll-zoobaza--20x37x32-korichneviy-13923170147474.jpg</picture>
         <barcode>4823118701159</barcode>
         <param name="Модель">Сумка Поллі</param>
@@ -80301,6 +80308,9 @@
         <param name="Розмір">60х75х18 см</param>
         <param name="Вид тварини">коти, собаки</param>
         <param name="Розмір тварини">малі</param>
+        <weight>2.8</weight>
+        <param name="Вага, кг">2.8</param>
+        <param name="Габарити, см">60х75х18</param>
         <barcode>—</barcode>
         <param name="Модель">Лежак Бетті</param>
         <price_b2b>3090</price_b2b>
