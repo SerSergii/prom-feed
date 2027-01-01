@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2027-01-01 12:48">
+<yml_catalog date="2027-01-01 16:42">
   <shop>
     <name>Мій Магазин</name>
     <company>ФОП</company>
@@ -14813,6 +14813,47 @@
         <param name="Раздел">Кожаные женские сумки</param>
         <param name="Размеры (см)">20,5х13,5х10</param>
         <param name="Иконки">TopPrice</param>
+      </offer>
+      <offer id="s1_53448" group_id="113026420" available="true">
+        <url>https://sumkioptom.com.ua/sumka-na-odno-otdelenie-v-klassicheskom-tsvete-iz-naturalnoj-kozhi-vintage-22606-chernaya.html</url>
+        <oldprice>2002</oldprice>
+        <price>1682</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_29</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/49/sumka-na-odno-otdelenie-v-klassicheskom-tsvete-iz-naturalnoj-kozhi-vintage-22606-chernaya.html-56111632061308_+c958ec0733.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/49/sumka-na-odno-otdelenie-v-klassicheskom-tsvete-iz-naturalnoj-kozhi-vintage-22606-chernaya.html-42298504268607_+a2d1f45a1a.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/49/sumka-na-odno-otdelenie-v-klassicheskom-tsvete-iz-naturalnoj-kozhi-vintage-22606-chernaya.html-49739644291575_+57da588359.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/49/62361225037828_+294aa7f562.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/49/30458527777180_+640b9f12e0.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/49/47172529213421_+cfdb216ef5.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/49/51450562940619_+9ce9cec28b.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/49/97720972039132_+d4ac36df3e.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/49/59296533844942_+7e76926148.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/49/90096959665693_+1ca9332c5e.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/49/87835593263885_+1caf9693a3.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/49/13715220310043_+8b0c5c131c.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/49/83160901414659_+f7b32ee35f.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/49/80816678220511_+fa2b636119.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/49/64285033079478_+1d74fed8c1.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/49/45480516972671_+20bd1dba0c.jpg</picture>
+        <vendorCode>s1_22606</vendorCode>
+        <vendor>Vintage</vendor>
+        <name>Сумка на одно отделение в классическом цвете из натуральной кожи Vintage 22606 Черная</name>
+        <description>&lt;p&gt;Цвет: черный;&lt;br /&gt;  Материал: натуральная кожа;&lt;br /&gt;  Размер (ШхВхГ, см): 20,5х14х8,5см;&lt;br /&gt;  Страна производитель: Китай.&lt;br /&gt;  Бренд: Vintage.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;br /&gt;  - основное отделение, что закрывается на молнию;&lt;br /&gt;  - накладной карман на молнии на тыльной стороне;&lt;br /&gt;  - накладной карман на лицевой стороне;&lt;br /&gt;  - фурнитура цвета темного серебра;&amp;nbsp;&lt;br /&gt;  - не съемный текстильный ремень.&lt;/p&gt;    &lt;p&gt;Женская сумка в классическом черном цвете на все случаи из натуральной качественной кожи. Аксессуар состоит из основного отделения, которое закрывается на молнию, а также двух карманов снаружи на лицевой и тыльной стороне. Носить сумку можно в руке, под рукой, на плече и через плечо, для этого имеется текстильный не съемный ремень. В аксессуаре использована качественная фурнитура цвета темного серебра. В нашем магазине Вы сможете приобрести качественный кожаный аксессуар который всегда порадует женщину любого возраста.&lt;br /&gt;  &amp;nbsp;&lt;/p&gt;  </description>
+        <name_ua>Сумка на одне відділення в класичному кольорі з натуральної шкіри Vintage 22606 Чорна</name_ua>
+        <description_ua>&lt;p&gt;Колір: чорний;&lt;br /&gt;  Матеріал: натуральна шкіра;&lt;br /&gt;  Розмір (ШхВхГ, см): 20,5 х14х8, 5см;&lt;br /&gt;  Країна виробник: Китай.&lt;br /&gt;  Бренд: Vintage.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;br /&gt;  - основне відділення, що закривається на блискавку;&lt;br /&gt;  - накладна кишеня на блискавці на тильній стороні;&lt;br /&gt;  - накладна кишеня на лицьовій стороні;&lt;br /&gt;  - фурнітура кольору темного срібла;&lt;br /&gt;  - не знімний текстильний ремінь.&lt;/p&gt;    &lt;p&gt;Жіноча сумка у класичному чорному кольорі на всі випадки з натуральної якісної шкіри. Аксесуар складається з основного відділення, яке закривається на блискавку, а також двох кишень зовні на лицьовій та тильній стороні. Носити сумку можна в руці, під рукою, на плечі і через плече, для цього є текстильний ремінь, що не знімається. В аксесуарі використано якісну фурнітуру кольору темного срібла. У нашому магазині Ви зможете придбати якісний шкіряний аксесуар, який завжди порадує жінку будь-якого віку.&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Чорний</param>
+        <param name="Страна происхождения ТМ">Украина</param>
+        <param name="Страна производитель">Китай</param>
+        <param name="Особенности сумки">Городской стиль</param>
+        <param name="Можно носить">В руке|Через плечо</param>
+        <param name="Формат">Горизонтальный</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Размер">Маленькие</param>
+        <param name="Бренд">Vintage</param>
+        <param name="Раздел">Кожаные женские сумки</param>
+        <param name="Размеры (см)">20,5х14х8,5</param>
       </offer>
       <offer id="s1_53460" group_id="113038420" available="true">
         <url>https://sumkioptom.com.ua/sumka-dlya-zhenschin-iz-naturalnoj-kozhi-cherez-plecho-s-neobychnym-begunkom-brelkom-vintage-22618-bezhevaya.html</url>
@@ -40713,38 +40754,6 @@
         <param name="Тип кошелька">портмоне</param>
         <param name="Иконки">Новинка</param>
       </offer>
-      <offer id="s1_54956" group_id="112060421" available="true">
-        <url>https://sumkioptom.com.ua/muzhskoj-koshelek-s-monetnitsej-iz-gladkoj-glyantsevoj-naturalnoj-kozhi-tony-perotti-210581-533-navy-sinij.html</url>
-        <price>2567</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_18</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/7/22487120731322_+cdb9efa0b1.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/79677279809258_+2d02a93f0e.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/48680560120271_+ce8950bac0.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/19069855235586_+9369594836.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/41994426384822_+bbdc6e1378.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/91249105933967_+2e5cdb3627.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/98413207354694_+a27c1b8aae.jpg</picture>
-        <vendorCode>s1_21058_1</vendorCode>
-        <vendor>Tony Perotti</vendor>
-        <name>Мужской кошелек с монетницей из гладкой глянцевой натуральной кожи Tony Perotti 21058_1 (533 navy) Синий</name>
-        <description>&lt;p&gt;&lt;strong&gt;Материал:&lt;/strong&gt; натуральная кожа&lt;br /&gt;&lt;strong&gt;Фактура:&lt;/strong&gt; гладкая, глянцевая&lt;br /&gt;&lt;strong&gt;Цвет:&lt;/strong&gt; синий&lt;br /&gt;&lt;strong&gt;Размер:&lt;/strong&gt; 12,5 9,5 см&lt;br /&gt;&lt;strong&gt;Пол:&lt;/strong&gt; мужской&lt;br /&gt;&lt;strong&gt;Коллекция:&lt;/strong&gt; Viasorte&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 533&lt;br /&gt;&lt;strong&gt;Страна производства:&lt;/strong&gt; Италия&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;- Натуральная кожа с гладкой поверхностью и глянцевым блеском.&lt;br /&gt;- Монетница с клапаном/хлястиком на кнопке для отдельного хранения монет.&lt;/p&gt;&lt;p&gt;Кошелек подойдет мужчинам, которые предпочитают гладкую глянцевую кожу и модели с монетницей. Клапан на кнопке закрывает монетницу и помогает удерживать монеты внутри.&lt;/p&gt;</description>
-        <name_ua>Чоловічий гаманець з монетницею з гладкої глянцевої натуральної шкіри Tony Perotti 21058_1 (533 navy) Синій</name_ua>
-        <description_ua>&lt;p&gt;&lt;strong&gt;Матеріал:&lt;/strong&gt; натуральна шкіра&lt;br /&gt;&lt;strong&gt;Фактура:&lt;/strong&gt; гладка, глянцева&lt;br /&gt;&lt;strong&gt;Колір:&lt;/strong&gt; синій&lt;br /&gt;&lt;strong&gt;Розмір:&lt;/strong&gt; 12,5 9,5 см&lt;br /&gt;&lt;strong&gt;Стать:&lt;/strong&gt; чоловіча&lt;br /&gt;&lt;strong&gt;Колекція:&lt;/strong&gt; Viasorte&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 533&lt;br /&gt;&lt;strong&gt;Країна виробництва:&lt;/strong&gt; Італія&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;br /&gt;- Натуральна шкіра з гладкою поверхнею та глянцевим блиском.&lt;br /&gt;- Монетниця з клапаном/хлястиком на кнопці для окремого зберігання монет.&lt;/p&gt;&lt;p&gt;Гаманець підійде чоловікам, які віддають перевагу гладкій глянцевій шкірі та моделям з монетницею. Клапан на кнопці закриває монетницю й допомагає утримувати монети всередині.&lt;/p&gt;</description_ua>
-        <param name="Цвет">Синій</param>
-        <param name="Пол">Мужской</param>
-        <param name="Страна происхождения ТМ">Италия</param>
-        <param name="Страна производитель">Италия</param>
-        <param name="Особенности кошелька">с монетницей</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Размер">Средние</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">Tony Perotti</param>
-        <param name="Размеры (см)">12,5х9,5</param>
-        <param name="Тип кошелька">портмоне|двойного сложения</param>
-        <param name="Иконки">Новинка</param>
-      </offer>
       <offer id="s1_47024" group_id="111025420" available="true">
         <url>https://sumkioptom.com.ua/delovaya-muzhskaya-sumka-kozhanaya-vintage-14789-korichnevaya.html</url>
         <oldprice>3289</oldprice>
@@ -46102,7 +46111,7 @@
         <price>2185</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_29</categoryId>
-        <quantity_in_stock>4</quantity_in_stock>
+        <quantity_in_stock>3</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/19/sumka-zhenskaya-kozhanaya-na-odno-otdelenie-vintage-20052-korichnevaya.html-96333947429726_+b48838f9d5.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/19/sumka-zhenskaya-kozhanaya-na-odno-otdelenie-vintage-20052-korichnevaya.html-38977220241058_+9de7dac26f.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/19/sumka-zhenskaya-kozhanaya-na-odno-otdelenie-vintage-20052-korichnevaya.html-69963796905413_+9b2983abe5.jpg</picture>
@@ -47585,7 +47594,7 @@
         <price>1501</price>
         <currencyId>UAH</currencyId>
         <categoryId>s1_92</categoryId>
-        <quantity_in_stock>5</quantity_in_stock>
+        <quantity_in_stock>4</quantity_in_stock>
         <picture>https://sumkioptom.com.ua/content/images/25/ryukzak-smart-uniseks-vintage-20628-seryj.html-27234353532084_+f240418eb0.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/25/ryukzak-smart-uniseks-vintage-20628-seryj.html-93582637138512_+dfc5fb2f00.jpg</picture>
         <picture>https://sumkioptom.com.ua/content/images/25/ryukzak-smart-uniseks-vintage-20628-seryj.html-32223376680076_+185cbb024c.jpg</picture>
@@ -52164,47 +52173,6 @@
         <param name="Размеры (см)">20,5х14х8,5</param>
         <param name="Иконки">TopPrice</param>
       </offer>
-      <offer id="s1_53448" group_id="113026420" available="true">
-        <url>https://sumkioptom.com.ua/sumka-na-odno-otdelenie-v-klassicheskom-tsvete-iz-naturalnoj-kozhi-vintage-22606-chernaya.html</url>
-        <oldprice>2002</oldprice>
-        <price>1682</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_29</categoryId>
-        <quantity_in_stock>3</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/49/sumka-na-odno-otdelenie-v-klassicheskom-tsvete-iz-naturalnoj-kozhi-vintage-22606-chernaya.html-56111632061308_+c958ec0733.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/sumka-na-odno-otdelenie-v-klassicheskom-tsvete-iz-naturalnoj-kozhi-vintage-22606-chernaya.html-42298504268607_+a2d1f45a1a.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/sumka-na-odno-otdelenie-v-klassicheskom-tsvete-iz-naturalnoj-kozhi-vintage-22606-chernaya.html-49739644291575_+57da588359.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/62361225037828_+294aa7f562.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/30458527777180_+640b9f12e0.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/47172529213421_+cfdb216ef5.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/51450562940619_+9ce9cec28b.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/97720972039132_+d4ac36df3e.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/59296533844942_+7e76926148.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/90096959665693_+1ca9332c5e.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/87835593263885_+1caf9693a3.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/13715220310043_+8b0c5c131c.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/83160901414659_+f7b32ee35f.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/80816678220511_+fa2b636119.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/64285033079478_+1d74fed8c1.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/49/45480516972671_+20bd1dba0c.jpg</picture>
-        <vendorCode>s1_22606</vendorCode>
-        <vendor>Vintage</vendor>
-        <name>Сумка на одно отделение в классическом цвете из натуральной кожи Vintage 22606 Черная</name>
-        <description>&lt;p&gt;Цвет: черный;&lt;br /&gt;  Материал: натуральная кожа;&lt;br /&gt;  Размер (ШхВхГ, см): 20,5х14х8,5см;&lt;br /&gt;  Страна производитель: Китай.&lt;br /&gt;  Бренд: Vintage.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;br /&gt;  - основное отделение, что закрывается на молнию;&lt;br /&gt;  - накладной карман на молнии на тыльной стороне;&lt;br /&gt;  - накладной карман на лицевой стороне;&lt;br /&gt;  - фурнитура цвета темного серебра;&amp;nbsp;&lt;br /&gt;  - не съемный текстильный ремень.&lt;/p&gt;    &lt;p&gt;Женская сумка в классическом черном цвете на все случаи из натуральной качественной кожи. Аксессуар состоит из основного отделения, которое закрывается на молнию, а также двух карманов снаружи на лицевой и тыльной стороне. Носить сумку можно в руке, под рукой, на плече и через плечо, для этого имеется текстильный не съемный ремень. В аксессуаре использована качественная фурнитура цвета темного серебра. В нашем магазине Вы сможете приобрести качественный кожаный аксессуар который всегда порадует женщину любого возраста.&lt;br /&gt;  &amp;nbsp;&lt;/p&gt;  </description>
-        <name_ua>Сумка на одне відділення в класичному кольорі з натуральної шкіри Vintage 22606 Чорна</name_ua>
-        <description_ua>&lt;p&gt;Колір: чорний;&lt;br /&gt;  Матеріал: натуральна шкіра;&lt;br /&gt;  Розмір (ШхВхГ, см): 20,5 х14х8, 5см;&lt;br /&gt;  Країна виробник: Китай.&lt;br /&gt;  Бренд: Vintage.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;br /&gt;  - основне відділення, що закривається на блискавку;&lt;br /&gt;  - накладна кишеня на блискавці на тильній стороні;&lt;br /&gt;  - накладна кишеня на лицьовій стороні;&lt;br /&gt;  - фурнітура кольору темного срібла;&lt;br /&gt;  - не знімний текстильний ремінь.&lt;/p&gt;    &lt;p&gt;Жіноча сумка у класичному чорному кольорі на всі випадки з натуральної якісної шкіри. Аксесуар складається з основного відділення, яке закривається на блискавку, а також двох кишень зовні на лицьовій та тильній стороні. Носити сумку можна в руці, під рукою, на плечі і через плече, для цього є текстильний ремінь, що не знімається. В аксесуарі використано якісну фурнітуру кольору темного срібла. У нашому магазині Ви зможете придбати якісний шкіряний аксесуар, який завжди порадує жінку будь-якого віку.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Особенности сумки">Городской стиль</param>
-        <param name="Можно носить">В руке|Через плечо</param>
-        <param name="Формат">Горизонтальный</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Размер">Маленькие</param>
-        <param name="Бренд">Vintage</param>
-        <param name="Раздел">Кожаные женские сумки</param>
-        <param name="Размеры (см)">20,5х14х8,5</param>
-      </offer>
       <offer id="s1_53461" group_id="113039420" available="true">
         <url>https://sumkioptom.com.ua/zhenskaya-sumka-iz-naturalnoj-kozhi-cherez-plecho-s-neobychnym-begunkom-brelkom-vintage-22619-korichnevaya.html</url>
         <oldprice>1800</oldprice>
@@ -53694,6 +53662,38 @@
         <param name="Бренд">Vintage</param>
         <param name="Раздел">Кожаные женские сумки</param>
         <param name="Размеры (см)">22х13х6,5</param>
+      </offer>
+      <offer id="s1_54956" group_id="112060421" available="true">
+        <url>https://sumkioptom.com.ua/muzhskoj-koshelek-s-monetnitsej-iz-gladkoj-glyantsevoj-naturalnoj-kozhi-tony-perotti-210581-533-navy-sinij.html</url>
+        <price>2567</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_18</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/7/22487120731322_+cdb9efa0b1.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/79677279809258_+2d02a93f0e.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/48680560120271_+ce8950bac0.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/19069855235586_+9369594836.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/41994426384822_+bbdc6e1378.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/91249105933967_+2e5cdb3627.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/98413207354694_+a27c1b8aae.jpg</picture>
+        <vendorCode>s1_21058_1</vendorCode>
+        <vendor>Tony Perotti</vendor>
+        <name>Мужской кошелек с монетницей из гладкой глянцевой натуральной кожи Tony Perotti 21058_1 (533 navy) Синий</name>
+        <description>&lt;p&gt;&lt;strong&gt;Материал:&lt;/strong&gt; натуральная кожа&lt;br /&gt;&lt;strong&gt;Фактура:&lt;/strong&gt; гладкая, глянцевая&lt;br /&gt;&lt;strong&gt;Цвет:&lt;/strong&gt; синий&lt;br /&gt;&lt;strong&gt;Размер:&lt;/strong&gt; 12,5 9,5 см&lt;br /&gt;&lt;strong&gt;Пол:&lt;/strong&gt; мужской&lt;br /&gt;&lt;strong&gt;Коллекция:&lt;/strong&gt; Viasorte&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 533&lt;br /&gt;&lt;strong&gt;Страна производства:&lt;/strong&gt; Италия&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Описание:&lt;/strong&gt;&lt;br /&gt;- Натуральная кожа с гладкой поверхностью и глянцевым блеском.&lt;br /&gt;- Монетница с клапаном/хлястиком на кнопке для отдельного хранения монет.&lt;/p&gt;&lt;p&gt;Кошелек подойдет мужчинам, которые предпочитают гладкую глянцевую кожу и модели с монетницей. Клапан на кнопке закрывает монетницу и помогает удерживать монеты внутри.&lt;/p&gt;</description>
+        <name_ua>Чоловічий гаманець з монетницею з гладкої глянцевої натуральної шкіри Tony Perotti 21058_1 (533 navy) Синій</name_ua>
+        <description_ua>&lt;p&gt;&lt;strong&gt;Матеріал:&lt;/strong&gt; натуральна шкіра&lt;br /&gt;&lt;strong&gt;Фактура:&lt;/strong&gt; гладка, глянцева&lt;br /&gt;&lt;strong&gt;Колір:&lt;/strong&gt; синій&lt;br /&gt;&lt;strong&gt;Розмір:&lt;/strong&gt; 12,5 9,5 см&lt;br /&gt;&lt;strong&gt;Стать:&lt;/strong&gt; чоловіча&lt;br /&gt;&lt;strong&gt;Колекція:&lt;/strong&gt; Viasorte&lt;br /&gt;&lt;strong&gt;Модель/код:&lt;/strong&gt; 533&lt;br /&gt;&lt;strong&gt;Країна виробництва:&lt;/strong&gt; Італія&lt;br /&gt;&lt;strong&gt;Бренд:&lt;/strong&gt; Tony Perotti&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;br /&gt;- Натуральна шкіра з гладкою поверхнею та глянцевим блиском.&lt;br /&gt;- Монетниця з клапаном/хлястиком на кнопці для окремого зберігання монет.&lt;/p&gt;&lt;p&gt;Гаманець підійде чоловікам, які віддають перевагу гладкій глянцевій шкірі та моделям з монетницею. Клапан на кнопці закриває монетницю й допомагає утримувати монети всередині.&lt;/p&gt;</description_ua>
+        <param name="Цвет">Синій</param>
+        <param name="Пол">Мужской</param>
+        <param name="Страна происхождения ТМ">Италия</param>
+        <param name="Страна производитель">Италия</param>
+        <param name="Особенности кошелька">с монетницей</param>
+        <param name="Формат">Горизонтальный</param>
+        <param name="Размер">Средние</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">Tony Perotti</param>
+        <param name="Размеры (см)">12,5х9,5</param>
+        <param name="Тип кошелька">портмоне|двойного сложения</param>
+        <param name="Иконки">Новинка</param>
       </offer>
       <offer id="s1_54957" group_id="112061421" available="true">
         <url>https://sumkioptom.com.ua/muzhskoj-koshelek-s-monetnitsej-iz-gladkoj-naturalnoj-kozhi-tony-perotti-210591-534-moro-korichnevyj.html</url>
@@ -72338,7 +72338,6 @@
         <param name="Цвет">Сірий</param>
         <param name="Розмір">22х32х27 см</param>
         <weight>0.7</weight>
-        <picture>https://www.zoobaza.com.ua/content/images/16/371x131l80mc0/sumka-kltinka-zoobaza--22x32x27-malinoviy-81598987902356.jpg</picture>
         <barcode>4823118701937</barcode>
         <param name="Модель">Сумка Клітинка</param>
         <price_b2b>1152</price_b2b>
@@ -72362,7 +72361,6 @@
         <param name="Цвет">Сірий</param>
         <param name="Розмір">22х42х31 см</param>
         <weight>1</weight>
-        <picture>https://www.zoobaza.com.ua/content/images/16/371x131l80mc0/sumka-kltinka-zoobaza--22x32x27-malinoviy-81598987902356.jpg</picture>
         <barcode>4823118701944</barcode>
         <param name="Модель">Сумка Клітинка</param>
         <price_b2b>1254</price_b2b>
@@ -72386,7 +72384,6 @@
         <param name="Цвет">Сірий</param>
         <param name="Розмір">27х47х35 см</param>
         <weight>1.6</weight>
-        <picture>https://www.zoobaza.com.ua/content/images/16/371x131l80mc0/sumka-kltinka-zoobaza--22x32x27-malinoviy-81598987902356.jpg</picture>
         <barcode>4823118701951</barcode>
         <param name="Модель">Сумка Клітинка</param>
         <price_b2b>1410</price_b2b>
@@ -72456,7 +72453,6 @@
         <param name="Цвет">бежевий+беж</param>
         <param name="Розмір">27х47х35 см</param>
         <weight>1.6</weight>
-        <picture>https://www.zoobaza.com.ua/content/images/16/371x131l80mc0/sumka-kltinka-zoobaza--22x32x27-malinoviy-81598987902356.jpg</picture>
         <barcode>4823118701920</barcode>
         <param name="Модель">Сумка Клітинка</param>
         <price_b2b>1410</price_b2b>
@@ -72480,7 +72476,6 @@
         <param name="Цвет">Фіолетовий</param>
         <param name="Розмір">22х32х27 см</param>
         <weight>0.7</weight>
-        <picture>https://www.zoobaza.com.ua/content/images/16/371x131l80mc0/sumka-kltinka-zoobaza--22x32x27-malinoviy-81598987902356.jpg</picture>
         <barcode>4823118701999</barcode>
         <param name="Модель">Сумка Клітинка</param>
         <price_b2b>1152</price_b2b>
@@ -72504,7 +72499,6 @@
         <param name="Цвет">Фіолетовий</param>
         <param name="Розмір">22х42х31 см</param>
         <weight>1</weight>
-        <picture>https://www.zoobaza.com.ua/content/images/16/371x131l80mc0/sumka-kltinka-zoobaza--22x32x27-malinoviy-81598987902356.jpg</picture>
         <barcode>4823118702002</barcode>
         <param name="Модель">Сумка Клітинка</param>
         <price_b2b>1254</price_b2b>
@@ -72528,7 +72522,6 @@
         <param name="Цвет">Фіолетовий</param>
         <param name="Розмір">27х47х35 см</param>
         <weight>1.6</weight>
-        <picture>https://www.zoobaza.com.ua/content/images/16/371x131l80mc0/sumka-kltinka-zoobaza--22x32x27-malinoviy-81598987902356.jpg</picture>
         <barcode>4823118702019</barcode>
         <param name="Модель">Сумка Клітинка</param>
         <price_b2b>1410</price_b2b>
@@ -83678,7 +83671,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4334</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 21х32, чорний+бежевий</name>
@@ -83702,7 +83695,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4335</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 25х34, чорний+бежевий</name>
@@ -83726,7 +83719,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4336</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 28х40, чорний+бежевий</name>
@@ -83750,7 +83743,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4337</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 34х46, чорний+бежевий</name>
@@ -83774,7 +83767,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4338</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 25х40, чорний+бежевий</name>
@@ -83798,7 +83791,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4339</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 29х46, чорний+бежевий</name>
@@ -83822,7 +83815,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4340</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 35х54, чорний+бежевий</name>
@@ -83846,7 +83839,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4341</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 43х64, чорний+бежевий</name>
@@ -83870,7 +83863,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4342</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 51х78, чорний+бежевий</name>
@@ -83894,7 +83887,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4343</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 58х86, чорний+бежевий</name>
@@ -83918,7 +83911,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4344</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 66х98, чорний+бежевий</name>
@@ -83942,7 +83935,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4345</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 72х116, чорний+бежевий</name>
@@ -83966,7 +83959,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704563-4346</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 21х32, чорний+бузковий</name>
@@ -83990,7 +83983,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704563-4347</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 25х34, чорний+бузковий</name>
@@ -84014,7 +84007,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704563-4348</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 28х40, чорний+бузковий</name>
@@ -84038,7 +84031,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704563-4349</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 34х46, чорний+бузковий</name>
@@ -84062,7 +84055,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704563-4350</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 25х40, чорний+бузковий</name>
@@ -84086,7 +84079,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704563-4351</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 29х46, чорний+бузковий</name>
@@ -84110,7 +84103,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704563-4352</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 35х54, чорний+бузковий</name>
@@ -84134,7 +84127,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704563-4353</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 43х64, чорний+бузковий</name>
@@ -84158,7 +84151,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704563-4354</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 51х78, чорний+бузковий</name>
@@ -84182,7 +84175,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704563-4355</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 58х86, чорний+бузковий</name>
@@ -84206,7 +84199,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704563-4356</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 66х98, чорний+бузковий</name>
@@ -84230,7 +84223,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704563-4357</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 72х116, чорний+бузковий</name>
@@ -84254,7 +84247,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704563-4358</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 21х32, чорний+сірий</name>
@@ -84278,7 +84271,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704563-4359</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 25х34, чорний+сірий</name>
@@ -84302,7 +84295,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704563-4360</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 28х40, чорний+сірий</name>
@@ -84326,7 +84319,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704563-4361</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 34х46, чорний+сірий</name>
@@ -84350,7 +84343,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704563-4362</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 25х40, чорний+сірий</name>
@@ -84374,7 +84367,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704563-4363</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 29х46, чорний+сірий</name>
@@ -84398,7 +84391,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704563-4364</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 35х54, чорний+сірий</name>
@@ -84422,7 +84415,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704563-4365</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 43х64, чорний+сірий</name>
@@ -84446,7 +84439,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704563-4366</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 51х78, чорний+сірий</name>
@@ -84470,7 +84463,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704563-4367</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 58х86, чорний+сірий</name>
@@ -84494,7 +84487,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704563-4368</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 66х98, чорний+сірий</name>
@@ -84518,7 +84511,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704563-4369</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 72х116, чорний+сірий</name>
@@ -84542,7 +84535,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4370</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 21х32, чорний+малиновий</name>
@@ -84566,7 +84559,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4371</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 25х34, чорний+малиновий</name>
@@ -84590,7 +84583,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4372</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 28х40, чорний+малиновий</name>
@@ -84614,7 +84607,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4373</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 34х46, чорний+малиновий</name>
@@ -84638,7 +84631,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4374</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 25х40, чорний+малиновий</name>
@@ -84662,7 +84655,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4375</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 29х46, чорний+малиновий</name>
@@ -84686,7 +84679,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4376</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 35х54, чорний+малиновий</name>
@@ -84710,7 +84703,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4377</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 43х64, чорний+малиновий</name>
@@ -84734,7 +84727,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4378</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 51х78, чорний+малиновий</name>
@@ -84758,7 +84751,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4379</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 58х86, чорний+малиновий</name>
@@ -84782,7 +84775,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4380</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 66х98, чорний+малиновий</name>
@@ -84806,7 +84799,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4381</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 72х116, чорний+малиновий</name>
@@ -84830,7 +84823,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4382</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 36х47, бежевий+беж</name>
@@ -84854,7 +84847,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4383</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 41х50, бежевий+беж</name>
@@ -84878,7 +84871,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4384</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 47х56, бежевий+беж</name>
@@ -84902,7 +84895,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4385</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 47х60, бежевий+беж</name>
@@ -84926,7 +84919,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4386</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 28х60, бежевий+беж</name>
@@ -84950,7 +84943,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/59db523422a56a.jpg</picture>
         <vendorCode>s2_4823118704563-4387</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 38х66, бежевий+беж</name>
@@ -84974,7 +84967,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4394</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 36х47, малиновий</name>
@@ -84998,7 +84991,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4395</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 41х50, малиновий</name>
@@ -85022,7 +85015,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4396</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 47х56, малиновий</name>
@@ -85046,7 +85039,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4397</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 47х60, малиновий</name>
@@ -85070,7 +85063,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4398</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 28х60, малиновий</name>
@@ -85094,7 +85087,7 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kombnezon-felks-zoobaza--21x32-chorniybezheviy-27667314329309_+019f08b10c.jpg</picture>
+        <picture>https://basmati.com.ua/odyag/9c81a9f02eb69f.jpg</picture>
         <vendorCode>s2_4823118704563-4399</vendorCode>
         <vendor>ЗооБаза</vendor>
         <name>Комбінезон Фелікс - 38х66, малиновий</name>
@@ -98877,12 +98870,12 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/extra/37ca05d08ca2f0.jpg</picture>
+        <picture>https://basmati.com.ua/extra/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704877</vendorCode>
         <vendor>ЗооБаза</vendor>
         <barcode>4823118704877</barcode>
         <name>Фелікс комбінезон - бузковий, такса мала 36х47</name>
-        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. На фото модель може бути в іншому кольорі — колір цього товару: бузковий. Розмір: такса мала 36х47. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
+        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. Розмір: такса мала 36х47. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
         <param name="Розмір">такса мала 36х47</param>
         <param name="Цвет">бузковий</param>
         <weight>0.3</weight>
@@ -98891,7 +98884,7 @@
         <price_b2b>1068</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Фелікс комбінезон - бузковий, такса мала 36х47</name_ua>
-        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. На фото модель може бути в іншому кольорі — колір цього товару: бузковий. Розмір: такса мала 36х47. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
+        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. Розмір: такса мала 36х47. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
         <keywords>фелікс комбінезон, одяг для тварин, швейні вироби, бузковий, zoobaza, zbmokriy</keywords>
         <keywords_ua>фелікс комбінезон, одяг для тварин, швейні вироби, бузковий, zoobaza, zbmokriy</keywords_ua>
       </offer>
@@ -98901,12 +98894,12 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/extra/37ca05d08ca2f0.jpg</picture>
+        <picture>https://basmati.com.ua/extra/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704884</vendorCode>
         <vendor>ЗооБаза</vendor>
         <barcode>4823118704884</barcode>
         <name>Фелікс комбінезон - бузковий, такса середня 41х50</name>
-        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. На фото модель може бути в іншому кольорі — колір цього товару: бузковий. Розмір: такса середня 41х50. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
+        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. Розмір: такса середня 41х50. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
         <param name="Розмір">такса середня 41х50</param>
         <param name="Цвет">бузковий</param>
         <weight>0.3</weight>
@@ -98915,7 +98908,7 @@
         <price_b2b>1191</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Фелікс комбінезон - бузковий, такса середня 41х50</name_ua>
-        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. На фото модель може бути в іншому кольорі — колір цього товару: бузковий. Розмір: такса середня 41х50. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
+        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. Розмір: такса середня 41х50. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
         <keywords>фелікс комбінезон, одяг для тварин, швейні вироби, бузковий, zoobaza, zbmokriy</keywords>
         <keywords_ua>фелікс комбінезон, одяг для тварин, швейні вироби, бузковий, zoobaza, zbmokriy</keywords_ua>
       </offer>
@@ -98925,12 +98918,12 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/extra/37ca05d08ca2f0.jpg</picture>
+        <picture>https://basmati.com.ua/extra/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704891</vendorCode>
         <vendor>ЗооБаза</vendor>
         <barcode>4823118704891</barcode>
         <name>Фелікс комбінезон - бузковий, такса 47х56</name>
-        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. На фото модель може бути в іншому кольорі — колір цього товару: бузковий. Розмір: такса 47х56. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
+        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. Розмір: такса 47х56. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
         <param name="Розмір">такса 47х56</param>
         <param name="Цвет">бузковий</param>
         <weight>0.3</weight>
@@ -98939,7 +98932,7 @@
         <price_b2b>1326</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Фелікс комбінезон - бузковий, такса 47х56</name_ua>
-        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. На фото модель може бути в іншому кольорі — колір цього товару: бузковий. Розмір: такса 47х56. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
+        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. Розмір: такса 47х56. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
         <keywords>фелікс комбінезон, одяг для тварин, швейні вироби, бузковий, zoobaza, zbmokriy</keywords>
         <keywords_ua>фелікс комбінезон, одяг для тварин, швейні вироби, бузковий, zoobaza, zbmokriy</keywords_ua>
       </offer>
@@ -98949,12 +98942,12 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/extra/37ca05d08ca2f0.jpg</picture>
+        <picture>https://basmati.com.ua/extra/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704907</vendorCode>
         <vendor>ЗооБаза</vendor>
         <barcode>4823118704907</barcode>
         <name>Фелікс комбінезон - бузковий, такса велика 47х60</name>
-        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. На фото модель може бути в іншому кольорі — колір цього товару: бузковий. Розмір: такса велика 47х60. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
+        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. Розмір: такса велика 47х60. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
         <param name="Розмір">такса велика 47х60</param>
         <param name="Цвет">бузковий</param>
         <weight>0.3</weight>
@@ -98963,7 +98956,7 @@
         <price_b2b>1410</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Фелікс комбінезон - бузковий, такса велика 47х60</name_ua>
-        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. На фото модель може бути в іншому кольорі — колір цього товару: бузковий. Розмір: такса велика 47х60. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
+        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. Розмір: такса велика 47х60. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
         <keywords>фелікс комбінезон, одяг для тварин, швейні вироби, бузковий, zoobaza, zbmokriy</keywords>
         <keywords_ua>фелікс комбінезон, одяг для тварин, швейні вироби, бузковий, zoobaza, zbmokriy</keywords_ua>
       </offer>
@@ -98973,12 +98966,12 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/extra/37ca05d08ca2f0.jpg</picture>
+        <picture>https://basmati.com.ua/extra/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704914</vendorCode>
         <vendor>ЗооБаза</vendor>
         <barcode>4823118704914</barcode>
         <name>Фелікс комбінезон - бузковий, мопс 28х60</name>
-        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. На фото модель може бути в іншому кольорі — колір цього товару: бузковий. Розмір: мопс 28х60. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
+        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. Розмір: мопс 28х60. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
         <param name="Розмір">мопс 28х60</param>
         <param name="Цвет">бузковий</param>
         <weight>0.3</weight>
@@ -98987,7 +98980,7 @@
         <price_b2b>1281</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Фелікс комбінезон - бузковий, мопс 28х60</name_ua>
-        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. На фото модель може бути в іншому кольорі — колір цього товару: бузковий. Розмір: мопс 28х60. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
+        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. Розмір: мопс 28х60. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
         <keywords>фелікс комбінезон, одяг для тварин, швейні вироби, бузковий, zoobaza, zbmokriy</keywords>
         <keywords_ua>фелікс комбінезон, одяг для тварин, швейні вироби, бузковий, zoobaza, zbmokriy</keywords_ua>
       </offer>
@@ -98997,12 +98990,12 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/extra/37ca05d08ca2f0.jpg</picture>
+        <picture>https://basmati.com.ua/extra/3930a7737e684e.jpg</picture>
         <vendorCode>s2_4823118704921</vendorCode>
         <vendor>ЗооБаза</vendor>
         <barcode>4823118704921</barcode>
         <name>Фелікс комбінезон - бузковий, мопс-2 38х66</name>
-        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. На фото модель може бути в іншому кольорі — колір цього товару: бузковий. Розмір: мопс-2 38х66. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
+        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. Розмір: мопс-2 38х66. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
         <param name="Розмір">мопс-2 38х66</param>
         <param name="Цвет">бузковий</param>
         <weight>0.3</weight>
@@ -99011,7 +99004,7 @@
         <price_b2b>1350</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Фелікс комбінезон - бузковий, мопс-2 38х66</name_ua>
-        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. На фото модель може бути в іншому кольорі — колір цього товару: бузковий. Розмір: мопс-2 38х66. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
+        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: бузковий. Розмір: мопс-2 38х66. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
         <keywords>фелікс комбінезон, одяг для тварин, швейні вироби, бузковий, zoobaza, zbmokriy</keywords>
         <keywords_ua>фелікс комбінезон, одяг для тварин, швейні вироби, бузковий, zoobaza, zbmokriy</keywords_ua>
       </offer>
@@ -99021,12 +99014,12 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/extra/37ca05d08ca2f0.jpg</picture>
+        <picture>https://basmati.com.ua/extra/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704693</vendorCode>
         <vendor>ЗооБаза</vendor>
         <barcode>4823118704693</barcode>
         <name>Фелікс комбінезон - сірий, такса мала 36х47</name>
-        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. На фото модель може бути в іншому кольорі — колір цього товару: сірий. Розмір: такса мала 36х47. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
+        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. Розмір: такса мала 36х47. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
         <param name="Розмір">такса мала 36х47</param>
         <param name="Цвет">сірий</param>
         <weight>0.3</weight>
@@ -99035,7 +99028,7 @@
         <price_b2b>1068</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Фелікс комбінезон - сірий, такса мала 36х47</name_ua>
-        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. На фото модель може бути в іншому кольорі — колір цього товару: сірий. Розмір: такса мала 36х47. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
+        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. Розмір: такса мала 36х47. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
         <keywords>фелікс комбінезон, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords>
         <keywords_ua>фелікс комбінезон, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords_ua>
       </offer>
@@ -99045,12 +99038,12 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/extra/37ca05d08ca2f0.jpg</picture>
+        <picture>https://basmati.com.ua/extra/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704709</vendorCode>
         <vendor>ЗооБаза</vendor>
         <barcode>4823118704709</barcode>
         <name>Фелікс комбінезон - сірий, такса середня 41х50</name>
-        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. На фото модель може бути в іншому кольорі — колір цього товару: сірий. Розмір: такса середня 41х50. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
+        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. Розмір: такса середня 41х50. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
         <param name="Розмір">такса середня 41х50</param>
         <param name="Цвет">сірий</param>
         <weight>0.3</weight>
@@ -99059,7 +99052,7 @@
         <price_b2b>1191</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Фелікс комбінезон - сірий, такса середня 41х50</name_ua>
-        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. На фото модель може бути в іншому кольорі — колір цього товару: сірий. Розмір: такса середня 41х50. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
+        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. Розмір: такса середня 41х50. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
         <keywords>фелікс комбінезон, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords>
         <keywords_ua>фелікс комбінезон, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords_ua>
       </offer>
@@ -99069,12 +99062,12 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/extra/37ca05d08ca2f0.jpg</picture>
+        <picture>https://basmati.com.ua/extra/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704716</vendorCode>
         <vendor>ЗооБаза</vendor>
         <barcode>4823118704716</barcode>
         <name>Фелікс комбінезон - сірий, такса 47х56</name>
-        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. На фото модель може бути в іншому кольорі — колір цього товару: сірий. Розмір: такса 47х56. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
+        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. Розмір: такса 47х56. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
         <param name="Розмір">такса 47х56</param>
         <param name="Цвет">сірий</param>
         <weight>0.3</weight>
@@ -99083,7 +99076,7 @@
         <price_b2b>1326</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Фелікс комбінезон - сірий, такса 47х56</name_ua>
-        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. На фото модель може бути в іншому кольорі — колір цього товару: сірий. Розмір: такса 47х56. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
+        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. Розмір: такса 47х56. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
         <keywords>фелікс комбінезон, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords>
         <keywords_ua>фелікс комбінезон, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords_ua>
       </offer>
@@ -99093,12 +99086,12 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/extra/37ca05d08ca2f0.jpg</picture>
+        <picture>https://basmati.com.ua/extra/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704723</vendorCode>
         <vendor>ЗооБаза</vendor>
         <barcode>4823118704723</barcode>
         <name>Фелікс комбінезон - сірий, такса велика 47х60</name>
-        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. На фото модель може бути в іншому кольорі — колір цього товару: сірий. Розмір: такса велика 47х60. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
+        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. Розмір: такса велика 47х60. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
         <param name="Розмір">такса велика 47х60</param>
         <param name="Цвет">сірий</param>
         <weight>0.3</weight>
@@ -99107,7 +99100,7 @@
         <price_b2b>1410</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Фелікс комбінезон - сірий, такса велика 47х60</name_ua>
-        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. На фото модель може бути в іншому кольорі — колір цього товару: сірий. Розмір: такса велика 47х60. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
+        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. Розмір: такса велика 47х60. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
         <keywords>фелікс комбінезон, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords>
         <keywords_ua>фелікс комбінезон, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords_ua>
       </offer>
@@ -99117,12 +99110,12 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/extra/37ca05d08ca2f0.jpg</picture>
+        <picture>https://basmati.com.ua/extra/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704730</vendorCode>
         <vendor>ЗооБаза</vendor>
         <barcode>4823118704730</barcode>
         <name>Фелікс комбінезон - сірий, мопс 28х60</name>
-        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. На фото модель може бути в іншому кольорі — колір цього товару: сірий. Розмір: мопс 28х60. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
+        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. Розмір: мопс 28х60. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
         <param name="Розмір">мопс 28х60</param>
         <param name="Цвет">сірий</param>
         <weight>0.3</weight>
@@ -99131,7 +99124,7 @@
         <price_b2b>1281</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Фелікс комбінезон - сірий, мопс 28х60</name_ua>
-        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. На фото модель може бути в іншому кольорі — колір цього товару: сірий. Розмір: мопс 28х60. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
+        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. Розмір: мопс 28х60. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
         <keywords>фелікс комбінезон, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords>
         <keywords_ua>фелікс комбінезон, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords_ua>
       </offer>
@@ -99141,12 +99134,12 @@
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/extra/37ca05d08ca2f0.jpg</picture>
+        <picture>https://basmati.com.ua/extra/3482741ace3c14.jpg</picture>
         <vendorCode>s2_4823118704747</vendorCode>
         <vendor>ЗооБаза</vendor>
         <barcode>4823118704747</barcode>
         <name>Фелікс комбінезон - сірий, мопс-2 38х66</name>
-        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. На фото модель може бути в іншому кольорі — колір цього товару: сірий. Розмір: мопс-2 38х66. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
+        <description>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. Розмір: мопс-2 38х66. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description>
         <param name="Розмір">мопс-2 38х66</param>
         <param name="Цвет">сірий</param>
         <weight>0.3</weight>
@@ -99155,7 +99148,7 @@
         <price_b2b>1350</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Фелікс комбінезон - сірий, мопс-2 38х66</name_ua>
-        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. На фото модель може бути в іншому кольорі — колір цього товару: сірий. Розмір: мопс-2 38х66. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
+        <description_ua>Комбінезон закриває спину, живіт і лапи — це найтепліший варіант з усього одягу. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка. Фелікс комбінезон — виріб власного виробництва. КОМБІНЕЗОН ФЕЛІКС – виконаний з непромокаємої плащової. Колір: сірий. Розмір: мопс-2 38х66. У лінійці 6 розмірів — від 36х47 до 38х66. Доставка Новою Поштою по всій Україні.</description_ua>
         <keywords>фелікс комбінезон, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords>
         <keywords_ua>фелікс комбінезон, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords_ua>
       </offer>
