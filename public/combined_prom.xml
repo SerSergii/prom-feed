@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2027-01-02 04:43">
+<yml_catalog date="2027-01-02 08:40">
   <shop>
     <name>Мій Магазин</name>
     <company>ФОП</company>
@@ -4922,6 +4922,35 @@
         <param name="Бренд">ST Leather</param>
         <param name="Размеры (см)">17х9</param>
         <param name="Иконки">Хит</param>
+      </offer>
+      <offer id="s1_48159" group_id="19186421" available="true">
+        <url>https://sumkioptom.com.ua/muzhskaya-klyuchnitsa-koshelek-st-leather-18839-chernyj.html</url>
+        <oldprice>1052</oldprice>
+        <price>768</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_18</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/10/72873906230478_+65d1cacdf5.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/10/77122594029306_+0b294482c1.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/10/muzhskaya-klyuchnitsa-koshelek-st-leather-18839-chernyj.html-37861780538688_+39cb0572b1.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/10/muzhskaya-klyuchnitsa-koshelek-st-leather-18839-chernyj.html-44361872166682_+f02eb687ac.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/10/52604792070295_+ff989ae354.jpeg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/10/23393394658717_+b22ba9061d.jpeg</picture>
+        <vendorCode>s1_18839</vendorCode>
+        <vendor>ST Leather</vendor>
+        <name>Мужская ключница-кошелек ST Leather 18839 Черный</name>
+        <description>&lt;p&gt;Материал: натуральная кожа;&amp;nbsp;&lt;br /&gt;  Размеры (ШхВ, см): 7х15;&lt;br /&gt;  Цвет: черный;&lt;br /&gt;  Страна производитель: Китай;&lt;br /&gt;  Страна происхождения ТМ: Украина.&amp;nbsp;&lt;/p&gt;    &lt;p&gt;Описание:&lt;br /&gt;  - мужской кошелек-ключница из натуральной кожи на кнопках;&lt;br /&gt;  - внутри расположено одно большое отделение для купюр по всей длине;&lt;br /&gt;  - одно отделение на молнии по всей длине;&lt;br /&gt;  - отделение для монет на молнии;&lt;br /&gt;  - ключница на 6 ключей ;&lt;br /&gt;  - два потайных отделения;&amp;nbsp;&lt;/p&gt;    &lt;p&gt;Замечательный мужской кошелек-ключница из натуральной кожи высокого качества черного цвета. Очень удобный и комфортный в использовании. Имеет полноценное отделение для купюр, большое отделение на молнии для других ценностей и небольшую монетницу тоже на молнии. В ключнице есть шесть креплений для стандартных ключей. Данный кошелек легко поместится в любую мужскую сумку или может использоваться как самостоятельный аксессуар. Закрывается данная ключница на две кнопки, удобно и практично. Прекрасно подойдет на подарок мужчине любого возраста. Упаковано в фирменную коробку белого цвета.&lt;/p&gt;  </description>
+        <name_ua>Чоловіча ключниця-гаманець ST Leather 18839 Чорний</name_ua>
+        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&amp;nbsp;&lt;br /&gt;  Розміри (ШхВ, см): 7х15;&lt;br /&gt;  Колір: чорний;&lt;br /&gt;  Країна виробник: Китай;&lt;br /&gt;  Країна походження ТМ: Україна.&amp;nbsp;&lt;!-- p--&gt;&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;br /&gt;  - чоловічий гаманець-ключниця з натуральної шкіри на кнопках;&lt;br /&gt;  - всередині розташоване одне велике відділення для купюр по всій довжині;&lt;br /&gt;  - одне відділення на блискавці по всій довжині;&lt;br /&gt;  - відділення для монет на блискавці;&lt;br /&gt;  - ключниця на 6 ключів;&lt;br /&gt;  - два потаємних відділення.&amp;nbsp;&lt;!-- p--&gt;&lt;/p&gt;    &lt;p&gt;Чудовий чоловічий гаманець-ключниця з натуральної шкіри високої якості чорного кольору. Дуже зручний і комфортний у використанні. Має повноцінне відділення для купюр, велике відділення на блискавці для інших цінностей і невелику монетницю&amp;nbsp;теж на блискавці. У ключниці є шість кріплень для стандартних ключів. Даний гаманець легко поміститься в будь-яку чоловічу сумку або може використовуватися як самостійний аксесуар. Закривається дана ключниця на дві кнопки, зручно і практично. Прекрасно підійде на подарунок чоловікові будь-якого віку. Упаковано в фірмову коробку білого кольору. &lt;!-- P--&gt;&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Чорний</param>
+        <param name="Пол">Мужской</param>
+        <param name="Страна происхождения ТМ">Украина</param>
+        <param name="Страна производитель">Китай</param>
+        <param name="Тип застежки">Кнопка</param>
+        <param name="Размер">Средние</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">ST Leather</param>
+        <param name="Размеры (см)">7х15</param>
       </offer>
       <offer id="s1_48191" group_id="19213421" available="true">
         <url>https://sumkioptom.com.ua/muzhskoj-koshelek-st-leather-18319-st160-kozhanyj-chernyj.html</url>
@@ -10865,70 +10894,6 @@
         <param name="Бренд">SHVIGEL</param>
         <param name="Размеры (см)">20х22х4</param>
       </offer>
-      <offer id="s1_54156" group_id="111676421" available="true">
-        <url>https://sumkioptom.com.ua/nebolshoj-bumazhnik-dlya-muzhchin-iz-glyantsevoj-naturalnoj-kozhi-tony-perotti-208981-3549-nero-chernyj.html</url>
-        <price>1975</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_18</categoryId>
-        <quantity_in_stock>1</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/7/11838695777386_+2b56af0f40.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/47800293715792_+483c792370.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/78693281959587_+bc51e59828.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/79646465924816_+b4e1124fee.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/93023872198470_+649df62f58.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/51089380695545_+e74488b611.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/15333295022962_+abf59470ff.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/90285517962996_+a48d133dcd.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/86038770413710_+3423a0044a.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/7/67816355209595_+d5efa8cade.jpg</picture>
-        <vendorCode>s1_20898_1</vendorCode>
-        <vendor>Tony Perotti</vendor>
-        <name>Небольшой бумажник для мужчин из глянцевой натуральной кожи Tony Perotti 20898_1 (3549 nero) Черный</name>
-        <description>&lt;p&gt;&amp;nbsp;Материал: натуральная кожа;&amp;nbsp;&lt;br /&gt;  &amp;nbsp;Размеры (ШхВхГ, см): 8х10,5х0,5 см;&lt;br /&gt;  &amp;nbsp;Цвет: черный;&lt;br /&gt;  &amp;nbsp;Страна производитель: Италия.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;&amp;ndash; выполнено из натуральной кожи высокого качества;&lt;br /&gt;  &amp;ndash; компактный формат в два сложения;&lt;br /&gt;  &amp;ndash; классический коричневый цвет;&lt;br /&gt;  &amp;ndash; общее отделение для купюр;&lt;br /&gt;  &amp;ndash; внешняя монетница&lt;br /&gt;  &amp;ndash; 8 слотов для банковских и дисконтных карт;&lt;br /&gt;  &amp;ndash; без застёжки для лаконичного дизайна;&lt;br /&gt;  &amp;ndash; качественная брендированная фурнитура Tony Perotti;&lt;br /&gt;  &amp;ndash; тисненный логотип Tony Perotti на лицевой и внутренней стороне;&lt;br /&gt;  &amp;ndash; стильный и удобный аксессуар для повседневного использования.&lt;/p&gt;    &lt;p&gt;Компактное портмоне Tony Perotti в два сложения сочетает компактность, функциональность и премиальный стиль. Продуманная внутренняя организация позволяет удобно хранить купюры, монету и карты. Фирменная брендированная фурнитура и тисненный логотип на лицевой и внутренней сторонах подчёркивают высокое качество и элегантность изделия.&lt;/p&gt;  </description>
-        <name_ua>Невеликий гаманець для чоловіків з натуральної глянсової шкіри Tony Perotti 20898_1 (3549 nero) Чорний</name_ua>
-        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&amp;nbsp;&lt;br /&gt;  Розміри (ШхВхГ, см): 8х10,5х0,5 см;&amp;nbsp;&lt;br /&gt;  Колір: чорний;&amp;nbsp;&lt;br /&gt;  Країна виробник: Італія.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- виготовлено з натуральної шкіри високої якості;&lt;br /&gt;  - компактний формат у дві додавання;&lt;br /&gt;  - класичний коричневий колір;&lt;br /&gt;  - загальне відділення для купюр;&lt;br /&gt;  - зовнішня монетниця&lt;br /&gt;  - 8 слотів для банківських та дисконтних карток;&lt;br /&gt;  - без застібки для лаконічного дизайну;&lt;br /&gt;  - якісна брендована фурнітура Tony Perotti;&lt;br /&gt;  - тиснений логотип Tony Perotti на лицьовій та внутрішній стороні;&lt;br /&gt;  - стильний та зручний аксесуар для повсякденного використання.&lt;/p&gt;    &lt;p&gt;Компактне портмоне Tony Perotti у дві складові поєднує компактність, функціональність та преміальний стиль. Продумана внутрішня організація дозволяє зручно зберігати купюри, монету та карти. Фірмова брендована фурнітура та тиснений логотип на лицьовій та внутрішній сторонах підкреслюють високу якість та елегантність виробу.&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Пол">Мужской</param>
-        <param name="Страна происхождения ТМ">Италия</param>
-        <param name="Страна производитель">Италия</param>
-        <param name="Особенности кошелька">молодежные|для карт</param>
-        <param name="Тип застежки">Без застежки</param>
-        <param name="Формат">Вертикальный|Прямоугольный</param>
-        <param name="Размер">Средние</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">Tony Perotti</param>
-        <param name="Размеры (см)">8х10,5х0,5</param>
-        <param name="Тип кошелька">бумажники|портмоне|вместительные|двойного сложения</param>
-      </offer>
-      <offer id="s1_48159" group_id="19186421" available="true">
-        <url>https://sumkioptom.com.ua/muzhskaya-klyuchnitsa-koshelek-st-leather-18839-chernyj.html</url>
-        <oldprice>1052</oldprice>
-        <price>768</price>
-        <currencyId>UAH</currencyId>
-        <categoryId>s1_18</categoryId>
-        <quantity_in_stock>2</quantity_in_stock>
-        <picture>https://sumkioptom.com.ua/content/images/10/72873906230478_+65d1cacdf5.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/10/77122594029306_+0b294482c1.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/10/muzhskaya-klyuchnitsa-koshelek-st-leather-18839-chernyj.html-37861780538688_+39cb0572b1.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/10/muzhskaya-klyuchnitsa-koshelek-st-leather-18839-chernyj.html-44361872166682_+f02eb687ac.jpg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/10/52604792070295_+ff989ae354.jpeg</picture>
-        <picture>https://sumkioptom.com.ua/content/images/10/23393394658717_+b22ba9061d.jpeg</picture>
-        <vendorCode>s1_18839</vendorCode>
-        <vendor>ST Leather</vendor>
-        <name>Мужская ключница-кошелек ST Leather 18839 Черный</name>
-        <description>&lt;p&gt;Материал: натуральная кожа;&amp;nbsp;&lt;br /&gt;  Размеры (ШхВ, см): 7х15;&lt;br /&gt;  Цвет: черный;&lt;br /&gt;  Страна производитель: Китай;&lt;br /&gt;  Страна происхождения ТМ: Украина.&amp;nbsp;&lt;/p&gt;    &lt;p&gt;Описание:&lt;br /&gt;  - мужской кошелек-ключница из натуральной кожи на кнопках;&lt;br /&gt;  - внутри расположено одно большое отделение для купюр по всей длине;&lt;br /&gt;  - одно отделение на молнии по всей длине;&lt;br /&gt;  - отделение для монет на молнии;&lt;br /&gt;  - ключница на 6 ключей ;&lt;br /&gt;  - два потайных отделения;&amp;nbsp;&lt;/p&gt;    &lt;p&gt;Замечательный мужской кошелек-ключница из натуральной кожи высокого качества черного цвета. Очень удобный и комфортный в использовании. Имеет полноценное отделение для купюр, большое отделение на молнии для других ценностей и небольшую монетницу тоже на молнии. В ключнице есть шесть креплений для стандартных ключей. Данный кошелек легко поместится в любую мужскую сумку или может использоваться как самостоятельный аксессуар. Закрывается данная ключница на две кнопки, удобно и практично. Прекрасно подойдет на подарок мужчине любого возраста. Упаковано в фирменную коробку белого цвета.&lt;/p&gt;  </description>
-        <name_ua>Чоловіча ключниця-гаманець ST Leather 18839 Чорний</name_ua>
-        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&amp;nbsp;&lt;br /&gt;  Розміри (ШхВ, см): 7х15;&lt;br /&gt;  Колір: чорний;&lt;br /&gt;  Країна виробник: Китай;&lt;br /&gt;  Країна походження ТМ: Україна.&amp;nbsp;&lt;!-- p--&gt;&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Опис:&lt;/strong&gt;&lt;br /&gt;  - чоловічий гаманець-ключниця з натуральної шкіри на кнопках;&lt;br /&gt;  - всередині розташоване одне велике відділення для купюр по всій довжині;&lt;br /&gt;  - одне відділення на блискавці по всій довжині;&lt;br /&gt;  - відділення для монет на блискавці;&lt;br /&gt;  - ключниця на 6 ключів;&lt;br /&gt;  - два потаємних відділення.&amp;nbsp;&lt;!-- p--&gt;&lt;/p&gt;    &lt;p&gt;Чудовий чоловічий гаманець-ключниця з натуральної шкіри високої якості чорного кольору. Дуже зручний і комфортний у використанні. Має повноцінне відділення для купюр, велике відділення на блискавці для інших цінностей і невелику монетницю&amp;nbsp;теж на блискавці. У ключниці є шість кріплень для стандартних ключів. Даний гаманець легко поміститься в будь-яку чоловічу сумку або може використовуватися як самостійний аксесуар. Закривається дана ключниця на дві кнопки, зручно і практично. Прекрасно підійде на подарунок чоловікові будь-якого віку. Упаковано в фірмову коробку білого кольору. &lt;!-- P--&gt;&lt;/p&gt;  </description_ua>
-        <param name="Цвет">Чорний</param>
-        <param name="Пол">Мужской</param>
-        <param name="Страна происхождения ТМ">Украина</param>
-        <param name="Страна производитель">Китай</param>
-        <param name="Тип застежки">Кнопка</param>
-        <param name="Размер">Средние</param>
-        <param name="Материал">Натуральная кожа</param>
-        <param name="Бренд">ST Leather</param>
-        <param name="Размеры (см)">7х15</param>
-      </offer>
       <offer id="s1_48182" group_id="15435422" available="true">
         <url>https://sumkioptom.com.ua/muzhskoj-kozhanyj-remen-s-zakruglennoj-klassicheskoj-pryazhkoj-vintage-20230-korichnevyj.html</url>
         <oldprice>1626</oldprice>
@@ -16677,7 +16642,7 @@
         <param name="Цвет">Чорний</param>
         <param name="Страна происхождения ТМ">Украина</param>
         <param name="Страна производитель">Китай</param>
-        <param name="Особенности сумки">Городской стиль|Карман для ноутбука|Вмещает А4|Для документов|Деловой стиль|Для ноутбука</param>
+        <param name="Особенности сумки">Карман для ноутбука|Городской стиль|Вмещает А4|Для документов|Деловой стиль|Для ноутбука</param>
         <param name="Можно носить">В руке|Через плечо</param>
         <param name="Формат">Горизонтальный|Прямоугольный</param>
         <param name="Материал">Натуральная кожа</param>
@@ -18015,6 +17980,41 @@
         <name_ua>Гаманець для чоловіків з глянсової натуральної шкіри Tony Perotti 20897_1 (3549 moro) Коричневий</name_ua>
         <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&amp;nbsp;&lt;br /&gt;  Розміри (ШхВхГ, см): 8х10,5х0,5 см;&amp;nbsp;&lt;br /&gt;  Колір: коричневий;&amp;nbsp;&lt;br /&gt;  Країна виробник: Італія.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- виготовлено з натуральної шкіри високої якості;&lt;br /&gt;  - компактний формат у дві додавання;&lt;br /&gt;  - класичний коричневий колір;&lt;br /&gt;  - загальне відділення для купюр;&lt;br /&gt;  - зовнішня монетниця&lt;br /&gt;  - 8 слотів для банківських та дисконтних карток;&lt;br /&gt;  - без застібки для лаконічного дизайну;&lt;br /&gt;  - якісна брендована фурнітура Tony Perotti;&lt;br /&gt;  - тиснений логотип Tony Perotti на лицьовій та внутрішній стороні;&lt;br /&gt;  - стильний та зручний аксесуар для повсякденного використання.&lt;/p&gt;    &lt;p&gt;Невелике портмоне Tony Perotti у дві складові поєднує компактність, функціональність та преміальний стиль. Продумана внутрішня організація дозволяє зручно зберігати купюри, монету та карти. Фірмова брендована фурнітура та тиснений логотип на лицьовій та внутрішній сторонах підкреслюють високу якість та елегантність виробу.&lt;/p&gt;  </description_ua>
         <param name="Цвет">Коричневий</param>
+        <param name="Пол">Мужской</param>
+        <param name="Страна происхождения ТМ">Италия</param>
+        <param name="Страна производитель">Италия</param>
+        <param name="Особенности кошелька">молодежные|для карт</param>
+        <param name="Тип застежки">Без застежки</param>
+        <param name="Формат">Вертикальный|Прямоугольный</param>
+        <param name="Размер">Средние</param>
+        <param name="Материал">Натуральная кожа</param>
+        <param name="Бренд">Tony Perotti</param>
+        <param name="Размеры (см)">8х10,5х0,5</param>
+        <param name="Тип кошелька">бумажники|портмоне|вместительные|двойного сложения</param>
+      </offer>
+      <offer id="s1_54156" group_id="111676421" available="true">
+        <url>https://sumkioptom.com.ua/nebolshoj-bumazhnik-dlya-muzhchin-iz-glyantsevoj-naturalnoj-kozhi-tony-perotti-208981-3549-nero-chernyj.html</url>
+        <price>1975</price>
+        <currencyId>UAH</currencyId>
+        <categoryId>s1_18</categoryId>
+        <quantity_in_stock>2</quantity_in_stock>
+        <picture>https://sumkioptom.com.ua/content/images/7/11838695777386_+2b56af0f40.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/47800293715792_+483c792370.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/78693281959587_+bc51e59828.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/79646465924816_+b4e1124fee.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/93023872198470_+649df62f58.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/51089380695545_+e74488b611.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/15333295022962_+abf59470ff.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/90285517962996_+a48d133dcd.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/86038770413710_+3423a0044a.jpg</picture>
+        <picture>https://sumkioptom.com.ua/content/images/7/67816355209595_+d5efa8cade.jpg</picture>
+        <vendorCode>s1_20898_1</vendorCode>
+        <vendor>Tony Perotti</vendor>
+        <name>Небольшой бумажник для мужчин из глянцевой натуральной кожи Tony Perotti 20898_1 (3549 nero) Черный</name>
+        <description>&lt;p&gt;&amp;nbsp;Материал: натуральная кожа;&amp;nbsp;&lt;br /&gt;  &amp;nbsp;Размеры (ШхВхГ, см): 8х10,5х0,5 см;&lt;br /&gt;  &amp;nbsp;Цвет: черный;&lt;br /&gt;  &amp;nbsp;Страна производитель: Италия.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особенности:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;&amp;ndash; выполнено из натуральной кожи высокого качества;&lt;br /&gt;  &amp;ndash; компактный формат в два сложения;&lt;br /&gt;  &amp;ndash; классический коричневый цвет;&lt;br /&gt;  &amp;ndash; общее отделение для купюр;&lt;br /&gt;  &amp;ndash; внешняя монетница&lt;br /&gt;  &amp;ndash; 8 слотов для банковских и дисконтных карт;&lt;br /&gt;  &amp;ndash; без застёжки для лаконичного дизайна;&lt;br /&gt;  &amp;ndash; качественная брендированная фурнитура Tony Perotti;&lt;br /&gt;  &amp;ndash; тисненный логотип Tony Perotti на лицевой и внутренней стороне;&lt;br /&gt;  &amp;ndash; стильный и удобный аксессуар для повседневного использования.&lt;/p&gt;    &lt;p&gt;Компактное портмоне Tony Perotti в два сложения сочетает компактность, функциональность и премиальный стиль. Продуманная внутренняя организация позволяет удобно хранить купюры, монету и карты. Фирменная брендированная фурнитура и тисненный логотип на лицевой и внутренней сторонах подчёркивают высокое качество и элегантность изделия.&lt;/p&gt;  </description>
+        <name_ua>Невеликий гаманець для чоловіків з натуральної глянсової шкіри Tony Perotti 20898_1 (3549 nero) Чорний</name_ua>
+        <description_ua>&lt;p&gt;Матеріал: натуральна шкіра;&amp;nbsp;&lt;br /&gt;  Розміри (ШхВхГ, см): 8х10,5х0,5 см;&amp;nbsp;&lt;br /&gt;  Колір: чорний;&amp;nbsp;&lt;br /&gt;  Країна виробник: Італія.&lt;/p&gt;    &lt;p&gt;&lt;strong&gt;Особливості:&lt;/strong&gt;&lt;/p&gt;    &lt;p&gt;- виготовлено з натуральної шкіри високої якості;&lt;br /&gt;  - компактний формат у дві додавання;&lt;br /&gt;  - класичний коричневий колір;&lt;br /&gt;  - загальне відділення для купюр;&lt;br /&gt;  - зовнішня монетниця&lt;br /&gt;  - 8 слотів для банківських та дисконтних карток;&lt;br /&gt;  - без застібки для лаконічного дизайну;&lt;br /&gt;  - якісна брендована фурнітура Tony Perotti;&lt;br /&gt;  - тиснений логотип Tony Perotti на лицьовій та внутрішній стороні;&lt;br /&gt;  - стильний та зручний аксесуар для повсякденного використання.&lt;/p&gt;    &lt;p&gt;Компактне портмоне Tony Perotti у дві складові поєднує компактність, функціональність та преміальний стиль. Продумана внутрішня організація дозволяє зручно зберігати купюри, монету та карти. Фірмова брендована фурнітура та тиснений логотип на лицьовій та внутрішній сторонах підкреслюють високу якість та елегантність виробу.&lt;/p&gt;  </description_ua>
+        <param name="Цвет">Чорний</param>
         <param name="Пол">Мужской</param>
         <param name="Страна происхождения ТМ">Италия</param>
         <param name="Страна производитель">Италия</param>
@@ -77249,6 +77249,7 @@
         <param name="Розмір">32х43х18 см</param>
         <weight>0.9</weight>
         <picture>https://www.zoobaza.com.ua/content/images/39/312x234l80mc0/15543439010751.jpg</picture>
+        <barcode>4823118711578</barcode>
         <param name="Модель">Лежак Денді</param>
         <price_b2b>777</price_b2b>
         <param name="Вид тварини">коти, собаки</param>
@@ -77272,6 +77273,7 @@
         <param name="Розмір">37х49х18,5 см</param>
         <weight>1.1</weight>
         <picture>https://www.zoobaza.com.ua/content/images/40/312x234l80mc0/38944129726068.jpg</picture>
+        <barcode>4823118711813</barcode>
         <param name="Модель">Лежак Денді</param>
         <price_b2b>918</price_b2b>
         <param name="Вид тварини">коти, собаки</param>
@@ -77295,6 +77297,7 @@
         <param name="Розмір">42х56х19 см</param>
         <weight>1.6</weight>
         <picture>https://www.zoobaza.com.ua/content/images/41/312x234l80mc0/59601313763551.jpg</picture>
+        <barcode>4823118711820</barcode>
         <param name="Модель">Лежак Денді</param>
         <price_b2b>1086</price_b2b>
         <param name="Вид тварини">коти, собаки</param>
@@ -77318,6 +77321,7 @@
         <param name="Розмір">46х62х19,5 см</param>
         <weight>1.9</weight>
         <picture>https://www.zoobaza.com.ua/content/images/42/312x234l80mc0/85828040114393.jpg</picture>
+        <barcode>4823118711837</barcode>
         <param name="Модель">Лежак Денді</param>
         <price_b2b>1257</price_b2b>
         <portal_category_url>https://prom.ua/Lezhanki-i-podstilki-dlya-domashnih-zhivotnyh</portal_category_url>
@@ -77340,6 +77344,7 @@
         <param name="Розмір">50х69х20 см</param>
         <weight>2.4</weight>
         <picture>https://www.zoobaza.com.ua/content/images/43/312x234l80mc0/16403483072579.jpg</picture>
+        <barcode>4823118711844</barcode>
         <param name="Модель">Лежак Денді</param>
         <price_b2b>1419</price_b2b>
         <param name="Вид тварини">коти, собаки</param>
@@ -77363,6 +77368,7 @@
         <param name="Розмір">54х76х21 см</param>
         <weight>3</weight>
         <picture>https://www.zoobaza.com.ua/content/images/44/312x234l80mc0/31116157249668.jpg</picture>
+        <barcode>4823118711851</barcode>
         <param name="Модель">Лежак Денді</param>
         <price_b2b>1635</price_b2b>
         <param name="Вид тварини">коти, собаки</param>
@@ -83026,6 +83032,94 @@
         <keywords>fitmin np консерва з ягням та яловичиною 400 г (для собак), fitmin np консерва з ягням та яловичиною 400 г, корми для собак, zoobaza, zbmokriy</keywords>
         <keywords_ua>fitmin np консерва з ягням та яловичиною 400 г (для собак), fitmin np консерва з ягням та яловичиною 400 г, корми для собак, zoobaza, zbmokriy</keywords_ua>
       </offer>
+      <offer id="s2_5166" available="true" group_id="2489668">
+        <price>1733</price>
+        <oldprice>2079</oldprice>
+        <quantity_in_stock>10</quantity_in_stock>
+        <currencyId>UAH</currencyId>
+        <categoryId>s2_1057</categoryId>
+        <picture>https://www.zoobaza.com.ua/content/images/17/25781979922807_+ba79040af9.jpg</picture>
+        <vendorCode>s2_4823118712070-5166</vendorCode>
+        <vendor>ЗооБаза</vendor>
+        <name>Лежак Вега - 32х43х18</name>
+        <description>Лежак Вега   овальний лежак із високими м'якими бортами та матрацом, який дістається. Тканина м'яка ворсова, у поєднанні з велюром, дно з міцного оксфорду.Розміри, см: 32х43х18, 37х49х18,5, 42х56х19, 46х62х19,5.Кольори: сірий, молочний (на фото молочний). Потрібний колір вкажіть у коментарі до замовлення.Наповнювач: поролон і холофайбер у додатковому чохлі.Матрац: окремий, дістається з лежака.Як обрати розмір: виміряйте улюбленця, коли він спить, і додайте запас 10 15 см.Лежак пошитий на власному виробництві. Доставляємо Новою Поштою по всій Україні, для магазинів і дропшиперів є оптові умови.</description>
+        <weight>0.9</weight>
+        <barcode>4823118712032</barcode>
+        <param name="Розмір">№1 32х43х18</param>
+        <param name="Модель">Лежак Вега</param>
+        <price_b2b>1155</price_b2b>
+        <portal_category_url>https://prom.ua/Lezhanki-i-podstilki-dlya-domashnih-zhivotnyh</portal_category_url>
+        <name_ua>Лежак Вега - 32х43х18</name_ua>
+        <description_ua>Лежак Вега овальний лежак із високими м'якими бортами та матрацом, який дістається. Тканина м'яка ворсова, у поєднанні з велюром, дно з міцного оксфорду.Розміри, см: 32х43х18, 37х49х18,5, 42х56х19, 46х62х19,5.Кольори: сірий, молочний (на фото молочний). Потрібний колір вкажіть у коментарі до замовлення.Наповнювач: поролон і холофайбер у додатковому чохлі.Матрац: окремий, дістається з лежака.Як обрати розмір: виміряйте улюбленця, коли він спить, і додайте запас 10 15 см.Лежак пошитий на власному виробництві. Доставляємо Новою Поштою по всій Україні, для магазинів і дропшиперів є оптові умови.</description_ua>
+        <keywords>лежак вега, лежаки, матраци, дивани, швейні вироби, zoobaza, zbmokriy</keywords>
+        <keywords_ua>лежак вега, лежаки, матраци, дивани, швейні вироби, zoobaza, zbmokriy</keywords_ua>
+      </offer>
+      <offer id="s2_5167" available="true" group_id="2489668">
+        <price>2088</price>
+        <oldprice>2506</oldprice>
+        <quantity_in_stock>10</quantity_in_stock>
+        <currencyId>UAH</currencyId>
+        <categoryId>s2_1057</categoryId>
+        <picture>https://www.zoobaza.com.ua/content/images/18/97974302852632_+f8032e8620.jpg</picture>
+        <vendorCode>s2_4823118712070-5167</vendorCode>
+        <vendor>ЗооБаза</vendor>
+        <name>Лежак Вега - 37х49х18,5</name>
+        <description>Лежак Вега   овальний лежак із високими м'якими бортами та матрацом, який дістається. Тканина м'яка ворсова, у поєднанні з велюром, дно з міцного оксфорду.Розміри, см: 32х43х18, 37х49х18,5, 42х56х19, 46х62х19,5.Кольори: сірий, молочний (на фото молочний). Потрібний колір вкажіть у коментарі до замовлення.Наповнювач: поролон і холофайбер у додатковому чохлі.Матрац: окремий, дістається з лежака.Як обрати розмір: виміряйте улюбленця, коли він спить, і додайте запас 10 15 см.Лежак пошитий на власному виробництві. Доставляємо Новою Поштою по всій Україні, для магазинів і дропшиперів є оптові умови.</description>
+        <weight>1.1</weight>
+        <barcode>4823118712049</barcode>
+        <param name="Розмір">№2 37х49х18,5</param>
+        <param name="Модель">Лежак Вега</param>
+        <price_b2b>1392</price_b2b>
+        <portal_category_url>https://prom.ua/Lezhanki-i-podstilki-dlya-domashnih-zhivotnyh</portal_category_url>
+        <name_ua>Лежак Вега - 37х49х18,5</name_ua>
+        <description_ua>Лежак Вега овальний лежак із високими м'якими бортами та матрацом, який дістається. Тканина м'яка ворсова, у поєднанні з велюром, дно з міцного оксфорду.Розміри, см: 32х43х18, 37х49х18,5, 42х56х19, 46х62х19,5.Кольори: сірий, молочний (на фото молочний). Потрібний колір вкажіть у коментарі до замовлення.Наповнювач: поролон і холофайбер у додатковому чохлі.Матрац: окремий, дістається з лежака.Як обрати розмір: виміряйте улюбленця, коли він спить, і додайте запас 10 15 см.Лежак пошитий на власному виробництві. Доставляємо Новою Поштою по всій Україні, для магазинів і дропшиперів є оптові умови.</description_ua>
+        <keywords>лежак вега, лежаки, матраци, дивани, швейні вироби, zoobaza, zbmokriy</keywords>
+        <keywords_ua>лежак вега, лежаки, матраци, дивани, швейні вироби, zoobaza, zbmokriy</keywords_ua>
+      </offer>
+      <offer id="s2_5168" available="true" group_id="2489668">
+        <price>2466</price>
+        <oldprice>2959</oldprice>
+        <quantity_in_stock>10</quantity_in_stock>
+        <currencyId>UAH</currencyId>
+        <categoryId>s2_1057</categoryId>
+        <picture>https://www.zoobaza.com.ua/content/images/19/47743330171425_+3d062b7763.jpg</picture>
+        <vendorCode>s2_4823118712070-5168</vendorCode>
+        <vendor>ЗооБаза</vendor>
+        <name>Лежак Вега - 42х56х19</name>
+        <description>Лежак Вега   овальний лежак із високими м'якими бортами та матрацом, який дістається. Тканина м'яка ворсова, у поєднанні з велюром, дно з міцного оксфорду.Розміри, см: 32х43х18, 37х49х18,5, 42х56х19, 46х62х19,5.Кольори: сірий, молочний (на фото молочний). Потрібний колір вкажіть у коментарі до замовлення.Наповнювач: поролон і холофайбер у додатковому чохлі.Матрац: окремий, дістається з лежака.Як обрати розмір: виміряйте улюбленця, коли він спить, і додайте запас 10 15 см.Лежак пошитий на власному виробництві. Доставляємо Новою Поштою по всій Україні, для магазинів і дропшиперів є оптові умови.</description>
+        <weight>1.6</weight>
+        <barcode>4823118712056</barcode>
+        <param name="Розмір">№3 42х56х19</param>
+        <param name="Модель">Лежак Вега</param>
+        <price_b2b>1644</price_b2b>
+        <portal_category_url>https://prom.ua/Lezhanki-i-podstilki-dlya-domashnih-zhivotnyh</portal_category_url>
+        <name_ua>Лежак Вега - 42х56х19</name_ua>
+        <description_ua>Лежак Вега овальний лежак із високими м'якими бортами та матрацом, який дістається. Тканина м'яка ворсова, у поєднанні з велюром, дно з міцного оксфорду.Розміри, см: 32х43х18, 37х49х18,5, 42х56х19, 46х62х19,5.Кольори: сірий, молочний (на фото молочний). Потрібний колір вкажіть у коментарі до замовлення.Наповнювач: поролон і холофайбер у додатковому чохлі.Матрац: окремий, дістається з лежака.Як обрати розмір: виміряйте улюбленця, коли він спить, і додайте запас 10 15 см.Лежак пошитий на власному виробництві. Доставляємо Новою Поштою по всій Україні, для магазинів і дропшиперів є оптові умови.</description_ua>
+        <keywords>лежак вега, лежаки, матраци, дивани, швейні вироби, zoobaza, zbmokriy</keywords>
+        <keywords_ua>лежак вега, лежаки, матраци, дивани, швейні вироби, zoobaza, zbmokriy</keywords_ua>
+      </offer>
+      <offer id="s2_5169" available="true" group_id="2489668">
+        <price>2772</price>
+        <oldprice>3326</oldprice>
+        <quantity_in_stock>10</quantity_in_stock>
+        <currencyId>UAH</currencyId>
+        <categoryId>s2_1057</categoryId>
+        <picture>https://www.zoobaza.com.ua/content/images/20/24453580215618_+947f90dc71.jpg</picture>
+        <vendorCode>s2_4823118712070-5169</vendorCode>
+        <vendor>ЗооБаза</vendor>
+        <name>Лежак Вега - 46х62х19,5</name>
+        <description>Лежак Вега   овальний лежак із високими м'якими бортами та матрацом, який дістається. Тканина м'яка ворсова, у поєднанні з велюром, дно з міцного оксфорду.Розміри, см: 32х43х18, 37х49х18,5, 42х56х19, 46х62х19,5.Кольори: сірий, молочний (на фото молочний). Потрібний колір вкажіть у коментарі до замовлення.Наповнювач: поролон і холофайбер у додатковому чохлі.Матрац: окремий, дістається з лежака.Як обрати розмір: виміряйте улюбленця, коли він спить, і додайте запас 10 15 см.Лежак пошитий на власному виробництві. Доставляємо Новою Поштою по всій Україні, для магазинів і дропшиперів є оптові умови.</description>
+        <weight>1.9</weight>
+        <barcode>4823118712070</barcode>
+        <param name="Розмір">№4 46х62х19,5</param>
+        <param name="Модель">Лежак Вега</param>
+        <price_b2b>1848</price_b2b>
+        <portal_category_url>https://prom.ua/Lezhanki-i-podstilki-dlya-domashnih-zhivotnyh</portal_category_url>
+        <name_ua>Лежак Вега - 46х62х19,5</name_ua>
+        <description_ua>Лежак Вега овальний лежак із високими м'якими бортами та матрацом, який дістається. Тканина м'яка ворсова, у поєднанні з велюром, дно з міцного оксфорду.Розміри, см: 32х43х18, 37х49х18,5, 42х56х19, 46х62х19,5.Кольори: сірий, молочний (на фото молочний). Потрібний колір вкажіть у коментарі до замовлення.Наповнювач: поролон і холофайбер у додатковому чохлі.Матрац: окремий, дістається з лежака.Як обрати розмір: виміряйте улюбленця, коли він спить, і додайте запас 10 15 см.Лежак пошитий на власному виробництві. Доставляємо Новою Поштою по всій Україні, для магазинів і дропшиперів є оптові умови.</description_ua>
+        <keywords>лежак вега, лежаки, матраци, дивани, швейні вироби, zoobaza, zbmokriy</keywords>
+        <keywords_ua>лежак вега, лежаки, матраци, дивани, швейні вироби, zoobaza, zbmokriy</keywords_ua>
+      </offer>
       <offer id="s2_3415" available="true" group_id="2757809">
         <price>2106</price>
         <oldprice>2527</oldprice>
@@ -84318,8 +84412,9 @@
         <keywords>плащ-дощовик мускат, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords>
         <keywords_ua>плащ-дощовик мускат, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_3899" available="true">
+      <offer id="s2_3899" available="true" group_id="2728513">
         <price>909</price>
+        <oldprice>1091</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -84330,8 +84425,10 @@
         <description>Для міжсезоння вітровка часто корисніша за теплий одяг: у куртці собака перегрівається, а без нічого   мерзне на вітрі. Вітровка Сімба   виріб власного виробництва. Доступні розміри: від 21х32 до 43х64 см. Розмір беріть за довжиною спини   від холки до основи хвоста   і обхватом грудей за передніми лапами. Між розмірами беріть більший. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині.Акуратні шви   не тре під лапами, де шкіра найтонша. Власне виробництво, доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">25 х 40</param>
-        <param name="Розмір">25 х 40</param>
+        <barcode>4823118706048</barcode>
+        <param name="Розмір">№0 25 х 40 см</param>
+        <param name="Модель">Вітровка Сімба</param>
+        <price_b2b>606</price_b2b>
         <param name="Цвет">червоний</param>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Вітровка Сімба - 25 х 40, червоний</name_ua>
@@ -84483,8 +84580,9 @@
         <keywords>вітровка сімба, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords>
         <keywords_ua>вітровка сімба, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_3906" available="true">
+      <offer id="s2_3906" available="true" group_id="2728513">
         <price>909</price>
+        <oldprice>1091</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -84495,8 +84593,10 @@
         <description>Для міжсезоння вітровка часто корисніша за теплий одяг: у куртці собака перегрівається, а без нічого   мерзне на вітрі. Вітровка Сімба   виріб власного виробництва. Доступні розміри: від 21х32 до 43х64 см. Розмір беріть за довжиною спини   від холки до основи хвоста   і обхватом грудей за передніми лапами. Між розмірами беріть більший. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині.Акуратні шви   не тре під лапами, де шкіра найтонша. Власне виробництво, доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">25 х 40</param>
-        <param name="Розмір">25 х 40</param>
+        <barcode>4823118705997</barcode>
+        <param name="Розмір">№0 25 х 40 см</param>
+        <param name="Модель">Вітровка Сімба</param>
+        <price_b2b>606</price_b2b>
         <param name="Цвет">сірий</param>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Вітровка Сімба - 25 х 40, сірий</name_ua>
@@ -85852,23 +85952,26 @@
         <keywords>курточка меггі, одяг для тварин, швейні вироби, бірюзовий, zoobaza, zbmokriy</keywords>
         <keywords_ua>курточка меггі, одяг для тварин, швейні вироби, бірюзовий, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4025" available="true">
+      <offer id="s2_4025" available="true" group_id="2188901">
         <price>1062</price>
+        <oldprice>1274</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
         <picture>https://basmati.com.ua/odyag/80861622188353_+f378c02330.jpeg</picture>
         <vendorCode>s2_305720</vendorCode>
         <vendor>ЗооБаза</vendor>
-        <name>Курточка Меггі - 23х27, бірюзовий</name>
+        <name>Курточка Меггі - 21х32, бірюзовий</name>
         <description>Курточка закриває спину й боки й застібається на грудях. Її беруть на осінь і теплу зиму, коли комбінезон уже зайвий. Курточка Меггі   виріб власного виробництва. Доступні розміри: від 23х27 до 37х54 см. Розмір беріть за довжиною спини   від холки до основи хвоста   і обхватом грудей за передніми лапами. Між розмірами беріть більший. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині.Акуратні шви   не тре під лапами, де шкіра найтонша. Шиємо самі, тому відповідаємо і за крій, і за тканину. Доставка Новою Поштою по всій Україні; питання щодо розміру   пишіть, підберемо разом.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">23х27</param>
-        <param name="Розмір">23х27</param>
+        <barcode>4823118707502</barcode>
+        <param name="Розмір">міні 21 х 32 см</param>
+        <param name="Модель">Курточка Меггі</param>
+        <price_b2b>708</price_b2b>
         <param name="Цвет">бірюзовий</param>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
-        <name_ua>Курточка Меггі - 23х27, бірюзовий</name_ua>
+        <name_ua>Курточка Меггі - 21х32, бірюзовий</name_ua>
         <description_ua>Курточка закриває спину й боки й застібається на грудях. Її беруть на осінь і теплу зиму, коли комбінезон уже зайвий. Курточка Меггі виріб власного виробництва. Доступні розміри: від 23х27 до 37х54 см. Розмір беріть за довжиною спини від холки до основи хвоста і обхватом грудей за передніми лапами. Між розмірами беріть більший. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині.Акуратні шви не тре під лапами, де шкіра найтонша. Шиємо самі, тому відповідаємо і за крій, і за тканину. Доставка Новою Поштою по всій Україні; питання щодо розміру пишіть, підберемо разом.</description_ua>
         <keywords>курточка меггі, одяг для тварин, швейні вироби, бірюзовий, zoobaza, zbmokriy</keywords>
         <keywords_ua>курточка меггі, одяг для тварин, швейні вироби, бірюзовий, zoobaza, zbmokriy</keywords_ua>
@@ -88297,42 +88400,48 @@
         <keywords>комбінезон фелікс, одяг для тварин, швейні вироби, малиновий, zoobaza, zbmokriy</keywords>
         <keywords_ua>комбінезон фелікс, одяг для тварин, швейні вироби, малиновий, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4400" available="true">
+      <offer id="s2_4400" available="true" group_id="2845288">
         <price>914</price>
+        <oldprice>1096</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
         <picture>https://basmati.com.ua/odyag/kombnezon-fls-zoobaza--21x27-56087746637234_+4eecf105b9.jpg</picture>
         <vendorCode>s2_4820177256071-4400</vendorCode>
         <vendor>ЗооБаза</vendor>
-        <name>Комбінезон Фліс - 21х27</name>
+        <name>Комбінезон Фліс - 21х32</name>
         <description>Комбінезон закриває спину, живіт і лапи   це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Комбінезон Фліс   виріб власного виробництва. Доступні розміри: від 21х27 до 72х116 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">21х27</param>
-        <param name="Розмір">21х27</param>
+        <barcode>4820033206882</barcode>
+        <param name="Розмір">міні 21 х 32 см</param>
+        <param name="Модель">Комбінезон Фліс</param>
+        <price_b2b>609</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
-        <name_ua>Комбінезон Фліс - 21х27</name_ua>
+        <name_ua>Комбінезон Фліс - 21х32</name_ua>
         <description_ua>Комбінезон закриває спину, живіт і лапи це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Комбінезон Фліс виріб власного виробництва. Доступні розміри: від 21х27 до 72х116 см. Розмір беріть за довжиною спини від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром напишіть нам розміри тварини, підкажемо.</description_ua>
         <keywords>комбінезон фліс, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>комбінезон фліс, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4401" available="true">
+      <offer id="s2_4401" available="true" group_id="2845288">
         <price>1040</price>
+        <oldprice>1247</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
         <picture>https://basmati.com.ua/odyag/kombnezon-fls-zoobaza--21x27-56087746637234_+4eecf105b9.jpg</picture>
         <vendorCode>s2_4820177256071-4401</vendorCode>
         <vendor>ЗооБаза</vendor>
-        <name>Комбінезон Фліс - 25х28</name>
+        <name>Комбінезон Фліс - 25х34</name>
         <description>Комбінезон закриває спину, живіт і лапи   це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Комбінезон Фліс   виріб власного виробництва. Доступні розміри: від 21х27 до 72х116 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">25х28</param>
-        <param name="Розмір">25х28</param>
+        <barcode>4820033206905</barcode>
+        <param name="Розмір">Той-тер'єр 25 х 34 см</param>
+        <param name="Модель">Комбінезон Фліс</param>
+        <price_b2b>693</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
-        <name_ua>Комбінезон Фліс - 25х28</name_ua>
+        <name_ua>Комбінезон Фліс - 25х34</name_ua>
         <description_ua>Комбінезон закриває спину, живіт і лапи це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Комбінезон Фліс виріб власного виробництва. Доступні розміри: від 21х27 до 72х116 см. Розмір беріть за довжиною спини від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром напишіть нам розміри тварини, підкажемо.</description_ua>
         <keywords>комбінезон фліс, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>комбінезон фліс, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
@@ -88877,8 +88986,9 @@
         <keywords>дощовик вояж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>дощовик вояж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4426" available="true">
+      <offer id="s2_4426" available="true" group_id="2212283">
         <price>1098</price>
+        <oldprice>1318</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -88890,6 +89000,8 @@
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
         <param name="Розмір">№0, 25х(38-46)</param>
+        <param name="Модель">Дощовик Вояж</param>
+        <price_b2b>732</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Дощовик Вояж - №0, 25х(38-46)</name_ua>
         <description_ua>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Дощовик Вояж — виріб власного виробництва. Доступні розміри: від 21х32 до 58х80 см. Розмір беріть за довжиною спини — від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати. Можна прати — не сідає й тримає форму. Продумані застібки — вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром — напишіть нам розміри тварини, підкажемо.</description_ua>
@@ -88962,8 +89074,9 @@
         <keywords>дощовик вояж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>дощовик вояж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4430" available="true">
+      <offer id="s2_4430" available="true" group_id="2212283">
         <price>1715</price>
+        <oldprice>2057</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -88975,14 +89088,17 @@
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
         <param name="Розмір">№4 універсал, 51х(76-84)</param>
+        <param name="Модель">Дощовик Вояж</param>
+        <price_b2b>1143</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Дощовик Вояж - №4 універсал, 51х(76-84)</name_ua>
         <description_ua>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Дощовик Вояж — виріб власного виробництва. Доступні розміри: від 21х32 до 58х80 см. Розмір беріть за довжиною спини — від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати. Можна прати — не сідає й тримає форму. Продумані застібки — вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром — напишіть нам розміри тварини, підкажемо.</description_ua>
         <keywords>дощовик вояж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>дощовик вояж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4431" available="true">
+      <offer id="s2_4431" available="true" group_id="2212283">
         <price>1904</price>
+        <oldprice>2284</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -88994,14 +89110,17 @@
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
         <param name="Розмір">№5 універсал, 58х(84-92)</param>
+        <param name="Модель">Дощовик Вояж</param>
+        <price_b2b>1269</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Дощовик Вояж - №5 універсал, 58х(84-92)</name_ua>
         <description_ua>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Дощовик Вояж — виріб власного виробництва. Доступні розміри: від 21х32 до 58х80 см. Розмір беріть за довжиною спини — від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати. Можна прати — не сідає й тримає форму. Продумані застібки — вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром — напишіть нам розміри тварини, підкажемо.</description_ua>
         <keywords>дощовик вояж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>дощовик вояж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4432" available="true">
+      <offer id="s2_4432" available="true" group_id="2212283">
         <price>2052</price>
+        <oldprice>2462</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -89013,14 +89132,17 @@
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
         <param name="Розмір">№6 універсал, 66х(96-104)</param>
+        <param name="Модель">Дощовик Вояж</param>
+        <price_b2b>1368</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Дощовик Вояж - №6 універсал, 66х(96-104)</name_ua>
         <description_ua>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Дощовик Вояж — виріб власного виробництва. Доступні розміри: від 21х32 до 58х80 см. Розмір беріть за довжиною спини — від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати. Можна прати — не сідає й тримає форму. Продумані застібки — вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром — напишіть нам розміри тварини, підкажемо.</description_ua>
         <keywords>дощовик вояж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>дощовик вояж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4433" available="true">
+      <offer id="s2_4433" available="true" group_id="2212283">
         <price>2052</price>
+        <oldprice>2462</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -89032,14 +89154,17 @@
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
         <param name="Розмір">№7, 72х(110-120)</param>
+        <param name="Модель">Дощовик Вояж</param>
+        <price_b2b>1368</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Дощовик Вояж - №7, 72х(110-120)</name_ua>
         <description_ua>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Дощовик Вояж — виріб власного виробництва. Доступні розміри: від 21х32 до 58х80 см. Розмір беріть за довжиною спини — від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати. Можна прати — не сідає й тримає форму. Продумані застібки — вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром — напишіть нам розміри тварини, підкажемо.</description_ua>
         <keywords>дощовик вояж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>дощовик вояж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4434" available="true">
+      <offer id="s2_4434" available="true" group_id="2212283">
         <price>1575</price>
+        <oldprice>1890</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -89050,15 +89175,18 @@
         <description>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу.    Дощовик Вояж — виріб власного виробництва. Доступні розміри: від 21х32 до 58х80 см.    Розмір беріть за довжиною спини — від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто.    Чому беруть повторно       Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.   Можна прати — не сідає й тримає форму.   Продумані застібки — вдягати одній людині.      Доставка Новою Поштою по всій Україні. Не впевнені з розміром — напишіть нам розміри тварини, підкажемо.  </description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Розмір">О 572</param>
+        <param name="Розмір">такса, О 572</param>
+        <param name="Модель">Дощовик Вояж</param>
+        <price_b2b>1050</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Дощовик Вояж - такса, О 572</name_ua>
         <description_ua>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Дощовик Вояж — виріб власного виробництва. Доступні розміри: від 21х32 до 58х80 см. Розмір беріть за довжиною спини — від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати. Можна прати — не сідає й тримає форму. Продумані застібки — вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром — напишіть нам розміри тварини, підкажемо.</description_ua>
         <keywords>дощовик вояж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>дощовик вояж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4435" available="true">
+      <offer id="s2_4435" available="true" group_id="2212283">
         <price>1715</price>
+        <oldprice>2057</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -89069,7 +89197,9 @@
         <description>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу.    Дощовик Вояж — виріб власного виробництва. Доступні розміри: від 21х32 до 58х80 см.    Розмір беріть за довжиною спини — від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто.    Чому беруть повторно       Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати.   Можна прати — не сідає й тримає форму.   Продумані застібки — вдягати одній людині.      Доставка Новою Поштою по всій Україні. Не впевнені з розміром — напишіть нам розміри тварини, підкажемо.  </description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Розмір">О 801</param>
+        <param name="Розмір">мопс, О 801</param>
+        <param name="Модель">Дощовик Вояж</param>
+        <price_b2b>1143</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Дощовик Вояж - мопс, О 801</name_ua>
         <description_ua>Дощовик із водовідштовхувальної тканини: вода не вбирається, після прогулянки достатньо струсити й повісити. Головне — тварина приходить додому суха, і не треба мити й сушити її щоразу. Дощовик Вояж — виріб власного виробництва. Доступні розміри: від 21х32 до 58х80 см. Розмір беріть за довжиною спини — від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху — тканина без просочення, тварина не відмовляється вдягати. Можна прати — не сідає й тримає форму. Продумані застібки — вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром — напишіть нам розміри тварини, підкажемо.</description_ua>
@@ -89715,68 +89845,78 @@
         <keywords>комбінезон дует, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>комбінезон дует, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4499" available="true">
+      <offer id="s2_4499" available="true" group_id="2266123">
         <price>833</price>
+        <oldprice>999</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
         <picture>https://basmati.com.ua/odyag/kurtochka-bern-zoobaza--23x27-66073475274435_+c7588e0020.jpg</picture>
         <vendorCode>s2_4823094305839-4499</vendorCode>
         <vendor>ЗооБаза</vendor>
-        <name>Курточка Берні - 23х27</name>
+        <name>Курточка Берні - 21х32</name>
         <description>Курточка Берні   виріб власного виробництва для комфорту вашого улюбленця. Розмір: 23х27 см.Пошито з якісних матеріалів, акуратна обробка швів. Зручно вдягати, добре тримає форму після прання.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">23х27</param>
-        <param name="Розмір">23х27</param>
+        <barcode>4823094305730</barcode>
+        <param name="Розмір">міні 21 х 32 см</param>
+        <param name="Модель">Курточка Берні</param>
+        <price_b2b>555</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
-        <name_ua>Курточка Берні - 23х27</name_ua>
+        <name_ua>Курточка Берні - 21х32</name_ua>
         <description_ua>Курточка Берні виріб власного виробництва для комфорту вашого улюбленця. Розмір: 23х27 см.Пошито з якісних матеріалів, акуратна обробка швів. Зручно вдягати, добре тримає форму після прання.</description_ua>
         <keywords>курточка берні, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>курточка берні, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4500" available="true">
+      <offer id="s2_4500" available="true" group_id="2266123">
         <price>954</price>
+        <oldprice>1145</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
         <picture>https://basmati.com.ua/odyag/kurtochka-bern-zoobaza--23x27-66073475274435_+c7588e0020.jpg</picture>
         <vendorCode>s2_4823094305839-4500</vendorCode>
         <vendor>ЗооБаза</vendor>
-        <name>Курточка Берні - 27х34</name>
+        <name>Курточка Берні - 25х34</name>
         <description>Курточка Берні   виріб власного виробництва для комфорту вашого улюбленця. Розмір: 27х34 см.Пошито з якісних матеріалів, акуратна обробка швів. Зручно вдягати, добре тримає форму після прання.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">27х34</param>
-        <param name="Розмір">27х34</param>
+        <barcode>4823094308694</barcode>
+        <param name="Розмір">той терьер 25 х 34 см</param>
+        <param name="Модель">Курточка Берні</param>
+        <price_b2b>636</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
-        <name_ua>Курточка Берні - 27х34</name_ua>
+        <name_ua>Курточка Берні - 25х34</name_ua>
         <description_ua>Курточка Берні виріб власного виробництва для комфорту вашого улюбленця. Розмір: 27х34 см.Пошито з якісних матеріалів, акуратна обробка швів. Зручно вдягати, добре тримає форму після прання.</description_ua>
         <keywords>курточка берні, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>курточка берні, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4501" available="true">
+      <offer id="s2_4501" available="true" group_id="2266123">
         <price>1085</price>
+        <oldprice>1301</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
         <picture>https://basmati.com.ua/odyag/kurtochka-bern-zoobaza--23x27-66073475274435_+c7588e0020.jpg</picture>
         <vendorCode>s2_4823094305839-4501</vendorCode>
         <vendor>ЗооБаза</vendor>
-        <name>Курточка Берні - 30х40</name>
+        <name>Курточка Берні - 28х40</name>
         <description>Курточка Берні   виріб власного виробництва для комфорту вашого улюбленця. Розмір: 30х40 см.Пошито з якісних матеріалів, акуратна обробка швів. Зручно вдягати, добре тримає форму після прання.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">30х40</param>
-        <param name="Розмір">30х40</param>
+        <barcode>4823094305747</barcode>
+        <param name="Розмір">йорк-1 28 х 40 см</param>
+        <param name="Модель">Курточка Берні</param>
+        <price_b2b>723</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
-        <name_ua>Курточка Берні - 30х40</name_ua>
+        <name_ua>Курточка Берні - 28х40</name_ua>
         <description_ua>Курточка Берні виріб власного виробництва для комфорту вашого улюбленця. Розмір: 30х40 см.Пошито з якісних матеріалів, акуратна обробка швів. Зручно вдягати, добре тримає форму після прання.</description_ua>
         <keywords>курточка берні, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>курточка берні, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4502" available="true">
+      <offer id="s2_4502" available="true" group_id="2266123">
         <price>1197</price>
+        <oldprice>1436</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -89787,56 +89927,42 @@
         <description>Курточка Берні   виріб власного виробництва для комфорту вашого улюбленця. Розмір: 35х46 см.Пошито з якісних матеріалів, акуратна обробка швів. Зручно вдягати, добре тримає форму після прання.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">35х46</param>
-        <param name="Розмір">35х46</param>
+        <barcode>—</barcode>
+        <param name="Розмір">йорк-2 35 х 46 см</param>
+        <param name="Модель">Курточка Берні</param>
+        <price_b2b>798</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Курточка Берні - 35х46</name_ua>
         <description_ua>Курточка Берні виріб власного виробництва для комфорту вашого улюбленця. Розмір: 35х46 см.Пошито з якісних матеріалів, акуратна обробка швів. Зручно вдягати, добре тримає форму після прання.</description_ua>
         <keywords>курточка берні, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>курточка берні, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4503" available="true">
-        <price>954</price>
-        <quantity_in_stock>10</quantity_in_stock>
-        <currencyId>UAH</currencyId>
-        <categoryId>s2_105501</categoryId>
-        <picture>https://basmati.com.ua/odyag/kurtochka-bern-zoobaza--23x27-66073475274435_+c7588e0020.jpg</picture>
-        <vendorCode>s2_4823094305839-4503</vendorCode>
-        <vendor>ЗооБаза</vendor>
-        <name>Курточка Берні - 27х40</name>
-        <description>Курточка Берні   виріб власного виробництва для комфорту вашого улюбленця. Розмір: 27х40 см.Пошито з якісних матеріалів, акуратна обробка швів. Зручно вдягати, добре тримає форму після прання.</description>
-        <param name="Вага, кг">0.3</param>
-        <weight>0.3</weight>
-        <param name="Габарити, см">27х40</param>
-        <param name="Розмір">27х40</param>
-        <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
-        <name_ua>Курточка Берні - 27х40</name_ua>
-        <description_ua>Курточка Берні виріб власного виробництва для комфорту вашого улюбленця. Розмір: 27х40 см.Пошито з якісних матеріалів, акуратна обробка швів. Зручно вдягати, добре тримає форму після прання.</description_ua>
-        <keywords>курточка берні, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
-        <keywords_ua>курточка берні, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
-      </offer>
-      <offer id="s2_4504" available="true">
+      <offer id="s2_4504" available="true" group_id="2266123">
         <price>1085</price>
+        <oldprice>1301</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
         <picture>https://basmati.com.ua/odyag/kurtochka-bern-zoobaza--23x27-66073475274435_+c7588e0020.jpg</picture>
         <vendorCode>s2_4823094305839-4504</vendorCode>
         <vendor>ЗооБаза</vendor>
-        <name>Курточка Берні - 31х46</name>
+        <name>Курточка Берні - 29х46</name>
         <description>Курточка Берні   виріб власного виробництва для комфорту вашого улюбленця. Розмір: 31х46 см.Пошито з якісних матеріалів, акуратна обробка швів. Зручно вдягати, добре тримає форму після прання.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">31х46</param>
-        <param name="Розмір">31х46</param>
+        <barcode>4823094305778</barcode>
+        <param name="Розмір">№1 29 х 46 см</param>
+        <param name="Модель">Курточка Берні</param>
+        <price_b2b>723</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
-        <name_ua>Курточка Берні - 31х46</name_ua>
+        <name_ua>Курточка Берні - 29х46</name_ua>
         <description_ua>Курточка Берні виріб власного виробництва для комфорту вашого улюбленця. Розмір: 31х46 см.Пошито з якісних матеріалів, акуратна обробка швів. Зручно вдягати, добре тримає форму після прання.</description_ua>
         <keywords>курточка берні, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>курточка берні, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4505" available="true">
+      <offer id="s2_4505" available="true" group_id="2266123">
         <price>1197</price>
+        <oldprice>1436</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -89847,8 +89973,10 @@
         <description>Курточка Берні   виріб власного виробництва для комфорту вашого улюбленця. Розмір: 37х54 см.Пошито з якісних матеріалів, акуратна обробка швів. Зручно вдягати, добре тримає форму після прання.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">37х54</param>
-        <param name="Розмір">37х54</param>
+        <barcode>—</barcode>
+        <param name="Розмір">№2 37 х 54 см</param>
+        <param name="Модель">Курточка Берні</param>
+        <price_b2b>798</price_b2b>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Курточка Берні - 37х54</name_ua>
         <description_ua>Курточка Берні виріб власного виробництва для комфорту вашого улюбленця. Розмір: 37х54 см.Пошито з якісних матеріалів, акуратна обробка швів. Зручно вдягати, добре тримає форму після прання.</description_ua>
@@ -91616,8 +91744,9 @@
         <keywords>жилет талісман, одяг для тварин, швейні вироби, червоний+синій, zoobaza, zbmokriy</keywords>
         <keywords_ua>жилет талісман, одяг для тварин, швейні вироби, червоний+синій, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_3869" available="true">
+      <offer id="s2_3869" available="true" group_id="2367774">
         <price>1454</price>
+        <oldprice>1744</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -91628,8 +91757,9 @@
         <description>Комбінезон закриває спину, живіт і лапи   це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Комбінезон   виріб власного виробництва. Доступні розміри: від 21х32 до 35х54 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">35х54</param>
         <param name="Розмір">35х54</param>
+        <param name="Модель">Комбінезон</param>
+        <price_b2b>969</price_b2b>
         <param name="Цвет">фуксія</param>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Комбінезон - 35х54, фуксія</name_ua>
@@ -91637,8 +91767,9 @@
         <keywords>комбінезон, одяг для тварин, швейні вироби, фуксія, zoobaza, zbmokriy</keywords>
         <keywords_ua>комбінезон, одяг для тварин, швейні вироби, фуксія, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_3870" available="true">
+      <offer id="s2_3870" available="true" group_id="2367774">
         <price>1454</price>
+        <oldprice>1744</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -91649,8 +91780,9 @@
         <description>Комбінезон закриває спину, живіт і лапи   це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Комбінезон   виріб власного виробництва. Доступні розміри: від 21х32 до 35х54 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">33х46</param>
         <param name="Розмір">33х46</param>
+        <param name="Модель">Комбінезон</param>
+        <price_b2b>969</price_b2b>
         <param name="Цвет">фуксія</param>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Комбінезон - 33х46, фуксія</name_ua>
@@ -91658,8 +91790,9 @@
         <keywords>комбінезон, одяг для тварин, швейні вироби, фуксія, zoobaza, zbmokriy</keywords>
         <keywords_ua>комбінезон, одяг для тварин, швейні вироби, фуксія, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_3871" available="true">
+      <offer id="s2_3871" available="true" group_id="2367774">
         <price>1350</price>
+        <oldprice>1620</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -91670,8 +91803,9 @@
         <description>Комбінезон закриває спину, живіт і лапи   це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Комбінезон   виріб власного виробництва. Доступні розміри: від 21х32 до 35х54 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">29 х 46</param>
         <param name="Розмір">29 х 46</param>
+        <param name="Модель">Комбінезон</param>
+        <price_b2b>900</price_b2b>
         <param name="Цвет">фуксія</param>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Комбінезон - 29 х 46, фуксія</name_ua>
@@ -91679,8 +91813,9 @@
         <keywords>комбінезон, одяг для тварин, швейні вироби, фуксія, zoobaza, zbmokriy</keywords>
         <keywords_ua>комбінезон, одяг для тварин, швейні вироби, фуксія, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_3872" available="true">
+      <offer id="s2_3872" available="true" group_id="2367774">
         <price>1350</price>
+        <oldprice>1620</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -91691,8 +91826,9 @@
         <description>Комбінезон закриває спину, живіт і лапи   це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Комбінезон   виріб власного виробництва. Доступні розміри: від 21х32 до 35х54 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">28 х 40</param>
         <param name="Розмір">28 х 40</param>
+        <param name="Модель">Комбінезон</param>
+        <price_b2b>900</price_b2b>
         <param name="Цвет">фуксія</param>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Комбінезон - 28 х 40, фуксія</name_ua>
@@ -91700,8 +91836,9 @@
         <keywords>комбінезон, одяг для тварин, швейні вироби, фуксія, zoobaza, zbmokriy</keywords>
         <keywords_ua>комбінезон, одяг для тварин, швейні вироби, фуксія, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_3873" available="true">
+      <offer id="s2_3873" available="true" group_id="2367774">
         <price>1253</price>
+        <oldprice>1503</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -91712,8 +91849,9 @@
         <description>Комбінезон закриває спину, живіт і лапи   це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Комбінезон   виріб власного виробництва. Доступні розміри: від 21х32 до 35х54 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">25 х 40</param>
         <param name="Розмір">25 х 40</param>
+        <param name="Модель">Комбінезон</param>
+        <price_b2b>835</price_b2b>
         <param name="Цвет">фуксія</param>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Комбінезон - 25 х 40, фуксія</name_ua>
@@ -91721,8 +91859,9 @@
         <keywords>комбінезон, одяг для тварин, швейні вироби, фуксія, zoobaza, zbmokriy</keywords>
         <keywords_ua>комбінезон, одяг для тварин, швейні вироби, фуксія, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_3874" available="true">
+      <offer id="s2_3874" available="true" group_id="2367774">
         <price>1253</price>
+        <oldprice>1503</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -91733,8 +91872,9 @@
         <description>Комбінезон закриває спину, живіт і лапи   це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Комбінезон   виріб власного виробництва. Доступні розміри: від 21х32 до 35х54 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">25 х 34</param>
         <param name="Розмір">25 х 34</param>
+        <param name="Модель">Комбінезон</param>
+        <price_b2b>835</price_b2b>
         <param name="Цвет">фуксія</param>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Комбінезон - 25 х 34, фуксія</name_ua>
@@ -91742,8 +91882,9 @@
         <keywords>комбінезон, одяг для тварин, швейні вироби, фуксія, zoobaza, zbmokriy</keywords>
         <keywords_ua>комбінезон, одяг для тварин, швейні вироби, фуксія, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_3875" available="true">
+      <offer id="s2_3875" available="true" group_id="2367774">
         <price>1130</price>
+        <oldprice>1355</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -91754,8 +91895,9 @@
         <description>Комбінезон закриває спину, живіт і лапи   це найтепліший варіант з усього одягу для тварин. Потрібен там, де жилет уже не рятує: мороз, мокрий сніг, довга прогулянка з короткошерстою собакою. Комбінезон   виріб власного виробництва. Доступні розміри: від 21х32 до 35х54 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">21 х 32</param>
         <param name="Розмір">21 х 32</param>
+        <param name="Модель">Комбінезон</param>
+        <price_b2b>753</price_b2b>
         <param name="Цвет">фуксія</param>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
         <name_ua>Комбінезон - 21 х 32, фуксія</name_ua>
@@ -92521,23 +92663,26 @@
         <keywords>жилет барт, одяг для тварин, швейні вироби, червоний, zoobaza, zbmokriy</keywords>
         <keywords_ua>жилет барт, одяг для тварин, швейні вироби, червоний, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4020" available="true">
+      <offer id="s2_4020" available="true" group_id="2188901">
         <price>1062</price>
+        <oldprice>1274</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
         <picture>https://basmati.com.ua/odyag/68947628618149_+2becb2c2d1.jpeg</picture>
         <vendorCode>s2_305724</vendorCode>
         <vendor>ЗооБаза</vendor>
-        <name>Курточка Меггі - 23х27, рожевий</name>
+        <name>Курточка Меггі - 21х32, рожевий</name>
         <description>Курточка закриває спину й боки й застібається на грудях. Її беруть на осінь і теплу зиму, коли комбінезон уже зайвий. Курточка Меггі   виріб власного виробництва. Доступні розміри: від 23х27 до 37х54 см. Розмір беріть за довжиною спини   від холки до основи хвоста   і обхватом грудей за передніми лапами. Між розмірами беріть більший. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині.Акуратні шви   не тре під лапами, де шкіра найтонша. Шиємо самі, тому відповідаємо і за крій, і за тканину. Доставка Новою Поштою по всій Україні; питання щодо розміру   пишіть, підберемо разом.</description>
         <param name="Вага, кг">0.3</param>
         <weight>0.3</weight>
-        <param name="Габарити, см">23х27</param>
-        <param name="Розмір">23х27</param>
+        <barcode>4823118707502</barcode>
+        <param name="Розмір">міні 21 х 32 см</param>
+        <param name="Модель">Курточка Меггі</param>
+        <price_b2b>708</price_b2b>
         <param name="Цвет">рожевий</param>
         <portal_category_url>https://prom.ua/Kurtochki-zimnie-demisezonnye-dlya-zhivotnyh</portal_category_url>
-        <name_ua>Курточка Меггі - 23х27, рожевий</name_ua>
+        <name_ua>Курточка Меггі - 21х32, рожевий</name_ua>
         <description_ua>Курточка закриває спину й боки й застібається на грудях. Її беруть на осінь і теплу зиму, коли комбінезон уже зайвий. Курточка Меггі виріб власного виробництва. Доступні розміри: від 23х27 до 37х54 см. Розмір беріть за довжиною спини від холки до основи хвоста і обхватом грудей за передніми лапами. Між розмірами беріть більший. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині.Акуратні шви не тре під лапами, де шкіра найтонша. Шиємо самі, тому відповідаємо і за крій, і за тканину. Доставка Новою Поштою по всій Україні; питання щодо розміру пишіть, підберемо разом.</description_ua>
         <keywords>курточка меггі, одяг для тварин, швейні вироби, рожевий, zoobaza, zbmokriy</keywords>
         <keywords_ua>курточка меггі, одяг для тварин, швейні вироби, рожевий, zoobaza, zbmokriy</keywords_ua>
@@ -93729,8 +93874,9 @@
         <keywords>толстовка сфінкс, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords>
         <keywords_ua>толстовка сфінкс, одяг для тварин, швейні вироби, сірий, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4477" available="true">
+      <offer id="s2_4477" available="true" group_id="2339542">
         <price>1364</price>
+        <oldprice>1636</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -93739,15 +93885,19 @@
         <vendor>ЗооБаза</vendor>
         <name>Костюм Актив - 21х27</name>
         <description>Костюм   повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив   виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
-        <param name="Розмір">21х27</param>
+        <barcode>—</barcode>
+        <param name="Розмір">міні 21 х 27 см</param>
+        <param name="Модель">Костюм Актив</param>
+        <price_b2b>909</price_b2b>
         <portal_category_url>https://prom.ua/Platya-dlya-zhivotnyh</portal_category_url>
         <name_ua>Костюм Актив - 21х27</name_ua>
         <description_ua>Костюм повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром напишіть нам розміри тварини, підкажемо.</description_ua>
         <keywords>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4478" available="true">
+      <offer id="s2_4478" available="true" group_id="2339542">
         <price>1449</price>
+        <oldprice>1739</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -93756,15 +93906,19 @@
         <vendor>ЗооБаза</vendor>
         <name>Костюм Актив - 25х28</name>
         <description>Костюм   повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив   виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
-        <param name="Розмір">25х28</param>
+        <barcode>—</barcode>
+        <param name="Розмір">Той-тер'єр 25 х 28 см</param>
+        <param name="Модель">Костюм Актив</param>
+        <price_b2b>966</price_b2b>
         <portal_category_url>https://prom.ua/Platya-dlya-zhivotnyh</portal_category_url>
         <name_ua>Костюм Актив - 25х28</name_ua>
         <description_ua>Костюм повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром напишіть нам розміри тварини, підкажемо.</description_ua>
         <keywords>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4479" available="true">
+      <offer id="s2_4479" available="true" group_id="2339542">
         <price>1575</price>
+        <oldprice>1890</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -93773,15 +93927,19 @@
         <vendor>ЗооБаза</vendor>
         <name>Костюм Актив - 28х40</name>
         <description>Костюм   повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив   виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
-        <param name="Розмір">28х40</param>
+        <barcode>—</barcode>
+        <param name="Розмір">№1 йорк 28х40 см</param>
+        <param name="Модель">Костюм Актив</param>
+        <price_b2b>1050</price_b2b>
         <portal_category_url>https://prom.ua/Platya-dlya-zhivotnyh</portal_category_url>
         <name_ua>Костюм Актив - 28х40</name_ua>
         <description_ua>Костюм повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром напишіть нам розміри тварини, підкажемо.</description_ua>
         <keywords>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4480" available="true">
+      <offer id="s2_4480" available="true" group_id="2339542">
         <price>1751</price>
+        <oldprice>2101</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -93790,15 +93948,19 @@
         <vendor>ЗооБаза</vendor>
         <name>Костюм Актив - 34х46</name>
         <description>Костюм   повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив   виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
-        <param name="Розмір">34х46</param>
+        <barcode>—</barcode>
+        <param name="Розмір">№2 йорк 34х46 см</param>
+        <param name="Модель">Костюм Актив</param>
+        <price_b2b>1167</price_b2b>
         <portal_category_url>https://prom.ua/Platya-dlya-zhivotnyh</portal_category_url>
         <name_ua>Костюм Актив - 34х46</name_ua>
         <description_ua>Костюм повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром напишіть нам розміри тварини, підкажемо.</description_ua>
         <keywords>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4481" available="true">
+      <offer id="s2_4481" available="true" group_id="2339542">
         <price>1449</price>
+        <oldprice>1739</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -93807,15 +93969,19 @@
         <vendor>ЗооБаза</vendor>
         <name>Костюм Актив - 25х40</name>
         <description>Костюм   повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив   виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
-        <param name="Розмір">25х40</param>
+        <barcode>—</barcode>
+        <param name="Розмір">№0 25 х 40 см</param>
+        <param name="Модель">Костюм Актив</param>
+        <price_b2b>966</price_b2b>
         <portal_category_url>https://prom.ua/Platya-dlya-zhivotnyh</portal_category_url>
         <name_ua>Костюм Актив - 25х40</name_ua>
         <description_ua>Костюм повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром напишіть нам розміри тварини, підкажемо.</description_ua>
         <keywords>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4482" available="true">
+      <offer id="s2_4482" available="true" group_id="2339542">
         <price>1575</price>
+        <oldprice>1890</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -93824,15 +93990,19 @@
         <vendor>ЗооБаза</vendor>
         <name>Костюм Актив - 29х46</name>
         <description>Костюм   повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив   виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
-        <param name="Розмір">29х46</param>
+        <barcode>—</barcode>
+        <param name="Розмір">№1 29 х 46 см</param>
+        <param name="Модель">Костюм Актив</param>
+        <price_b2b>1050</price_b2b>
         <portal_category_url>https://prom.ua/Platya-dlya-zhivotnyh</portal_category_url>
         <name_ua>Костюм Актив - 29х46</name_ua>
         <description_ua>Костюм повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром напишіть нам розміри тварини, підкажемо.</description_ua>
         <keywords>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4483" available="true">
+      <offer id="s2_4483" available="true" group_id="2339542">
         <price>1751</price>
+        <oldprice>2101</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -93841,15 +94011,19 @@
         <vendor>ЗооБаза</vendor>
         <name>Костюм Актив - 35х54</name>
         <description>Костюм   повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив   виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
-        <param name="Розмір">35х54</param>
+        <barcode>—</barcode>
+        <param name="Розмір">№2 35 х 54 см</param>
+        <param name="Модель">Костюм Актив</param>
+        <price_b2b>1167</price_b2b>
         <portal_category_url>https://prom.ua/Platya-dlya-zhivotnyh</portal_category_url>
         <name_ua>Костюм Актив - 35х54</name_ua>
         <description_ua>Костюм повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром напишіть нам розміри тварини, підкажемо.</description_ua>
         <keywords>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4484" available="true">
+      <offer id="s2_4484" available="true" group_id="2339542">
         <price>1949</price>
+        <oldprice>2338</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -93858,15 +94032,19 @@
         <vendor>ЗооБаза</vendor>
         <name>Костюм Актив - 43х64</name>
         <description>Костюм   повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив   виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
-        <param name="Розмір">43х64</param>
+        <barcode>—</barcode>
+        <param name="Розмір">№3 43 х 64 см</param>
+        <param name="Модель">Костюм Актив</param>
+        <price_b2b>1299</price_b2b>
         <portal_category_url>https://prom.ua/Platya-dlya-zhivotnyh</portal_category_url>
         <name_ua>Костюм Актив - 43х64</name_ua>
         <description_ua>Костюм повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром напишіть нам розміри тварини, підкажемо.</description_ua>
         <keywords>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4485" available="true">
+      <offer id="s2_4485" available="true" group_id="2339542">
         <price>1908</price>
+        <oldprice>2290</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -93875,15 +94053,19 @@
         <vendor>ЗооБаза</vendor>
         <name>Костюм Актив - 47х56</name>
         <description>Костюм   повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив   виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
-        <param name="Розмір">47х56</param>
+        <barcode>—</barcode>
+        <param name="Розмір">Такса 47 х 56 см</param>
+        <param name="Модель">Костюм Актив</param>
+        <price_b2b>1272</price_b2b>
         <portal_category_url>https://prom.ua/Platya-dlya-zhivotnyh</portal_category_url>
         <name_ua>Костюм Актив - 47х56</name_ua>
         <description_ua>Костюм повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром напишіть нам розміри тварини, підкажемо.</description_ua>
         <keywords>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4486" available="true">
+      <offer id="s2_4486" available="true" group_id="2339542">
         <price>1890</price>
+        <oldprice>2268</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -93892,15 +94074,19 @@
         <vendor>ЗооБаза</vendor>
         <name>Костюм Актив - 28х60</name>
         <description>Костюм   повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив   виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
-        <param name="Розмір">28х60</param>
+        <barcode>—</barcode>
+        <param name="Розмір">Мопс-1 28 х 60 см</param>
+        <param name="Модель">Костюм Актив</param>
+        <price_b2b>1260</price_b2b>
         <portal_category_url>https://prom.ua/Platya-dlya-zhivotnyh</portal_category_url>
         <name_ua>Костюм Актив - 28х60</name_ua>
         <description_ua>Костюм повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром напишіть нам розміри тварини, підкажемо.</description_ua>
         <keywords>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>костюм актив, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4487" available="true">
+      <offer id="s2_4487" available="true" group_id="2339542">
         <price>1935</price>
+        <oldprice>2322</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -93909,7 +94095,10 @@
         <vendor>ЗооБаза</vendor>
         <name>Костюм Актив - 38х66</name>
         <description>Костюм   повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив   виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини   від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром   напишіть нам розміри тварини, підкажемо.</description>
-        <param name="Розмір">38х66</param>
+        <barcode>—</barcode>
+        <param name="Розмір">№2 мопс 38х66 см</param>
+        <param name="Модель">Костюм Актив</param>
+        <price_b2b>1290</price_b2b>
         <portal_category_url>https://prom.ua/Platya-dlya-zhivotnyh</portal_category_url>
         <name_ua>Костюм Актив - 38х66</name_ua>
         <description_ua>Костюм повний комплект для холодної погоди: закриває корпус і лапи, тримає тепло на довгій прогулянці. Костюм Актив виріб власного виробництва. Доступні розміри: від 21х27 до 43х64 см. Розмір беріть за довжиною спини від холки до основи хвоста. Якщо тварина між розмірами, беріть більший: у тісному одязі вона рухається скуто. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині. Доставка Новою Поштою по всій Україні. Не впевнені з розміром напишіть нам розміри тварини, підкажемо.</description_ua>
@@ -94893,8 +95082,9 @@
         <keywords>толстовка фін, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>толстовка фін, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4643" available="true">
+      <offer id="s2_4643" available="true" group_id="2692698">
         <price>360</price>
+        <oldprice>432</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -94904,14 +95094,17 @@
         <name>Шапка Трикотаж - d - 22 cм</name>
         <description>Тримається на зав'язках під підборіддям і не сповзає на очі   перевірено на прогулянці, а не тільки на фото. Шапка Трикотаж   виріб власного виробництва.  Розмір беріть за довжиною спини   від холки до основи хвоста   і обхватом грудей за передніми лапами. Між розмірами беріть більший. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині.Акуратні шви   не тре під лапами, де шкіра найтонша. Виробництво власне, без посередників   звідси й ціна. Доставка Новою Поштою по всій Україні. Сумніваєтесь із розміром   напишіть, підкажемо за вагою й породою.</description>
         <param name="Розмір">d - 22 cм</param>
+        <param name="Модель">Шапка Трикотаж</param>
+        <price_b2b>240</price_b2b>
         <portal_category_url>https://prom.ua/Golovnye-ubory-dlya-zhivotnyh</portal_category_url>
         <name_ua>Шапка Трикотаж - d - 22 cм</name_ua>
         <description_ua>Тримається на зав'язках під підборіддям і не сповзає на очі перевірено на прогулянці, а не тільки на фото. Шапка Трикотаж виріб власного виробництва. Розмір беріть за довжиною спини від холки до основи хвоста і обхватом грудей за передніми лапами. Між розмірами беріть більший. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині.Акуратні шви не тре під лапами, де шкіра найтонша. Виробництво власне, без посередників звідси й ціна. Доставка Новою Поштою по всій Україні. Сумніваєтесь із розміром напишіть, підкажемо за вагою й породою.</description_ua>
         <keywords>шапка трикотаж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>шапка трикотаж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4644" available="true">
+      <offer id="s2_4644" available="true" group_id="2692698">
         <price>374</price>
+        <oldprice>448</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -94921,14 +95114,17 @@
         <name>Шапка Трикотаж - d - 28 cм</name>
         <description>Тримається на зав'язках під підборіддям і не сповзає на очі   перевірено на прогулянці, а не тільки на фото. Шапка Трикотаж   виріб власного виробництва.  Розмір беріть за довжиною спини   від холки до основи хвоста   і обхватом грудей за передніми лапами. Між розмірами беріть більший. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині.Акуратні шви   не тре під лапами, де шкіра найтонша. Виробництво власне, без посередників   звідси й ціна. Доставка Новою Поштою по всій Україні. Сумніваєтесь із розміром   напишіть, підкажемо за вагою й породою.</description>
         <param name="Розмір">d - 28 cм</param>
+        <param name="Модель">Шапка Трикотаж</param>
+        <price_b2b>249</price_b2b>
         <portal_category_url>https://prom.ua/Golovnye-ubory-dlya-zhivotnyh</portal_category_url>
         <name_ua>Шапка Трикотаж - d - 28 cм</name_ua>
         <description_ua>Тримається на зав'язках під підборіддям і не сповзає на очі перевірено на прогулянці, а не тільки на фото. Шапка Трикотаж виріб власного виробництва. Розмір беріть за довжиною спини від холки до основи хвоста і обхватом грудей за передніми лапами. Між розмірами беріть більший. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині.Акуратні шви не тре під лапами, де шкіра найтонша. Виробництво власне, без посередників звідси й ціна. Доставка Новою Поштою по всій Україні. Сумніваєтесь із розміром напишіть, підкажемо за вагою й породою.</description_ua>
         <keywords>шапка трикотаж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>шапка трикотаж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4645" available="true">
+      <offer id="s2_4645" available="true" group_id="2692698">
         <price>396</price>
+        <oldprice>475</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -94938,14 +95134,17 @@
         <name>Шапка Трикотаж - d - 33 cм</name>
         <description>Тримається на зав'язках під підборіддям і не сповзає на очі   перевірено на прогулянці, а не тільки на фото. Шапка Трикотаж   виріб власного виробництва.  Розмір беріть за довжиною спини   від холки до основи хвоста   і обхватом грудей за передніми лапами. Між розмірами беріть більший. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині.Акуратні шви   не тре під лапами, де шкіра найтонша. Виробництво власне, без посередників   звідси й ціна. Доставка Новою Поштою по всій Україні. Сумніваєтесь із розміром   напишіть, підкажемо за вагою й породою.</description>
         <param name="Розмір">d - 33 cм</param>
+        <param name="Модель">Шапка Трикотаж</param>
+        <price_b2b>264</price_b2b>
         <portal_category_url>https://prom.ua/Golovnye-ubory-dlya-zhivotnyh</portal_category_url>
         <name_ua>Шапка Трикотаж - d - 33 cм</name_ua>
         <description_ua>Тримається на зав'язках під підборіддям і не сповзає на очі перевірено на прогулянці, а не тільки на фото. Шапка Трикотаж виріб власного виробництва. Розмір беріть за довжиною спини від холки до основи хвоста і обхватом грудей за передніми лапами. Між розмірами беріть більший. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині.Акуратні шви не тре під лапами, де шкіра найтонша. Виробництво власне, без посередників звідси й ціна. Доставка Новою Поштою по всій Україні. Сумніваєтесь із розміром напишіть, підкажемо за вагою й породою.</description_ua>
         <keywords>шапка трикотаж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>шапка трикотаж, одяг для тварин, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
-      <offer id="s2_4646" available="true">
+      <offer id="s2_4646" available="true" group_id="2692698">
         <price>408</price>
+        <oldprice>490</oldprice>
         <quantity_in_stock>10</quantity_in_stock>
         <currencyId>UAH</currencyId>
         <categoryId>s2_105501</categoryId>
@@ -94955,6 +95154,8 @@
         <name>Шапка Трикотаж - d - 38 cм</name>
         <description>Тримається на зав'язках під підборіддям і не сповзає на очі   перевірено на прогулянці, а не тільки на фото. Шапка Трикотаж   виріб власного виробництва.  Розмір беріть за довжиною спини   від холки до основи хвоста   і обхватом грудей за передніми лапами. Між розмірами беріть більший. Чому беруть повторно Без хімічного запаху   тканина без просочення, тварина не відмовляється вдягати.Можна прати   не сідає й тримає форму.Продумані застібки   вдягати одній людині.Акуратні шви   не тре під лапами, де шкіра найтонша. Виробництво власне, без посередників   звідси й ціна. Доставка Новою Поштою по всій Україні. Сумніваєтесь із розміром   напишіть, підкажемо за вагою й породою.</description>
         <param name="Розмір">d - 38 cм</param>
+        <param name="Модель">Шапка Трикотаж</param>
+        <price_b2b>272</price_b2b>
         <portal_category_url>https://prom.ua/Golovnye-ubory-dlya-zhivotnyh</portal_category_url>
         <name_ua>Шапка Трикотаж - d - 38 cм</name_ua>
         <description_ua>Тримається на зав'язках під підборіддям і не сповзає на очі перевірено на прогулянці, а не тільки на фото. Шапка Трикотаж виріб власного виробництва. Розмір беріть за довжиною спини від холки до основи хвоста і обхватом грудей за передніми лапами. Між розмірами беріть більший. Чому беруть повторно Без хімічного запаху тканина без просочення, тварина не відмовляється вдягати.Можна прати не сідає й тримає форму.Продумані застібки вдягати одній людині.Акуратні шви не тре під лапами, де шкіра найтонша. Виробництво власне, без посередників звідси й ціна. Доставка Новою Поштою по всій Україні. Сумніваєтесь із розміром напишіть, підкажемо за вагою й породою.</description_ua>
@@ -96063,94 +96264,6 @@
         <description_ua>Юрта для папуги — виріб власного виробництва. Юрта для папуги. Розмір: 25х25х35. Доставка Новою Поштою по всій Україні.</description_ua>
         <keywords>юрта для папуги, будки та будиночки, швейні вироби, zoobaza, zbmokriy</keywords>
         <keywords_ua>юрта для папуги, будки та будиночки, швейні вироби, zoobaza, zbmokriy</keywords_ua>
-      </offer>
-      <offer id="s2_xs4823118712032" available="true" group_id="2453167">
-        <price>1733</price>
-        <oldprice>2079</oldprice>
-        <quantity_in_stock>10</quantity_in_stock>
-        <currencyId>UAH</currencyId>
-        <categoryId>s2_1057</categoryId>
-        <picture>https://basmati.com.ua/extra/10630f9207091a.jpg</picture>
-        <vendorCode>s2_4823118712032</vendorCode>
-        <vendor>ЗооБаза</vendor>
-        <barcode>4823118712032</barcode>
-        <name>Лежак "Вега" , овальний - №1 32х43х18</name>
-        <description>Лежак "Вега" , овальний — виріб власного виробництва. Розмір: №1 32х43х18. У лінійці 4 розміри — від 32х43х18 до 46х62х19.5. Доставка Новою Поштою по всій Україні.</description>
-        <param name="Розмір">№1 32х43х18</param>
-        <weight>0.9</weight>
-        <param name="Модель">Лежак "Вега" , овальний</param>
-        <price_b2b>1155</price_b2b>
-        <portal_category_url>https://prom.ua/Lezhanki-i-podstilki-dlya-domashnih-zhivotnyh</portal_category_url>
-        <name_ua>Лежак "Вега" , овальний - №1 32х43х18</name_ua>
-        <description_ua>Лежак "Вега" , овальний — виріб власного виробництва. Розмір: №1 32х43х18. У лінійці 4 розміри — від 32х43х18 до 46х62х19.5. Доставка Новою Поштою по всій Україні.</description_ua>
-        <keywords>лежак "вега" , овальний, лежак "вега", лежаки, матраци, дивани, швейні вироби, zoobaza, zbmokriy</keywords>
-        <keywords_ua>лежак "вега" , овальний, лежак "вега", лежаки, матраци, дивани, швейні вироби, zoobaza, zbmokriy</keywords_ua>
-      </offer>
-      <offer id="s2_xs4823118712049" available="true" group_id="2453167">
-        <price>2088</price>
-        <oldprice>2506</oldprice>
-        <quantity_in_stock>10</quantity_in_stock>
-        <currencyId>UAH</currencyId>
-        <categoryId>s2_1057</categoryId>
-        <picture>https://basmati.com.ua/extra/10630f9207091a.jpg</picture>
-        <vendorCode>s2_4823118712049</vendorCode>
-        <vendor>ЗооБаза</vendor>
-        <barcode>4823118712049</barcode>
-        <name>Лежак "Вега" , овальний - №2 37х49х18.5</name>
-        <description>Лежак "Вега" , овальний — виріб власного виробництва. Розмір: №2 37х49х18.5. У лінійці 4 розміри — від 32х43х18 до 46х62х19.5. Доставка Новою Поштою по всій Україні.</description>
-        <param name="Розмір">№2 37х49х18.5</param>
-        <weight>1.1</weight>
-        <param name="Модель">Лежак "Вега" , овальний</param>
-        <price_b2b>1392</price_b2b>
-        <portal_category_url>https://prom.ua/Lezhanki-i-podstilki-dlya-domashnih-zhivotnyh</portal_category_url>
-        <name_ua>Лежак "Вега" , овальний - №2 37х49х18.5</name_ua>
-        <description_ua>Лежак "Вега" , овальний — виріб власного виробництва. Розмір: №2 37х49х18.5. У лінійці 4 розміри — від 32х43х18 до 46х62х19.5. Доставка Новою Поштою по всій Україні.</description_ua>
-        <keywords>лежак "вега" , овальний, лежак "вега", лежаки, матраци, дивани, швейні вироби, zoobaza, zbmokriy</keywords>
-        <keywords_ua>лежак "вега" , овальний, лежак "вега", лежаки, матраци, дивани, швейні вироби, zoobaza, zbmokriy</keywords_ua>
-      </offer>
-      <offer id="s2_xs4823118712056" available="true" group_id="2453167">
-        <price>2466</price>
-        <oldprice>2959</oldprice>
-        <quantity_in_stock>10</quantity_in_stock>
-        <currencyId>UAH</currencyId>
-        <categoryId>s2_1057</categoryId>
-        <picture>https://basmati.com.ua/extra/10630f9207091a.jpg</picture>
-        <vendorCode>s2_4823118712056</vendorCode>
-        <vendor>ЗооБаза</vendor>
-        <barcode>4823118712056</barcode>
-        <name>Лежак "Вега" , овальний - №3 42х56х19</name>
-        <description>Лежак "Вега" , овальний — виріб власного виробництва. Розмір: №3 42х56х19. У лінійці 4 розміри — від 32х43х18 до 46х62х19.5. Доставка Новою Поштою по всій Україні.</description>
-        <param name="Розмір">№3 42х56х19</param>
-        <weight>1.3</weight>
-        <param name="Модель">Лежак "Вега" , овальний</param>
-        <price_b2b>1644</price_b2b>
-        <portal_category_url>https://prom.ua/Lezhanki-i-podstilki-dlya-domashnih-zhivotnyh</portal_category_url>
-        <name_ua>Лежак "Вега" , овальний - №3 42х56х19</name_ua>
-        <description_ua>Лежак "Вега" , овальний — виріб власного виробництва. Розмір: №3 42х56х19. У лінійці 4 розміри — від 32х43х18 до 46х62х19.5. Доставка Новою Поштою по всій Україні.</description_ua>
-        <keywords>лежак "вега" , овальний, лежак "вега", лежаки, матраци, дивани, швейні вироби, zoobaza, zbmokriy</keywords>
-        <keywords_ua>лежак "вега" , овальний, лежак "вега", лежаки, матраци, дивани, швейні вироби, zoobaza, zbmokriy</keywords_ua>
-      </offer>
-      <offer id="s2_xs4823118712070" available="true" group_id="2453167">
-        <price>2772</price>
-        <oldprice>3326</oldprice>
-        <quantity_in_stock>10</quantity_in_stock>
-        <currencyId>UAH</currencyId>
-        <categoryId>s2_1057</categoryId>
-        <picture>https://basmati.com.ua/extra/10630f9207091a.jpg</picture>
-        <vendorCode>s2_4823118712070</vendorCode>
-        <vendor>ЗооБаза</vendor>
-        <barcode>4823118712070</barcode>
-        <name>Лежак "Вега" , овальний - №4 46х62х19.5</name>
-        <description>Лежак "Вега" , овальний — виріб власного виробництва. Розмір: №4 46х62х19.5. У лінійці 4 розміри — від 32х43х18 до 46х62х19.5. Доставка Новою Поштою по всій Україні.</description>
-        <param name="Розмір">№4 46х62х19.5</param>
-        <weight>1.6</weight>
-        <param name="Модель">Лежак "Вега" , овальний</param>
-        <price_b2b>1848</price_b2b>
-        <portal_category_url>https://prom.ua/Lezhanki-i-podstilki-dlya-domashnih-zhivotnyh</portal_category_url>
-        <name_ua>Лежак "Вега" , овальний - №4 46х62х19.5</name_ua>
-        <description_ua>Лежак "Вега" , овальний — виріб власного виробництва. Розмір: №4 46х62х19.5. У лінійці 4 розміри — від 32х43х18 до 46х62х19.5. Доставка Новою Поштою по всій Україні.</description_ua>
-        <keywords>лежак "вега" , овальний, лежак "вега", лежаки, матраци, дивани, швейні вироби, zoobaza, zbmokriy</keywords>
-        <keywords_ua>лежак "вега" , овальний, лежак "вега", лежаки, матраци, дивани, швейні вироби, zoobaza, zbmokriy</keywords_ua>
       </offer>
       <offer id="s2_xs4823118702828" available="true" group_id="2187251">
         <price>3929</price>
